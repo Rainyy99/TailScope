@@ -13,7 +13,8 @@
 <body>
 
 <!-- ============ FRONT VIEW (#/) — clean: brand + story + one button
-     (+ the big tape band, printed by JS from real data) ============ -->
+     (+ the big tape band and the lower-fold furniture — index box +
+     house rules — printed by JS from real data) ============ -->
 <div id="view-front">
   <main class="front-main">
     <div class="nameplate">
@@ -41,6 +42,72 @@
       We read every line, argue every verdict from both sides, trade our own verdicts on
       paper in public, and file the autopsy when one dies.</p>
       <a class="explore-btn" id="explore-btn" href="#/verdicts">Explore verdicts &rarr;</a>
+    </div>
+    <div class="lower-fold">
+      <!-- Inside this edition — the front's index box (mockup D).
+           Every number is printed by app.js from the payloads it
+           already fetches (index / agent / autopsy); the static text
+           below is the honest numberless fallback, never a baked
+           count. The rows are PLAIN TEXT — the Explore ticket stays
+           the front's only action. -->
+      <div class="edition-box">
+        <div class="edition-head">
+          <h2 class="edition-title">Inside this edition</h2>
+          <span class="edition-cycle" id="edition-cycle"></span>
+        </div>
+        <ul class="edition-rows">
+          <li class="edition-row">
+            <span class="edition-desk">THE WIRE DESK</span>
+            <span class="edition-dots" aria-hidden="true"></span>
+            <span class="edition-desc" id="edition-wire">verdicts, argued from both sides</span>
+            <span class="edition-ref">DESK 1</span>
+          </li>
+          <li class="edition-row">
+            <span class="edition-desk">THE PAPER DESK</span>
+            <span class="edition-dots" aria-hidden="true"></span>
+            <span class="edition-desc" id="edition-paper">ledger public</span>
+            <span class="edition-ref">DESK 2</span>
+          </li>
+          <li class="edition-row">
+            <span class="edition-desk">THE MORGUE</span>
+            <span class="edition-dots" aria-hidden="true"></span>
+            <span class="edition-desc" id="edition-morgue">Filed with what the signals said at the time</span>
+            <span class="edition-ref">DESK 3</span>
+          </li>
+          <li class="edition-row">
+            <span class="edition-desk">WIRE SERVICE</span>
+            <span class="edition-dots" aria-hidden="true"></span>
+            <span class="edition-desc">Verdicts for other bureaus &mdash; free</span>
+            <span class="edition-ref">DESK 4</span>
+          </li>
+        </ul>
+      </div>
+      <!-- House rules — static brand text: the bureau's standing orders. -->
+      <div class="house-rules">
+        <h2 class="rules-head"><span>House Rules</span></h2>
+        <ol class="rules-list">
+          <li class="rule">
+            <span class="rule-num">1</span>
+            <p class="rule-text"><strong>Both sides, always</strong> &mdash; bull case and strongest bear case, printed together.</p>
+          </li>
+          <li class="rule">
+            <span class="rule-num">2</span>
+            <p class="rule-text"><strong>Verdicts decay</strong> &mdash; an old STRONG is a rumour; verdicts are re-earned from fresh tape.</p>
+          </li>
+          <li class="rule">
+            <span class="rule-num">3</span>
+            <p class="rule-text"><strong>We trade our own verdicts</strong> &mdash; on paper, in public, in the open ledger.</p>
+          </li>
+          <li class="rule">
+            <span class="rule-num">4</span>
+            <p class="rule-text"><strong>Deaths get an autopsy</strong> &mdash; filed with what the signals said at the time.</p>
+          </li>
+          <li class="rule">
+            <span class="rule-num">5</span>
+            <p class="rule-text"><strong>Your keys stay yours</strong> &mdash; the bureau never takes custody.</p>
+          </li>
+        </ol>
+      </div>
     </div>
   </main>
   <footer class="front-footer">

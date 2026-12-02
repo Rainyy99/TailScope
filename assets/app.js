@@ -303,6 +303,77 @@ function tapeLine(indexPayload, agentPayload, autopsyPayload) {
   return parts.join(" ···· ") + " ···· ";
 }
 
+/* "CYCLE 07" — the dateline and the front's index box share ONE
+ * derived cycle number (see cycleCount), formatted in one place.
+ * Zero-padded below 10, as the dateline has printed it since
+ * round 4; anything unusable yields "" (no label, never a guess). */
+function cycleLabel(n) {
+  if (typeof n !== "number" || !isFinite(n) || n <= 0) return "";
+  return "CYCLE " + (n < 10 ? "0" + n : String(n));
+}
+
+/* The front's "Inside this edition" index box prints the same
+ * edition numbers as the big tape, extracted from the payloads the
+ * app already fetched — index count (verdicts on the wire), agent
+ * summary (paper positions open + equity), autopsy count (deaths
+ * filed). Every fact is null when its payload is missing or
+ * malformed, so the row texts below can degrade by OMISSION —
+ * a number is printed only when a payload actually carries it. */
+function editionFacts(indexPayload, agentPayload, autopsyPayload) {
+  var facts = { verdicts: null, open: null, equity: null, deaths: null };
+  if (indexPayload) {
+    if (typeof indexPayload.count === "number" && isFinite(indexPayload.count)) {
+      facts.verdicts = indexPayload.count;
+    } else if (Array.isArray(indexPayload.verdicts)) {
+      facts.verdicts = indexPayload.verdicts.length;
+    }
+  }
+  var s = agentPayload && agentPayload.summary;
+  if (s) {
+    if (typeof s.open_positions === "number" && isFinite(s.open_positions)) {
+      facts.open = s.open_positions;
+    }
+    if (typeof s.equity_usd === "number" && isFinite(s.equity_usd)) {
+      facts.equity = s.equity_usd;
+    }
+  }
+  if (autopsyPayload) {
+    if (typeof autopsyPayload.count === "number" && isFinite(autopsyPayload.count)) {
+      facts.deaths = autopsyPayload.count;
+    } else if (Array.isArray(autopsyPayload.autopsies)) {
+      facts.deaths = autopsyPayload.autopsies.length;
+    }
+  }
+  return facts;
+}
+
+function editionWireText(facts) {
+  if (facts && typeof facts.verdicts === "number") {
+    return facts.verdicts + (facts.verdicts === 1 ? " verdict" : " verdicts") +
+      ", argued from both sides";
+  }
+  return "verdicts, argued from both sides";
+}
+
+function editionPaperText(facts) {
+  var parts = [];
+  if (facts && typeof facts.open === "number") parts.push(facts.open + " open");
+  if (facts && typeof facts.equity === "number") {
+    parts.push("equity " + fmtMoney(facts.equity));
+  }
+  parts.push("ledger public");
+  return parts.join(" · ");
+}
+
+function editionMorgueText(facts) {
+  if (!facts || typeof facts.deaths !== "number") {
+    /* No autopsy payload: describe the desk, claim no count. */
+    return "Filed with what the signals said at the time";
+  }
+  if (facts.deaths === 0) return "No deaths filed — yet";
+  return facts.deaths + (facts.deaths === 1 ? " death filed" : " deaths filed");
+}
+
 /* ---------------- browser app ---------------- */
 
 if (typeof document !== "undefined") {
@@ -314,6 +385,7 @@ function initApp() {
     index: null,        // parsed index.json payload
     agent: null,        // parsed agent.json payload (for the big tape)
     autopsy: null,      // parsed autopsy.json payload (for the big tape)
+    cycle: null,        // derived cycle number (dateline + index box)
     loadError: null,    // Error if index fetch/parse failed
     label: "ALL",
     sort: "score-desc"
@@ -325,6 +397,10 @@ function initApp() {
     explore: document.getElementById("explore-btn"),
     datelineCycle: document.getElementById("dateline-cycle"),
     bigTapeTrack: document.getElementById("big-tape-track"),
+    editionCycle: document.getElementById("edition-cycle"),
+    editionWire: document.getElementById("edition-wire"),
+    editionPaper: document.getElementById("edition-paper"),
+    editionMorgue: document.getElementById("edition-morgue"),
     screener: document.getElementById("view-screener"),
     detail: document.getElementById("view-detail"),
     freshness: document.getElementById("freshness-line"),
@@ -911,9 +987,11 @@ function initApp() {
       state.agent = payload;
       renderTrackRecord(payload);
       renderTape();
+      renderEdition();
     }).catch(function () {
       renderTrackRecord(null);
       renderTape();
+      renderEdition();
     });
   }
 
@@ -1021,13 +1099,15 @@ function initApp() {
       state.autopsy = payload;
       renderAutopsy(payload);
       renderTape();
+      renderEdition();
     }).catch(function () {
       renderAutopsy(null);
       renderTape();
+      renderEdition();
     });
   }
 
-  /* ---------- front page: big tape + dateline cycle ---------- */
+  /* ---------- front page: big tape + index box + dateline cycle ---------- */
 
   /* The big physical tape band is the front's centrepiece: it prints
    * the current cycle from the payloads already fetched (see
@@ -1046,10 +1126,29 @@ function initApp() {
     );
   }
 
+  /* "Inside this edition" — the front's index box (lower fold). Its
+   * numbers come from editionFacts over the same already-fetched
+   * payloads as the tape; its header carries the SAME derived cycle
+   * number as the dateline (state.cycle, set by deriveDateline).
+   * Called after every payload arrival, like renderTape, so the box
+   * completes as the data lands; with no data it prints the
+   * numberless fallback texts — never an invented figure. Rows are
+   * plain text: nothing here is a link or a button. */
+  function renderEdition() {
+    var facts = editionFacts(state.index, state.agent, state.autopsy);
+    if (els.editionWire) els.editionWire.textContent = editionWireText(facts);
+    if (els.editionPaper) els.editionPaper.textContent = editionPaperText(facts);
+    if (els.editionMorgue) els.editionMorgue.textContent = editionMorgueText(facts);
+    if (els.editionCycle) {
+      els.editionCycle.textContent = state.cycle ? cycleLabel(state.cycle) : "";
+    }
+  }
+
   /* The dateline cycle number is derived from the top pool's stored
    * history (see cycleCount); if there is no top verdict or the
    * history fetch fails, the dateline keeps its static "WIRE OPEN"
-   * with no number — omission over invention. */
+   * with no number — omission over invention. The same number is
+   * shared with the index box header via state.cycle. */
   function deriveDateline() {
     if (!state.index || !els.datelineCycle) return;
     var top = topVerdict(state.index.verdicts);
@@ -1057,8 +1156,9 @@ function initApp() {
     fetchJson("api/history/" + top.pool_address + ".json").then(function (h) {
       var n = cycleCount(h);
       if (n > 0) {
-        els.datelineCycle.textContent =
-          "WIRE OPEN · CYCLE " + (n < 10 ? "0" + n : String(n));
+        state.cycle = n;
+        els.datelineCycle.textContent = "WIRE OPEN · " + cycleLabel(n);
+        renderEdition();
       }
     }).catch(function () {
       /* No history, no number — the dateline never invents one. */
@@ -1144,6 +1244,7 @@ function initApp() {
       renderFreshness();
       renderFilters();
       renderTape();
+      renderEdition();
       deriveDateline();
       if (payload.empty || payload.verdicts.length === 0) {
         showStatus(els.screenerStatus, "No verdicts published yet",
@@ -1183,8 +1284,13 @@ if (typeof module !== "undefined" && module.exports) {
     sortVerdicts: sortVerdicts,
     topVerdict: topVerdict,
     cycleCount: cycleCount,
+    cycleLabel: cycleLabel,
     tapeLine: tapeLine,
     TAPE_BRAND: TAPE_BRAND,
+    editionFacts: editionFacts,
+    editionWireText: editionWireText,
+    editionPaperText: editionPaperText,
+    editionMorgueText: editionMorgueText,
     DECAY_STAGES: DECAY_STAGES,
     LABELS: LABELS
   };

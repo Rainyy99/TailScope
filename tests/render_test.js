@@ -241,6 +241,20 @@ function findAll(node, pred, out) {
     if (allText(elementFor("dateline-cycle")).includes("CYCLE")) {
       fail("badindex: dateline must not invent a cycle number");
     }
+    /* The index box degrades the same way: no payloads, no numbers —
+     * the paper row must not show an equity figure, the wire row no
+     * count, the edition header no cycle. */
+    if (allText(elementFor("edition-paper")).includes("$")) {
+      fail("badindex: edition paper row invented an equity figure: " +
+           allText(elementFor("edition-paper")));
+    }
+    if (/[1-9]/.test(allText(elementFor("edition-wire")))) {
+      fail("badindex: edition wire row invented a count: " +
+           allText(elementFor("edition-wire")));
+    }
+    if (allText(elementFor("edition-cycle")).includes("CYCLE")) {
+      fail("badindex: edition header must not invent a cycle number");
+    }
     console.log("render-badindex-ok");
     return;
   }
@@ -269,6 +283,26 @@ function findAll(node, pred, out) {
     }
     if (allText(elementFor("dateline-cycle")).includes("CYCLE")) {
       fail("empty: dateline must not invent a cycle number, got: " + allText(elementFor("dateline-cycle")));
+    }
+    /* Index box on an empty store: the wire row may report the
+     * store's real 0 (the payload's own count) or stay numberless,
+     * but the paper/morgue rows — whose payloads 404 in this mode —
+     * must degrade to their numberless texts, and the edition
+     * header carries no cycle. */
+    const emWire = allText(elementFor("edition-wire"));
+    if (!/^(0 verdicts|verdicts), argued from both sides$/.test(emWire)) {
+      fail("empty: edition wire row should report 0 or stay numberless, got: " + emWire);
+    }
+    if (allText(elementFor("edition-paper")) !== "ledger public") {
+      fail("empty: edition paper row should degrade to 'ledger public', got: " +
+           allText(elementFor("edition-paper")));
+    }
+    if (allText(elementFor("edition-morgue")) !== "Filed with what the signals said at the time") {
+      fail("empty: edition morgue row should degrade to its numberless text, got: " +
+           allText(elementFor("edition-morgue")));
+    }
+    if (allText(elementFor("edition-cycle")).includes("CYCLE")) {
+      fail("empty: edition header must not invent a cycle number");
     }
     console.log("render-empty-ok");
     return;
@@ -302,6 +336,25 @@ function findAll(node, pred, out) {
     const dateline = allText(elementFor("dateline-cycle"));
     if (!dateline.includes("CYCLE 03")) {
       fail("front: dateline should derive CYCLE 03 from distinct snapshots, got: " + dateline);
+    }
+    /* Fix round 7: the lower fold's index box prints the SAME
+     * edition from the same payloads — fixture verdict count, the
+     * agent's open positions + equity (thousands separator, cents),
+     * zero deaths in the "not yet" wording — and its header carries
+     * the same derived cycle number as the dateline. */
+    if (allText(elementFor("edition-cycle")) !== "CYCLE 03") {
+      fail("front: edition header should carry the derived cycle, got: " +
+           allText(elementFor("edition-cycle")));
+    }
+    if (allText(elementFor("edition-wire")) !== "2 verdicts, argued from both sides") {
+      fail("front: edition wire row wrong: " + allText(elementFor("edition-wire")));
+    }
+    const edPaper = allText(elementFor("edition-paper"));
+    if (edPaper !== "39 open · equity $9,991.60 · ledger public") {
+      fail("front: edition paper row wrong: " + edPaper);
+    }
+    if (allText(elementFor("edition-morgue")) !== "No deaths filed — yet") {
+      fail("front: edition morgue row wrong: " + allText(elementFor("edition-morgue")));
     }
     if (createdTags.includes("SCRIPT") || createdTags.includes("IMG")) {
       fail("front: a SCRIPT/IMG element was created from API data");

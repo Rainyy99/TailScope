@@ -506,3 +506,115 @@ motion disables everything including the tape feed).
   rendering, breakpoint steps and 360px layout are verified by
   construction + CSS rules + the test suite, not by screenshot. The
   owner's phone click-through remains the final visual gate.
+
+# Fix round 7 — lower fold: index box + house rules, approved mockup D (3 Dec 2026)
+
+The owner picked mockup D (combination) for the front's empty lower
+half: "Yg d". ONLY the front view changed — a `.lower-fold` block
+inside `.front-main`, below the hero (below the Explore ticket).
+Not pushed (ORYN's step).
+
+## Added — "Inside this edition" index box (slim)
+- **Double-rule top border**: the nameplate's 5px + 1.5px pair via
+  `.edition-box::before`; header row ruled below with "Inside this
+  edition" (Fraunces) on the left and the cycle label on the right.
+- **The cycle label is the dateline's number, shared**: the header
+  prints `state.cycle` through the new pure helper `cycleLabel(n)`
+  (zero-padded, one formatter for both places). `deriveDateline()`
+  still derives it from the top pool's history (distinct snapshots),
+  now stores it in state, and re-renders the box; with no history,
+  both labels stay numberless — omission over invention, as before.
+- **Four dotted-leader rows** (desk · dotted leader · contents ·
+  DESK ref in red mono): THE WIRE DESK — "NN verdicts, argued from
+  both sides" — DESK 1; THE PAPER DESK — "NN open · equity
+  $X,XXX.XX · ledger public" — DESK 2; THE MORGUE — "No deaths
+  filed — yet" (or "1 death filed" / "N deaths filed") — DESK 3;
+  WIRE SERVICE — "Verdicts for other bureaus — free" (static) —
+  DESK 4.
+- **Data path**: `renderEdition()` prints from the pure helper
+  `editionFacts(state.index, state.agent, state.autopsy)` over the
+  SAME already-fetched payloads as the tape — index `count`, agent
+  `summary.open_positions` + `summary.equity_usd` (formatted by the
+  existing `fmtMoney`: thousands separator, two decimals), autopsy
+  `count`. It is called wherever `renderTape()` is called (index /
+  agent / autopsy arrivals), so the box completes as data lands.
+  All textContent-only. Degradation is omission: a missing or
+  malformed payload nulls its fact and the row prints its numberless
+  text ("verdicts, argued from both sides" / "ledger public" /
+  "Filed with what the signals said at the time") — the same
+  numberless texts the static template carries, so even a total
+  JS/data failure leaves a correct front. No number is baked into
+  the template (test-enforced).
+- **Rows are plain text** — no links, no buttons, no form controls
+  anywhere in the fold (test-enforced); the only ids inside it are
+  the four print slots. The Explore ticket stays the front's only
+  action.
+
+## Added — "House Rules" (compact)
+Static brand text in the HTML: a centred Fraunces header flanked by
+4px double rules, then the bureau's five standing orders with big
+red Fraunces numerals, one line each — 1 "Both sides, always" —
+bull case and strongest bear case, printed together. 2 "Verdicts
+decay" — an old STRONG is a rumour; verdicts are re-earned from
+fresh tape. 3 "We trade our own verdicts" — on paper, in public, in
+the open ledger. 4 "Deaths get an autopsy" — filed with what the
+signals said at the time. 5 "Your keys stay yours" — the bureau
+never takes custody. (Verbatim, test-enforced.)
+
+## Kept intact
+Everything from rounds 3–6: big-tape centrepiece, nameplate +
+dateline, stamp anchoring in the hero, ticket button + all
+navigation layers, `[hidden]` guard, hashchange-first + safeInit
+boot, responsive breakpoints (no vw, no viewport centring, single
+column), directory footer. The fold flows naturally under the hero
+and absorbs most of the leftover space on tall screens; what
+remains still collects above the pinned footer. Choreography: the
+edition box enters at 0.80s and the house rules at 0.87s, between
+the ticket (0.72s) and the footer (0.90s); both are in the
+prefers-reduced-motion kill list. Front cleanliness is updated to
+allow exactly {big tape, index box, house rules} as the front's
+dynamic/furniture additions — the feature-marker ban is unchanged.
+
+## Tests (fix round 7)
+- `python3 -m unittest discover -s tests` → **144 tests, OK**
+  (135 + 9 new in `TestDesign7LowerFold`).
+- New coverage: lower-fold markup + order (below the ticket, box
+  before rules); four index rows in desk order with DESK 1–4 refs
+  and the three dynamic print slots; NO baked numbers in the box
+  (no `$`, no "CYCLE", no count-shaped text — static fallbacks are
+  the numberless texts); rows plain text (no `<a`/`<button`/
+  `<input`/`<select`/`<form` in the fold; the fold's only ids are
+  the four print slots); front furniture is exactly the three
+  additions with the feature ban intact; house rules verbatim
+  (5 rules, numerals, titles, bodies); styles (double-rule box top,
+  dotted leaders, double-rule header flanks, Fraunces red numerals,
+  choreography + reduced-motion entries); wiring (four
+  getElementById slots, renderEdition + shared state.cycle in
+  app.js); node-level helpers — `editionFacts` extraction on
+  fixture payloads, exact row texts ("40 verdicts, argued from both
+  sides" / "39 open · equity $9,991.60 · ledger public" / "No deaths
+  filed — yet"), deaths > 0 wording ("1 death filed", "3 deaths
+  filed"), partial data omits (never invents), malformed payloads
+  yield null facts, `cycleLabel` padding + junk refusal.
+- Render suite: `front` mode now also asserts the index box prints
+  the fixture edition ("2 verdicts, argued from both sides" /
+  "39 open · equity $9,991.60 · ledger public" / "No deaths filed —
+  yet") and its header carries the same derived "CYCLE 03" as the
+  dateline; `empty` asserts the paper/morgue rows degrade to their
+  numberless texts with no cycle; `badindex` asserts no equity
+  figure, count or cycle is invented. xss / nav modes unchanged.
+- `node --check site/assets/app.js` → clean. Local serve smoke
+  test: `/`, both assets, index/agent/autopsy/api JSON, api README,
+  and the top verdict's verdict + history files all 200; the served
+  front carries the lower-fold markup. Verified against the REAL
+  exports in node: the box prints "40 verdicts, argued from both
+  sides · 39 open · equity $9,991.60 · ledger public · No deaths
+  filed — yet" and `cycleLabel(8)` = "CYCLE 08", matching the
+  dateline on the owner's live screenshot.
+
+## Honest limits (unchanged)
+- Still no headless browser on the VM: the fold's fill of tall
+  phone screens, leader-dot alignment and breakpoint behaviour are
+  verified by construction + CSS rules + the test suite, not by
+  screenshot. The owner's phone click-through remains the final
+  visual gate.

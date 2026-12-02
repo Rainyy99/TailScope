@@ -175,6 +175,81 @@ h1, h2, .front-mast { font-family: var(--display); }
 .explore-btn:hover { background: #7A1712; text-decoration: none; }
 .explore-btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 rgba(29, 26, 18, 0.9); }
 
+/* Lower fold (round 7, owner-approved mockup D): below the Explore
+ * ticket, the front fills its lower half with newspaper furniture —
+ * an "Inside this edition" index box and the bureau's House Rules.
+ * Furniture, not features: the rows are plain text, the rules are
+ * static brand copy, and the Explore ticket stays the front's only
+ * action. The fold flows naturally under the hero; on tall screens
+ * it absorbs most of the leftover space above the pinned footer. */
+.lower-fold { margin-top: 38px; }
+
+/* Index box: the nameplate's double rule (5px + 1.5px) on top, a
+ * ruled header row carrying the edition title + the shared derived
+ * cycle number, then dotted-leader rows — desk, leader dots, the
+ * desk's one-line contents, and its DESK reference in red mono. */
+.edition-box { margin-bottom: 36px; }
+.edition-box::before {
+  content: ""; display: block; height: 8px;
+  border-top: 5px solid var(--ink); border-bottom: 1.5px solid var(--ink);
+  margin-bottom: 12px;
+}
+.edition-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  gap: 12px; border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 8px; margin-bottom: 4px;
+}
+.edition-title { font-family: var(--display); font-weight: 900; font-size: 1.32rem; margin: 0; }
+.edition-cycle {
+  font-family: var(--mono); font-size: 0.68rem; font-weight: 700;
+  letter-spacing: 0.12em; color: var(--red); white-space: nowrap;
+}
+.edition-cycle:empty { display: none; }
+.edition-rows { list-style: none; margin: 0; padding: 0; }
+.edition-row {
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 7px 0; border-bottom: 1px dotted var(--hairline);
+}
+.edition-row:last-child { border-bottom: none; }
+.edition-desk {
+  font-family: var(--mono); font-weight: 700; font-size: 0.78rem;
+  letter-spacing: 0.04em; white-space: nowrap;
+}
+.edition-dots {
+  flex: 1 1 20px; min-width: 16px;
+  border-bottom: 2px dotted var(--faint); transform: translateY(-3px);
+}
+.edition-desc { font-size: 0.9rem; color: var(--ink-soft); }
+.edition-ref {
+  font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.08em;
+  color: var(--red); white-space: nowrap;
+}
+
+/* House Rules: a centred Fraunces header flanked by double rules,
+ * then the five standing orders — big red Fraunces numerals, one
+ * line each: bold rule, em dash, the rule in plain words. */
+.rules-head {
+  display: flex; align-items: center; gap: 14px;
+  font-family: var(--display); font-weight: 900; font-size: 1.28rem;
+  text-align: center; margin: 0 0 6px;
+}
+.rules-head::before, .rules-head::after {
+  content: ""; flex: 1; border-top: 4px double var(--ink);
+}
+.rules-list { list-style: none; margin: 0; padding: 0; }
+.rule {
+  display: flex; gap: 13px; align-items: baseline;
+  padding: 8px 0; border-bottom: 1px solid var(--hairline);
+}
+.rule:last-child { border-bottom: none; }
+.rule-num {
+  flex: 0 0 26px; font-family: var(--display); font-weight: 900;
+  font-size: 1.55rem; line-height: 1; color: var(--red);
+  font-variant-numeric: tabular-nums;
+}
+.rule-text { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
+.rule-text strong { color: var(--ink); }
+
 /* Front responsive steps (round 6): single column at every size;
  * type steps UP and the measure widens at tablet and desktop widths.
  * Fixed rem steps only — no vw sizing anywhere, so a phone reporting
@@ -227,6 +302,8 @@ h1, h2, .front-mast { font-family: var(--display); }
 .tape-block { animation: front-in 0.55s 0.56s ease both; }
 .front-story { animation: front-in 0.55s 0.64s ease both; }
 .explore-btn { animation: front-in 0.55s 0.72s ease both; }
+.edition-box { animation: front-in 0.55s 0.8s ease both; }
+.house-rules { animation: front-in 0.55s 0.87s ease both; }
 .front-footer { animation: front-in 0.5s 0.9s ease both; }
 .late-stamp { animation: stamp-slam 0.45s 0.72s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
 
@@ -588,6 +665,7 @@ a.card:hover { text-decoration: none; border-color: var(--ink); box-shadow: 4px 
    * element stands at its natural, fully visible state. */
   .plate-rule-top, .plate-rule-bottom, .front-mast, .front-tagline,
   .dateline, .h-line, .tape-block, .front-story, .explore-btn,
+  .edition-box, .house-rules,
   .front-footer, .late-stamp, .wire-dot { animation: none; }
   .late-stamp { opacity: 1; transform: rotate(-9deg); }
 }

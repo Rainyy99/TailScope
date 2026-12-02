@@ -714,5 +714,229 @@ class TestDesign6BigTape(unittest.TestCase):
         self.assertIn("tape-line-ok", proc.stdout)
 
 
+@unittest.skipUnless(NODE, "node not available")
+class TestDesign7LowerFold(unittest.TestCase):
+    """Fix round 7 (owner-approved mockup D): the front's empty lower
+    half is filled with newspaper furniture — an "Inside this
+    edition" index box (slim) whose numbers are printed by app.js
+    from the already-fetched payloads, and the bureau's five House
+    Rules as static brand text. The front's dynamic/furniture
+    additions are now exactly {big tape, index box, house rules};
+    the index rows are plain text (no links, no buttons) and no
+    number is baked into the template."""
+
+    CSS = (SITE / "assets" / "style.css").read_text(encoding="utf-8") \
+        if (SITE / "assets" / "style.css").exists() else ""
+
+    @classmethod
+    def setUpClass(cls):
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        cls.html = html
+        cls.front = html[html.index('id="view-front"'):html.index('id="view-app"')]
+        cls.fold = cls.front[cls.front.index('class="lower-fold"'):
+                             cls.front.index("</main>")]
+        cls.js = APP_JS.read_text(encoding="utf-8")
+
+    def test_lower_fold_markup_and_order(self):
+        front = self.front
+        for marker in ('class="lower-fold"', 'class="edition-box"',
+                       'class="house-rules"', "Inside this edition"):
+            self.assertIn(marker, front, f"lower-fold piece missing: {marker}")
+        # The fold sits below the Explore ticket, inside the front.
+        self.assertLess(front.index('id="explore-btn"'),
+                        front.index('class="lower-fold"'))
+        self.assertLess(front.index('class="edition-box"'),
+                        front.index('class="house-rules"'))
+        # Edition header carries an (initially empty) cycle slot —
+        # the number is derived by app.js, shared with the dateline.
+        self.assertIn('id="edition-cycle"', front)
+        self.assertIn('<span class="edition-cycle" id="edition-cycle"></span>',
+                      front)
+
+    def test_index_rows_structure(self):
+        fold = self.fold
+        self.assertEqual(fold.count('class="edition-row"'), 4)
+        desks = ["THE WIRE DESK", "THE PAPER DESK", "THE MORGUE",
+                 "WIRE SERVICE"]
+        refs = ["DESK 1", "DESK 2", "DESK 3", "DESK 4"]
+        positions = [fold.index(d) for d in desks]
+        self.assertEqual(positions, sorted(positions),
+                         "index rows out of order")
+        for ref in refs:
+            self.assertIn(ref, fold)
+        for el_id in ("edition-wire", "edition-paper", "edition-morgue"):
+            self.assertIn(f'id="{el_id}"', fold)
+        # The wire-service row is static brand text (no numbers in it).
+        self.assertIn("Verdicts for other bureaus", fold)
+
+    def test_no_numbers_baked_into_index_box(self):
+        box = self.fold[:self.fold.index('class="house-rules"')]
+        # No equity figure, no verdict count, no cycle number in the
+        # static template — those are data, printed by app.js or
+        # omitted. (DESK 1–4 references are furniture, not data.)
+        self.assertNotIn("$", box)
+        self.assertNotIn("CYCLE", box)
+        self.assertIsNone(re.search(r"\d+\s+verdicts", box),
+                          "verdict count baked into the index box")
+        self.assertIsNone(re.search(r"\d+\s+open", box),
+                          "open-position count baked into the index box")
+        self.assertIsNone(re.search(r"\d+\s+deaths?\s+filed", box),
+                          "death count baked into the index box")
+        # The static fallbacks are the honest numberless texts.
+        self.assertIn("verdicts, argued from both sides", box)
+        self.assertIn("ledger public", box)
+        self.assertIn("Filed with what the signals said at the time", box)
+
+    def test_index_rows_are_plain_text(self):
+        # The lower fold adds NO interactivity: no links, no buttons,
+        # no form controls. The Explore ticket stays the front's
+        # only action (plus the footer's repo link, outside the fold).
+        for token in ("<a ", "<button", "<input", "<select", "<form"):
+            self.assertNotIn(token, self.fold,
+                             f"interactive element in the lower fold: {token}")
+        # The only ids inside the fold are the four edition print slots.
+        ids = set(re.findall(r'id="([^"]+)"', self.fold))
+        self.assertEqual(ids, {"edition-cycle", "edition-wire",
+                               "edition-paper", "edition-morgue"})
+
+    def test_front_furniture_is_exactly_the_three_additions(self):
+        front = self.front
+        # Present: exactly the approved dynamic/furniture additions.
+        for marker in ('class="big-tape"', 'class="edition-box"',
+                       'class="house-rules"'):
+            self.assertIn(marker, front)
+        # Absent: every feature marker, as before (rounds 2/4/6 rule).
+        for marker in ("verdict-grid", "freshness-line", "stat-card",
+                       "track-body", "autopsy-body", "label-filters",
+                       "sort-select", "screener-status", "command",
+                       "<form", "<input", "<button"):
+            self.assertNotIn(marker, front,
+                             f"feature markup crept onto the front: {marker}")
+        self.assertEqual(front.count('class="explore-btn"'), 1)
+
+    def test_house_rules_verbatim(self):
+        fold = self.fold
+        self.assertEqual(fold.count('class="rule"'), 5)
+        self.assertEqual(fold.count('class="rule-num"'), 5)
+        for numeral in "12345":
+            self.assertIn(f'<span class="rule-num">{numeral}</span>', fold)
+        for title, body in (
+            ("Both sides, always",
+             "bull case and strongest bear case, printed together"),
+            ("Verdicts decay",
+             "an old STRONG is a rumour; verdicts are re-earned from fresh tape"),
+            ("We trade our own verdicts",
+             "on paper, in public, in the open ledger"),
+            ("Deaths get an autopsy",
+             "filed with what the signals said at the time"),
+            ("Your keys stay yours",
+             "the bureau never takes custody"),
+        ):
+            self.assertIn(title, fold, f"rule title missing: {title}")
+            self.assertIn(body, fold, f"rule body missing: {body}")
+
+    def test_lower_fold_styles(self):
+        css = self.CSS
+        # Index box top border is the nameplate double rule (5 + 1.5).
+        before = re.search(r"\.edition-box::before\s*\{([^}]*)\}",
+                           css).group(1)
+        self.assertIn("border-top: 5px", before)
+        self.assertIn("border-bottom: 1.5px", before)
+        head = re.search(r"\.edition-head\s*\{([^}]*)\}", css).group(1)
+        self.assertIn("border-bottom: 1.5px", head)
+        # Dotted leaders between desk and contents.
+        dots = re.search(r"\.edition-dots\s*\{([^}]*)\}", css).group(1)
+        self.assertIn("border-bottom: 2px dotted", dots)
+        self.assertIn("flex: 1", dots)
+        # House Rules header: centred, double rules on both flanks.
+        for pseudo in (".rules-head::before", ".rules-head::after"):
+            self.assertIn(pseudo, css)
+        flank = re.search(r"\.rules-head::before[^{]*\{([^}]*)\}",
+                          css).group(1)
+        self.assertIn("border-top: 4px double", flank)
+        head_rule = re.search(r"\.rules-head\s*\{([^}]*)\}", css).group(1)
+        self.assertIn("var(--display)", head_rule)
+        # Numerals: big Fraunces, ink-red.
+        num = re.search(r"\.rule-num\s*\{([^}]*)\}", css).group(1)
+        self.assertIn("var(--display)", num)
+        self.assertIn("var(--red)", num)
+        self.assertIn("font-size: 1.55rem", num)
+        # Choreography: the fold joins the entrance sequence, and
+        # reduced motion kills its animations like everything else.
+        self.assertRegex(css, r"\.edition-box\s*\{\s*animation:\s*front-in")
+        self.assertRegex(css, r"\.house-rules\s*\{\s*animation:\s*front-in")
+        rm = css[css.index("@media (prefers-reduced-motion: reduce)"):]
+        self.assertIn(".edition-box", rm)
+        self.assertIn(".house-rules", rm)
+
+    def test_edition_wiring_in_app_js(self):
+        js = self.js
+        for el_id in ("edition-cycle", "edition-wire",
+                      "edition-paper", "edition-morgue"):
+            self.assertIn(f'getElementById("{el_id}")', js)
+        self.assertIn("renderEdition()", js)
+        self.assertIn("editionFacts(state.index, state.agent, state.autopsy)", js)
+        # The cycle number is shared: deriveDateline stores it and
+        # both labels are formatted by the one helper.
+        self.assertIn("state.cycle = n", js)
+        self.assertIn('"WIRE OPEN · " + cycleLabel(n)', js)
+
+    def test_edition_helpers_in_node(self):
+        # editionFacts extracts only numbers a payload actually
+        # carries; the row texts print them (equity via fmtMoney:
+        # thousands separator + cents) or degrade by omission; the
+        # morgue wording covers 0 / 1 / many deaths; cycleLabel
+        # zero-pads and refuses junk.
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const idx = {{ count: 40, verdicts: [{{}}, {{}}] }};
+        const agent = {{ summary: {{ open_positions: 39, equity_usd: 9991.6 }} }};
+        const autopsy = {{ count: 0, autopsies: [] }};
+        const f = app.editionFacts(idx, agent, autopsy);
+        if (f.verdicts !== 40 || f.open !== 39 || f.equity !== 9991.6 || f.deaths !== 0)
+          throw new Error("facts wrong: " + JSON.stringify(f));
+        if (app.editionWireText(f) !== "40 verdicts, argued from both sides")
+          throw new Error("wire text: " + app.editionWireText(f));
+        if (app.editionPaperText(f) !== "39 open · equity $9,991.60 · ledger public")
+          throw new Error("paper text: " + app.editionPaperText(f));
+        if (app.editionMorgueText(f) !== "No deaths filed — yet")
+          throw new Error("morgue 0: " + app.editionMorgueText(f));
+        const dead = app.editionFacts(null, null, {{ count: 3, autopsies: [1, 2, 3] }});
+        if (app.editionMorgueText(dead) !== "3 deaths filed")
+          throw new Error("morgue 3: " + app.editionMorgueText(dead));
+        const one = app.editionFacts(null, null, {{ count: 1, autopsies: [1] }});
+        if (app.editionMorgueText(one) !== "1 death filed")
+          throw new Error("morgue 1: " + app.editionMorgueText(one));
+        const none = app.editionFacts(null, null, null);
+        if (none.verdicts !== null || none.open !== null ||
+            none.equity !== null || none.deaths !== null)
+          throw new Error("empty facts must be all null");
+        if (app.editionWireText(none) !== "verdicts, argued from both sides")
+          throw new Error("wire fallback: " + app.editionWireText(none));
+        if (app.editionPaperText(none) !== "ledger public")
+          throw new Error("paper fallback: " + app.editionPaperText(none));
+        if (app.editionMorgueText(none) !== "Filed with what the signals said at the time")
+          throw new Error("morgue fallback: " + app.editionMorgueText(none));
+        const partial = app.editionFacts(null, {{ summary: {{ equity_usd: 5 }} }}, null);
+        if (app.editionPaperText(partial) !== "equity $5.00 · ledger public")
+          throw new Error("paper partial invented an open count: " + app.editionPaperText(partial));
+        const junk = app.editionFacts({{ count: "40", verdicts: "nope" }},
+                                      {{ summary: {{ open_positions: "39" }} }},
+                                      {{ count: "0" }});
+        if (junk.verdicts !== null || junk.open !== null || junk.deaths !== null)
+          throw new Error("malformed payloads must yield null facts: " + JSON.stringify(junk));
+        if (app.cycleLabel(3) !== "CYCLE 03") throw new Error("cycleLabel pad");
+        if (app.cycleLabel(12) !== "CYCLE 12") throw new Error("cycleLabel 12");
+        if (app.cycleLabel(0) !== "" || app.cycleLabel(null) !== "" ||
+            app.cycleLabel("7") !== "")
+          throw new Error("cycleLabel must refuse junk");
+        console.log("edition-helpers-ok");
+        """
+        proc = subprocess.run([NODE, "-e", script], capture_output=True,
+                              text=True, timeout=30)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("edition-helpers-ok", proc.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()
