@@ -622,3 +622,175 @@ dynamic/furniture additions — the feature-marker ban is unchanged.
 ## Fix round 8 — Jupiter deep-link format
 
 Owner-reported and screenshot-verified: tapping "I'll execute it myself" on a token detail page opened jup.ag with Sell SOL / Buy USDC instead of SOL → the token. The mint in our data was always correct; the fault was the URL format — `jupiterUrl()` built the legacy path form `https://jup.ag/swap/SOL-<mint>`, which Jupiter's current app no longer parses, so it ignored the pair and fell back to its default SOL→USDC (rewriting the URL to `?buy=EPjFWdd5…`). The helper now builds Jupiter's current query format, `https://jup.ag/swap?sell=So11111111111111111111111111111111111111112&buy=<base_token_address>` (sell = wrapped SOL mint constant, buy = the verdict's `base_token_address`); the invalid-mint fallback to the pool's GeckoTerminal page is unchanged. A new regression test pins the exact URL for the STONK fixture mint (sell mint exact, buy mint exact, no `SOL-` path segment), the pre-existing helper test was updated to the new format, and the full suite passes 145/145 with `node --check` clean and a local smoke test returning 200 on the front, both assets, and the index/agent/autopsy/api/verdict/history JSON.
+
+## Fix round 9 — agent order slip
+
+Owner feedback on the round-2 executor panel: the "Let the agent
+execute" side read as a mere status label, not a prompt — "you're an
+agent, you should know what prompt an agent can read and what it has
+to do." Approved via mockup (two-layer slip), then built. The agent
+side of the detail view's executor panel is now an **order slip**:
+
+- **Header** — "ORDER TO THE PAPER DESK — THE INSTRUCTION THE AGENT
+  READS" (mono kicker, CSS-uppercased), with the desk's stance
+  stamped on the slip: POSITION OPEN (green) / QUEUED (gold) /
+  ORDER REFUSED (red), rotated stamp like the morgue's FILED stamp.
+- **INSTRUCTION block** (dark ink block, mono) — the natural-language
+  order, templated from the token's real pair and the desk's real
+  rules by `orderInstruction()`: "Open a $100 paper position in
+  <PAIR> if and only if the current verdict is STRONG with score
+  ≥ 70 and zero red flags. Exit at +50%, at −30%, or immediately if
+  a red flag appears or the verdict decays below 50. One position
+  per pool. Paper only — no real funds."
+- **JSON ticket block** — the same order structured, built by
+  `orderTicket()` and rendered as a `<pre>` whose textContent is
+  `JSON.stringify(ticket, null, 2)` (text, never markup):
+  `{order: "PAPER_BUY", pool, mint, stake_usd, entry: {label,
+  min_score, red_flags}, exit: {tp_pct, sl_pct, on_red_flag,
+  on_decay_below}, status}`. entry{} states the REQUIREMENTS (the
+  gates); status is the real stance from `agentStance`
+  (POSITION_OPEN / QUALIFIES / REFUSED / UNKNOWN).
+- **Checklist** — `orderChecks()` evaluates every entry condition
+  against the CURRENT verdict: label (names the actual label on
+  failure), score (names the actual score), red flags (names them,
+  humanised), and the price gate reported honestly as CYCLE TIME —
+  the verdict export carries no price, so the desk verifies a valid
+  price when the cycle runs, exactly as `agentStance` has always
+  treated it. No fake PASS.
+- **Status line per branch** — open: a HELD BY THE DESK block read
+  verbatim from api/agent.json (stake, entry price, opened-at,
+  entry verdict, unrealised P&L at last price, stale marker) plus
+  the track-record note; qualifies: "QUEUED — the desk opens this
+  at the next cycle (~2h) if the verdict still qualifies. Nothing
+  was ordered by this tap…"; refused: the failed conditions named
+  (stance reasons) + the rules-don't-bend note. Unknown stance (no
+  track record) prints NO slip — the previous honest message stays.
+
+**Rule numbers — provenance, nothing invented.** The slip's numbers
+are the paper agent's REAL locked rules from `tailscope/agent.py`.
+`agentRules()` reads `stake_usd` / `take_profit_pct` /
+`stop_loss_pct` live from api/agent.json's exported `rules` when
+they are numbers (today: 100 / 50 / −30); the score gates exist in
+the export only as prose, so they remain constants mirroring
+agent.py (OPEN_MIN_SCORE 70, CLOSE_SCORE_FLOOR 50, with
+STAKE_USD 100 / TP +50 / SL −30 as fallbacks). A test pins the
+app.js constants to the agent.py source text and to the exported
+agent.json values, so the slip cannot drift from the desk.
+
+Kept intact: both execute buttons; the self-execute side and its
+round-8 Jupiter query-format link + GeckoTerminal fallback; all
+element ids (the slip adds none — it renders inside the existing
+exec-reveal); textContent-only rendering (the JSON block included);
+reduced-motion (the stamp is a static rotation, no animation);
+responsive (JSON scrolls horizontally inside its block; the kicker
+reserves room for the stamp).
+
+## Tests (fix round 9)
+- `python3 -m unittest discover -s tests` → **149 tests, OK**
+  (145 + 4 new in `TestDesign9OrderSlip`).
+- New coverage: slip wiring + styles (kicker text, helpers, stamp
+  classes, JSON-as-text construction); rule-number provenance
+  (app.js constants == agent.py source == exported agent.json);
+  node-level helpers — `agentRules` payload-vs-fallback + stake
+  override, `orderInstruction` carries the real pair / stake /
+  thresholds, `orderTicket` deep-checked + JSON-round-tripped for
+  all three branches (+ UNKNOWN with no payload), `orderChecks`
+  pass/fail/cycle statuses with actual label/score/flags named,
+  `orderSlip` agreeing with `agentStance`; real-export sweep —
+  every live verdict's ticket status equals its stance kind and the
+  printed stake is the exported one.
+- Render suite: new `slip` mode boots three fixture pools and
+  clicks the agent button on each — open (POSITION OPEN stamp,
+  HELD BY THE DESK with the fixture P&L, ticket parses and matches
+  the verdict field-for-field), qualifies (QUEUED + "Nothing was
+  ordered by this tap", no held block), refused with an XSS pair
+  name (ORDER REFUSED, failures named, the name inert text in the
+  instruction, ticket parses, no SCRIPT/IMG created). The `xss`
+  mode now also clicks the agent button on the real malicious
+  fixture (AVOID / 12.5 / WASH_SIGNATURE): refused slip, name inert.
+  All six modes green (xss / badindex / empty / nav / front / slip).
+- `node --check site/assets/app.js` → clean. Local serve smoke
+  test: `/`, both assets, index/agent/autopsy/api JSON, api README,
+  and the top verdict's verdict + history files all 200.
+
+## Honest limits (unchanged)
+- Still no headless browser on the VM: the slip's stamp overlap,
+  JSON scroll and narrow-screen layout are verified by
+  construction + CSS rules + the DOM-stub render tests, not by
+  screenshot. The owner's phone click-through remains the final
+  visual gate.
+
+## Fix round 10 — full-audit fixes (AUDIT-fullsite.md F1–F10)
+
+Every finding of the full-site audit is fixed; each maps below.
+Suite: 158 tests green (149 baseline + 9 new), `node --check`
+clean, local serve smoke all 200 (and an unknown pool returns the
+host 404 the corrected docs now describe).
+
+- **F1 (MEDIUM) rotated-out pool dead-ends → archived detail.**
+  `renderDetail` now falls back, when the verdict file 404s (or
+  resolves not-ok), to the pool's history file: the detail renders
+  from the LATEST history entry under a dashed banner — "OFF THE
+  CURRENT WIRE — last verdict on file" — with the full history
+  timeline. The executor panel works off the same archived
+  verdict: an open position in agent.json renders the slip as
+  POSITION OPEN with the ticket carrying `basis:
+  "last_filed_verdict"` and a printed basis note; a gates-passing
+  archived verdict is explicitly NOT QUEUED (the desk acts only on
+  the current snapshot; stamp reads OFF THE WIRE). Neither file →
+  the honest "Pool not found" stays. Probed on real data: all 19
+  rotated-out open positions now resolve, and every history last
+  entry carries all fields the detail needs. Regression: render
+  mode `archived`.
+- **F2 (MEDIUM) malformed hash bricks boot → guarded decode.**
+  `route()` wraps `decodeURIComponent` in try/catch; an
+  undecodable pool hash is treated as an unknown route and lands
+  on the front, so the boot fetches always run. Regression:
+  render mode `badhash` boots on `#/pool/%E0%A4%A` and asserts
+  data loads and navigation still works.
+- **F3 (MEDIUM) README error-body promise → corrected docs.**
+  The export README (template in `tailscope/export_api.py` +
+  exported `site/api/README.md`, kept identical) now states the
+  static export returns the host's HTTP 404 for unknown pools;
+  the JSON error body exists only in the dynamic API
+  (`tailscope/api.py`) run as a live service. No behaviour change.
+- **F4 (MEDIUM) front staleness → honest dateline + tape label.**
+  New pure helper `snapshotStale` (same 12h `DECAY_STALE_MS`
+  threshold as the screener). `renderDateline()` prints "LAST
+  PRINTED <age>" in the dateline once the index lands; past the
+  threshold the wire status switches WIRE OPEN → WIRE QUIET (red,
+  `#dateline-cycle.wire-quiet`) and the tape label (now
+  `#tape-label`) reads "THE TAPE — LAST PRINTED <age> · THE WIRE
+  HAS BEEN QUIET". No snapshot timestamp → no age printed.
+  Regressions: helper branch tests + render mode `frontstale`
+  (fresh branch stays covered by mode `front`).
+- **F5 (LOW) detail fetch race → sequence guard.** `renderDetail`
+  takes a monotonically increasing token (`detailSeq`); every
+  async resolution checks it before touching the DOM, so a slow
+  chain for a previous pool can never overwrite the current one.
+- **F6 (LOW) slip wording → agent.py verbatim.** The INSTRUCTION
+  no longer says "immediately" (the word is gone from app.js):
+  exits are "evaluated only when a scoring cycle runs (about
+  every 2h)", in the code's priority order (red flag → decay →
+  TP/SL), and the decay exit is the full rule — label WEAK /
+  AVOID / INSUFFICIENT_DATA OR score below the floor. The JSON
+  ticket mirrors it: `exit.evaluated: "at_cycle"` +
+  `exit.decay_labels: ["WEAK","AVOID","INSUFFICIENT_DATA"]`
+  alongside the existing floor/TP/SL fields.
+- **F7 (LOW) track lede → all four gates.** The lede now reads
+  "STRONG with a score of at least 70, zero red flags and a valid
+  price" — matching agent.py and the README.
+- **F8 (LOW) README count claim → scoped.** The envelope sentence
+  now covers list/history only; a single-verdict response is "the
+  same envelope without `count`, the verdict itself under
+  `verdict`".
+- **F9 (COSMETIC) "-$0.00" → sign dropped at zero.** `fmtMoney`
+  normalises any value rounding to 0.00 to an unsigned "$0.00"
+  (`fmtSignedMoney` inherits it).
+- **F10 (COSMETIC) "Today's verdicts" → "Verdicts on the wire".**
+  The screener H1 no longer claims a calendar day; the freshness
+  line beneath it still prints the exact snapshot time.
+
+Harness note: the DOM stub in tests/render_test.js gained a
+faithful `classList.toggle` (real browsers have it; its absence
+made the new dateline code throw inside the stub only).

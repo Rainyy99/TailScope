@@ -35,10 +35,17 @@ here requires payment, an API key, or a wallet.
 - `reserve_in_usd`, `pool_created_at` — pool context (reserve may be null
   for brand-new pools)
 
-List / verdict / history responses are envelopes: `ok`, `kind`,
-`api_version`, `generated_at`, `snapshot_at` (when the served snapshot was
-scored), and `count`. An unknown pool address yields
-`{"ok": false, "error": "verdict_not_found", ...}`.
+List and history responses are envelopes: `ok`, `kind`, `api_version`,
+`generated_at`, `snapshot_at` (when the served snapshot was scored), and
+`count`. A single-verdict response is the same envelope without `count`,
+the verdict itself under `verdict`.
+
+Errors: this site serves the STATIC export. An unknown pool address has
+no file in the export, so the static host answers with its own HTTP 404
+(on GitHub Pages, an HTML error page) — the static export cannot return
+a JSON error body. The JSON error body
+`{"ok": false, "error": "verdict_not_found", ...}` exists only in the
+dynamic API (`tailscope/api.py`) when it is run as a live service.
 
 ## Agent track record (`agent.json`)
 

@@ -32,7 +32,7 @@
       <div class="late-stamp" aria-hidden="true">LATE EDITION</div>
       <h1 class="front-h"><span class="h-line">The tape never lies.</span> <span class="h-line h-line-2"><em>Plenty of tickers do.</em></span></h1>
       <div class="tape-block">
-        <p class="tape-label">THE TAPE — AS PRINTED THIS CYCLE</p>
+        <p class="tape-label" id="tape-label">THE TAPE — AS PRINTED THIS CYCLE</p>
         <div class="big-tape" aria-hidden="true">
           <div class="big-tape-track" id="big-tape-track"><span class="big-tape-chunk">THE TAPE NEVER LIES ···· READING THE LONG TAIL ···· EVERY VERDICT ARGUED FROM BOTH SIDES ···· PAPER TRADES, PUBLIC LEDGER ···· WHEN A VERDICT DIES, WE PUBLISH THE AUTOPSY ····&nbsp;</span><span class="big-tape-chunk">THE TAPE NEVER LIES ···· READING THE LONG TAIL ···· EVERY VERDICT ARGUED FROM BOTH SIDES ···· PAPER TRADES, PUBLIC LEDGER ···· WHEN A VERDICT DIES, WE PUBLISH THE AUTOPSY ····&nbsp;</span></div>
         </div>
@@ -141,7 +141,7 @@
     <div class="wire-head">
       <p class="back-line"><a href="#/">&larr; Front page</a></p>
       <p class="wire-kicker">The Wire Desk &middot; incoming</p>
-      <h1>Today&rsquo;s verdicts</h1>
+      <h1>Verdicts on the wire</h1>
       <p class="freshness" id="freshness-line">Loading the latest snapshot&hellip;</p>
     </div>
 
@@ -239,8 +239,8 @@
     <p class="band-kicker">Department &middot; Paper Desk</p>
     <h2>The Paper Desk &mdash; Public Ledger</h2>
     <p class="band-lede">The agent trades its own verdicts <strong>on paper</strong> at live
-    pool prices: it opens a $100 paper position when a verdict is STRONG with zero red
-    flags, and closes when the verdict decays, a red flag appears, or price hits
+    pool prices: it opens a $100 paper position when a verdict is STRONG with a
+    score of at least 70, zero red flags and a valid price, and closes when the verdict decays, a red flag appears, or price hits
     +50% / &minus;30%. Every action is recorded in an append-only ledger and published
     in full &mdash; the numbers below are derived from that ledger, so anyone can
     re-check them. Paper only: the agent holds no keys and signs nothing. Real

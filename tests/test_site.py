@@ -168,7 +168,11 @@ class TestJsSafety(unittest.TestCase):
                              ("badindex", "render-badindex-ok"),
                              ("empty", "render-empty-ok"),
                              ("nav", "render-nav-ok"),
-                             ("front", "render-front-ok")):
+                             ("front", "render-front-ok"),
+                             ("slip", "render-slip-ok"),
+                             ("archived", "render-archived-ok"),
+                             ("badhash", "render-badhash-ok"),
+                             ("frontstale", "render-frontstale-ok")):
             proc = subprocess.run([NODE, script, mode],
                                   capture_output=True, text=True, timeout=30)
             self.assertEqual(proc.returncode, 0, f"{mode}: {proc.stderr}")
@@ -892,9 +896,12 @@ class TestDesign7LowerFold(unittest.TestCase):
         self.assertIn("renderEdition()", js)
         self.assertIn("editionFacts(state.index, state.agent, state.autopsy)", js)
         # The cycle number is shared: deriveDateline stores it and
-        # both labels are formatted by the one helper.
+        # both labels are formatted by the one helper. (Fix round 10,
+        # F4: the dateline text itself is composed by renderDateline,
+        # which also prints the snapshot age / WIRE QUIET state.)
         self.assertIn("state.cycle = n", js)
-        self.assertIn('"WIRE OPEN · " + cycleLabel(n)', js)
+        self.assertIn("renderDateline()", js)
+        self.assertIn("snapshotStale(state.index, now)", js)
 
     def test_edition_helpers_in_node(self):
         # editionFacts extracts only numbers a payload actually
@@ -951,6 +958,318 @@ class TestDesign7LowerFold(unittest.TestCase):
                               text=True, timeout=30)
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("edition-helpers-ok", proc.stdout)
+
+
+@unittest.skipUnless(NODE, "node not available")
+class TestDesign9OrderSlip(unittest.TestCase):
+    """Fix round 9 (owner-approved mockup): the agent side of the
+    executor panel is a two-layer order slip — a natural-language
+    INSTRUCTION and the same order as a structured JSON ticket —
+    generated per token from the real verdict + track record, with
+    the entry checklist evaluated live and the desk's stance
+    (POSITION OPEN / QUEUED / ORDER REFUSED) stamped on it. The
+    printed rules are the paper agent's REAL locked rules
+    (tailscope/agent.py), read from api/agent.json where the export
+    carries them as numbers."""
+
+    def run_node(self, script):
+        proc = subprocess.run([NODE, "-e", script], capture_output=True,
+                              text=True, timeout=30)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        return proc.stdout
+
+    def test_slip_wiring_and_styles(self):
+        js = APP_JS.read_text(encoding="utf-8")
+        for marker in ("Order to the Paper Desk", "orderSlip",
+                       "orderTicket", "orderInstruction", "orderChecks",
+                       "agentRules", "POSITION OPEN", "QUEUED",
+                       "ORDER REFUSED", "HELD BY THE DESK",
+                       "Nothing was ordered by this tap"):
+            self.assertIn(marker, js, f"slip wiring missing: {marker}")
+        # The JSON ticket is a <pre> filled with a stringified ticket
+        # (textContent via the el() helper) — never markup.
+        self.assertIn("JSON.stringify(data.ticket, null, 2)", js)
+        self.assertIn('"pre", "slip-json"', js)
+        css = (SITE / "assets" / "style.css").read_text(encoding="utf-8")
+        for marker in (".order-slip", ".slip-stamp", ".stamp-open",
+                       ".stamp-qualifies", ".stamp-refused",
+                       ".slip-kicker", ".slip-instruction",
+                       ".slip-instr-label", ".slip-json", ".slip-check",
+                       ".slip-check-status.pass", ".slip-check-status.fail",
+                       ".slip-check-status.cycle", ".slip-held",
+                       ".slip-status-line"):
+            self.assertIn(marker, css, f"slip style missing: {marker}")
+        # Both execute choices survive, self side untouched.
+        self.assertIn("I'll execute it myself", js)
+        self.assertIn("Let the agent execute", js)
+
+    def test_slip_rule_numbers_match_agent_py(self):
+        # The fallbacks in app.js must equal the locked constants in
+        # tailscope/agent.py — the slip may not invent its numbers.
+        py = (ROOT / "tailscope" / "agent.py").read_text(encoding="utf-8")
+        for marker in ("STAKE_USD = 100.00", "OPEN_MIN_SCORE = 70.0",
+                       "CLOSE_SCORE_FLOOR = 50.0", "TAKE_PROFIT_PCT = 50.0",
+                       "STOP_LOSS_PCT = -30.0"):
+            self.assertIn(marker, py, f"agent.py locked rule moved: {marker}")
+        js = APP_JS.read_text(encoding="utf-8")
+        for marker in ("AGENT_TAKE_PROFIT_PCT = 50", "AGENT_STOP_LOSS_PCT = -30",
+                       "AGENT_DECAY_FLOOR = 50", "AGENT_DEFAULT_STAKE_USD = 100",
+                       "AGENT_OPEN_MIN_SCORE = 70"):
+            self.assertIn(marker, js, f"app.js rule mirror missing: {marker}")
+        # And the exported track record carries the same numbers.
+        agent = load_json(API / "agent.json")
+        self.assertEqual(agent["rules"]["stake_usd"], 100.0)
+        self.assertEqual(agent["rules"]["take_profit_pct"], 50.0)
+        self.assertEqual(agent["rules"]["stop_loss_pct"], -30.0)
+
+    def test_slip_helpers_on_fixtures(self):
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const ADDR = "C".repeat(40), QADDR = "D".repeat(40), BADDR = "E".repeat(40);
+        const agent = {{
+          ok: true, kind: "agent_track_record",
+          rules: {{ stake_usd: 100, take_profit_pct: 50, stop_loss_pct: -30 }},
+          open_positions: [{{ pool_address: ADDR, stake_usd: 100 }}],
+          closed_positions: [], entries: []
+        }};
+        const open = {{ pool_address: ADDR, base_token_address: ADDR,
+                        name: "OpenCoin / SOL", label: "STRONG", score: 96.92,
+                        red_flags: [] }};
+        const qual = {{ pool_address: QADDR, base_token_address: QADDR,
+                        name: "QualCoin / SOL", label: "STRONG", score: 88.4,
+                        red_flags: [] }};
+        const bad  = {{ pool_address: BADDR, base_token_address: BADDR,
+                        name: "BadCoin / SOL", label: "AVOID", score: 12.5,
+                        red_flags: ["WASH_SIGNATURE"] }};
+
+        // Rules: payload numbers win; absent payload -> locked constants.
+        const r = app.agentRules(agent);
+        if (r.stakeUsd !== 100 || r.tpPct !== 50 || r.slPct !== -30 ||
+            r.minScore !== 70 || r.decayFloor !== 50)
+          throw new Error("rules from payload: " + JSON.stringify(r));
+        const r0 = app.agentRules(null);
+        if (r0.stakeUsd !== 100 || r0.tpPct !== 50 || r0.slPct !== -30)
+          throw new Error("rules fallback: " + JSON.stringify(r0));
+        const rBig = app.agentRules({{ ok: true, rules: {{ stake_usd: 250 }} }});
+        if (rBig.stakeUsd !== 250) throw new Error("stake override ignored");
+
+        // Instruction: real pair, real stake, real thresholds.
+        // (Fix round 10, F6: exits are cycle-time only, in agent.py's
+        // priority order, with the full decay rule — never
+        // "immediately", never score-only.)
+        const instr = app.orderInstruction(qual, r);
+        for (const needle of ["QualCoin / SOL", "$100", "if and only if",
+                              "STRONG", "≥ 70", "+50%", "−30%",
+                              "scoring cycle runs", "has appeared",
+                              "has decayed", "INSUFFICIENT_DATA",
+                              "below 50", "One position per pool",
+                              "Paper only"])
+          if (!instr.includes(needle)) throw new Error("instruction missing '" + needle + "': " + instr);
+        if (instr.includes("immediately")) throw new Error("instruction must not promise immediate exits");
+        if (!app.orderInstruction(qual, rBig).includes("$250"))
+          throw new Error("instruction must print the payload stake");
+
+        // Ticket: structured order, JSON-round-trippable, per branch.
+        function checkTicket(v, payload, status) {{
+          const t = app.orderTicket(v, payload);
+          const back = JSON.parse(JSON.stringify(t));
+          if (back.order !== "PAPER_BUY") throw new Error("ticket order");
+          if (back.pool !== v.pool_address) throw new Error("ticket pool");
+          if (back.mint !== v.base_token_address) throw new Error("ticket mint");
+          if (back.stake_usd !== 100) throw new Error("ticket stake: " + back.stake_usd);
+          if (back.entry.label !== "STRONG" || back.entry.min_score !== 70 ||
+              back.entry.red_flags !== 0)
+            throw new Error("ticket entry: " + JSON.stringify(back.entry));
+          if (back.exit.tp_pct !== 50 || back.exit.sl_pct !== -30 ||
+              back.exit.on_red_flag !== true || back.exit.on_decay_below !== 50)
+            throw new Error("ticket exit: " + JSON.stringify(back.exit));
+          // F6: the ticket mirrors the instruction — cycle-time
+          // evaluation and the full decay label set.
+          if (back.exit.evaluated !== "at_cycle")
+            throw new Error("ticket exit timing: " + JSON.stringify(back.exit));
+          if (JSON.stringify(back.exit.decay_labels) !== '["WEAK","AVOID","INSUFFICIENT_DATA"]')
+            throw new Error("ticket decay labels: " + JSON.stringify(back.exit));
+          if (back.basis !== undefined)
+            throw new Error("live ticket must not carry an archived basis");
+          if (back.status !== status)
+            throw new Error("ticket status " + back.status + ", want " + status);
+        }}
+        checkTicket(open, agent, "POSITION_OPEN");
+        checkTicket(qual, agent, "QUALIFIES");
+        checkTicket(bad, agent, "REFUSED");
+        checkTicket(qual, null, "UNKNOWN");
+        // F1: an archived slip marks its basis on the ticket.
+        const archT = app.orderTicket(qual, agent, {{ archived: true }});
+        if (archT.basis !== "last_filed_verdict")
+          throw new Error("archived ticket basis: " + JSON.stringify(archT));
+
+        // Checklist: evaluated against the CURRENT verdict; the
+        // price gate is a cycle-time check, never a fake pass.
+        const qc = app.orderChecks(qual, r).map(c => c.status);
+        if (JSON.stringify(qc) !== '["pass","pass","pass","cycle"]')
+          throw new Error("qual checks: " + JSON.stringify(qc));
+        const bc = app.orderChecks(bad, r);
+        if (JSON.stringify(bc.map(c => c.status)) !== '["fail","fail","fail","cycle"]')
+          throw new Error("bad checks: " + JSON.stringify(bc.map(c => c.status)));
+        if (!bc[0].text.includes("AVOID")) throw new Error("label check must name the actual label");
+        if (!bc[1].text.includes("12.5")) throw new Error("score check must name the actual score");
+        if (!bc[2].text.includes("Wash-trading signature"))
+          throw new Error("flag check must name the flags: " + bc[2].text);
+        if (!bc[3].text.includes("cycle time"))
+          throw new Error("price check must be honest about cycle time");
+
+        // Bundle agrees with agentStance on every branch.
+        if (app.orderSlip(open, agent).stance.kind !== "open") throw new Error("slip open");
+        if (app.orderSlip(qual, agent).stance.kind !== "qualifies") throw new Error("slip qual");
+        if (app.orderSlip(bad, agent).stance.kind !== "refused") throw new Error("slip bad");
+        console.log("slip-helpers-ok");
+        """
+        self.assertIn("slip-helpers-ok", self.run_node(script))
+
+    def test_slip_statuses_on_real_exports(self):
+        # Over the REAL exports: every verdict's ticket status must
+        # equal its agentStance kind, and the printed stake must be
+        # the track record's own exported stake.
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const agent = require({json.dumps(str(API / "agent.json"))});
+        const index = require({json.dumps(str(API / "index.json"))});
+        const MAP = {{ open: "POSITION_OPEN", qualifies: "QUALIFIES",
+                       refused: "REFUSED", unknown: "UNKNOWN" }};
+        if (app.agentRules(agent).stakeUsd !== agent.rules.stake_usd)
+          throw new Error("stake must come from the exported rules");
+        for (const v of index.verdicts) {{
+          const t = app.orderTicket(v, agent);
+          const want = MAP[app.agentStance(v, agent).kind];
+          if (t.status !== want)
+            throw new Error("status mismatch for " + v.pool_address +
+                            ": " + t.status + " vs " + want);
+          if (t.pool !== v.pool_address) throw new Error("ticket pool mismatch");
+          const instr = app.orderInstruction(v, app.agentRules(agent));
+          if (!instr.includes(v.name || "this pool"))
+            throw new Error("instruction must name the real pair");
+        }}
+        console.log("slip-real-ok:" + index.verdicts.length);
+        """
+        out = self.run_node(script)
+        self.assertIn("slip-real-ok:", out)
+
+
+@unittest.skipUnless(NODE, "node not available")
+class TestDesign10FullAuditFixes(unittest.TestCase):
+    """Fix round 10 — the AUDIT-fullsite.md findings F1–F10:
+    F1 rotated-out pools render an archived detail from history;
+    F2 a malformed pool hash can no longer brick the boot;
+    F3/F8 the API README tells the truth about the static export
+    (HTTP 404, no JSON error body; verdict envelope has no count);
+    F4 the front prints snapshot age and goes WIRE QUIET when stale;
+    F5 the detail view drops out-of-order fetch resolutions;
+    F6 the slip's exits are cycle-time with agent.py's full decay
+    rule; F7 the track lede states all four open gates; F9 fmtMoney
+    never prints "-$0.00"; F10 the screener heading is time-honest.
+    (Render-level regressions for F1/F2/F4 live in render_test.js
+    modes archived / badhash / frontstale, wired into
+    TestJsSafety.test_headless_render_modes.)"""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.js = APP_JS.read_text(encoding="utf-8")
+        cls.html = INDEX_HTML.read_text(encoding="utf-8")
+        cls.css = (SITE / "assets" / "style.css").read_text(encoding="utf-8")
+
+    def run_node(self, script):
+        proc = subprocess.run([NODE, "-e", script], capture_output=True,
+                              text=True, timeout=30)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        return proc.stdout
+
+    def test_f1_archived_detail_wiring(self):
+        js = self.js
+        for marker in ("OFF THE CURRENT WIRE — last verdict on file",
+                       "{ archived: true }", "last_filed_verdict",
+                       "NOT QUEUED", "OFF THE WIRE"):
+            self.assertIn(marker, js, f"F1 wiring missing: {marker}")
+        self.assertIn(".archived-banner", self.css)
+        self.assertIn(".archived-title", self.css)
+
+    def test_f2_decode_guard(self):
+        js = self.js
+        self.assertIn("try {", js)
+        self.assertIn("poolAddr = decodeURIComponent(m[1])", js)
+        # The unguarded boot path must be gone.
+        self.assertNotIn("renderDetail(decodeURIComponent(m[1]))", js)
+
+    def test_f5_detail_sequence_guard(self):
+        js = self.js
+        self.assertIn("var detailSeq = 0", js)
+        self.assertIn("var seq = ++detailSeq", js)
+        self.assertIn("if (seq !== detailSeq) return", js)
+
+    def test_f3_f8_readme_truth(self):
+        template = (ROOT / "tailscope" / "export_api.py").read_text(encoding="utf-8")
+        exported = (API / "README.md").read_text(encoding="utf-8")
+        for doc, name in ((template, "template"), (exported, "exported README")):
+            self.assertNotIn("An unknown pool address yields", doc,
+                             f"F3: {name} still promises the JSON error body")
+            self.assertIn("HTTP 404", doc, f"F3: {name} must state the static 404")
+            self.assertIn("dynamic API", doc,
+                          f"F3: {name} must scope the JSON body to the dynamic API")
+            self.assertIn("List and history responses are envelopes", doc,
+                          f"F8: {name} envelope sentence")
+            self.assertIn("without `count`", doc,
+                          f"F8: {name} must exclude verdict from the count claim")
+
+    def test_f4_front_staleness_helper(self):
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const now = Date.parse("2026-12-03T12:00:00Z");
+        const idx = (h) => ({{ snapshot_at: new Date(now - h * 3600000).toISOString() }});
+        if (app.snapshotStale(idx(1), now) !== false) throw new Error("1h must be fresh");
+        if (app.snapshotStale(idx(12), now) !== false) throw new Error("exactly 12h is not yet stale");
+        if (app.snapshotStale(idx(13), now) !== true) throw new Error("13h must be stale");
+        if (app.snapshotStale(idx(72), now) !== true) throw new Error("72h must be stale");
+        if (app.snapshotStale(null, now) !== false) throw new Error("no payload -> unknown, not stale");
+        if (app.snapshotStale({{}}, now) !== false) throw new Error("no snapshot_at -> not stale");
+        if (app.snapshotStale({{ snapshot_at: "junk" }}, now) !== false)
+          throw new Error("unparseable snapshot_at -> not stale");
+        console.log("front-stale-ok");
+        """
+        self.assertIn("front-stale-ok", self.run_node(script))
+        # Wiring: dateline + tape label are reprinted from the index.
+        for marker in ('getElementById("tape-label")', "WIRE QUIET",
+                       "LAST PRINTED", "THE WIRE HAS BEEN QUIET",
+                       "renderDateline()"):
+            self.assertIn(marker, self.js, f"F4 wiring missing: {marker}")
+        self.assertIn('id="tape-label"', self.html)
+        self.assertIn("#dateline-cycle.wire-quiet", self.css)
+
+    def test_f6_no_immediate_exits_anywhere(self):
+        self.assertNotIn("immediately", self.js,
+                         "F6: the slip must not promise immediate exits")
+        self.assertIn("evaluated only when a scoring cycle runs", self.js)
+
+    def test_f7_track_lede_states_all_gates(self):
+        track = self.html[self.html.index('id="track"'):self.html.index('id="autopsy"')]
+        self.assertIn("score of at least 70", track)
+        self.assertIn("zero red flags and a valid price", track)
+
+    def test_f9_fmt_money_negative_zero(self):
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        if (app.fmtMoney(-0.001) !== "$0.00") throw new Error("fmtMoney -0.001: " + app.fmtMoney(-0.001));
+        if (app.fmtMoney(-0.004) !== "$0.00") throw new Error("fmtMoney -0.004: " + app.fmtMoney(-0.004));
+        if (app.fmtMoney(-0.01) !== "-$0.01") throw new Error("fmtMoney -0.01: " + app.fmtMoney(-0.01));
+        if (app.fmtMoney(0) !== "$0.00") throw new Error("fmtMoney 0");
+        if (app.fmtSignedMoney(-0.001) !== "$0.00")
+          throw new Error("fmtSignedMoney -0.001: " + app.fmtSignedMoney(-0.001));
+        if (app.fmtSignedMoney(-42.5) !== "-$42.50") throw new Error("fmtSignedMoney real negative");
+        console.log("money-zero-ok");
+        """
+        self.assertIn("money-zero-ok", self.run_node(script))
+
+    def test_f10_heading_time_honest(self):
+        self.assertNotIn("Today&rsquo;s verdicts", self.html)
+        self.assertIn("<h1>Verdicts on the wire</h1>", self.html)
 
 
 if __name__ == "__main__":

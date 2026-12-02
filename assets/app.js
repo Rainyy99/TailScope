@@ -63,6 +63,18 @@ function decayStatus(verdictAtIso, nowMs) {
   return "dead";
 }
 
+/* F4: the front page's staleness test — the SAME 12h threshold the
+ * screener's freshness line uses (DECAY_STALE_MS). True only when a
+ * snapshot timestamp exists and is older than the threshold; a
+ * missing/unparseable snapshot is not "stale", it is unknown, and
+ * the front simply prints no age for it. */
+function snapshotStale(indexPayload, nowMs) {
+  if (!indexPayload || !indexPayload.snapshot_at) return false;
+  var t = parseTime(indexPayload.snapshot_at);
+  if (t === null) return false;
+  return nowMs - t > DECAY_STALE_MS;
+}
+
 function flagText(code) {
   if (Object.prototype.hasOwnProperty.call(FLAG_TEXT, code)) return FLAG_TEXT[code];
   return String(code).toLowerCase().replace(/_/g, " ");
@@ -108,9 +120,11 @@ function fmtMoney(value) {
   if (value === null || value === undefined || typeof value !== "number" || !isFinite(value)) {
     return "unknown";
   }
-  var sign = value < 0 ? "-$" : "$";
   var parts = Math.abs(value).toFixed(2).split(".");
   parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  /* F9: a value that rounds to zero carries no sign — "-$0.00" is a
+   * printing artefact, not a loss. */
+  var sign = value < 0 && parts.join(".") !== "0.00" ? "-$" : "$";
   return sign + parts.join(".");
 }
 
@@ -200,6 +214,155 @@ function agentStance(verdict, agentPayload) {
   }
   if (reasons.length > 0) return { kind: "refused", reasons: reasons };
   return { kind: "qualifies" };
+}
+
+/* The agent's remaining locked rules (tailscope/agent.py), mirrored
+ * as constants for the order slip's exit side. api/agent.json's
+ * exported rules carry stake_usd / take_profit_pct / stop_loss_pct
+ * as numbers (agentRules reads those live); the score gates exist
+ * in the export only as prose, so they stay constants here —
+ * AGENT_OPEN_MIN_SCORE above and the decay floor below (agent.py
+ * CLOSE_SCORE_FLOOR, TAKE_PROFIT_PCT, STOP_LOSS_PCT, STAKE_USD). */
+var AGENT_TAKE_PROFIT_PCT = 50;
+var AGENT_STOP_LOSS_PCT = -30;
+var AGENT_DECAY_FLOOR = 50;
+var AGENT_DEFAULT_STAKE_USD = 100;
+
+function _ruleNumber(rules, key, fallback) {
+  var v = rules && typeof rules === "object" ? rules[key] : null;
+  return typeof v === "number" && isFinite(v) ? v : fallback;
+}
+
+/* The rules the order slip prints, resolved from the track record's
+ * own exported config where it carries numbers, else the locked
+ * constants from tailscope/agent.py. Never invented: every number
+ * here is either in api/agent.json or in agent.py. */
+function agentRules(agentPayload) {
+  var rules = agentPayload && agentPayload.ok === true ? agentPayload.rules : null;
+  return {
+    stakeUsd: _ruleNumber(rules, "stake_usd", AGENT_DEFAULT_STAKE_USD),
+    minScore: AGENT_OPEN_MIN_SCORE,
+    decayFloor: AGENT_DECAY_FLOOR,
+    tpPct: _ruleNumber(rules, "take_profit_pct", AGENT_TAKE_PROFIT_PCT),
+    slPct: _ruleNumber(rules, "stop_loss_pct", AGENT_STOP_LOSS_PCT)
+  };
+}
+
+function _rulePct(v) {
+  var n = Math.round(Math.abs(v) * 100) / 100;
+  return (v < 0 ? "−" : "+") + n + "%";
+}
+
+/* The slip's checklist: every entry condition of the agent's locked
+ * open rules, evaluated against the CURRENT verdict. The price gate
+ * cannot be evaluated here — the verdict export carries no price —
+ * so it is reported as a cycle-time check, exactly as agentStance
+ * treats it: the desk verifies a valid price when the cycle runs. */
+function orderChecks(verdict, rules) {
+  rules = rules || agentRules(null);
+  var checks = [];
+  var label = verdict && verdict.label ? String(verdict.label) : "unknown";
+  checks.push({
+    text: label === "STRONG" ? "Label is STRONG"
+      : "Label is " + label.replace(/_/g, " ") + ", not STRONG",
+    status: label === "STRONG" ? "pass" : "fail"
+  });
+  var scoreOk = !!verdict && typeof verdict.score === "number" &&
+    isFinite(verdict.score) && verdict.score >= rules.minScore;
+  checks.push({
+    text: scoreOk
+      ? "Score " + fmtScore(verdict.score) + " ≥ " + rules.minScore
+      : "Score " + fmtScore(verdict && verdict.score) + " is below the " +
+        rules.minScore + " minimum",
+    status: scoreOk ? "pass" : "fail"
+  });
+  var flags = verdict && Array.isArray(verdict.red_flags) ? verdict.red_flags : [];
+  checks.push({
+    text: flags.length === 0
+      ? "Red flags: 0"
+      : "Red flags: " + flags.length + " — " + flags.map(flagText).join("; "),
+    status: flags.length === 0 ? "pass" : "fail"
+  });
+  checks.push({
+    text: "Valid live price — verified by the desk at cycle time " +
+      "(the verdict export carries no price)",
+    status: "cycle"
+  });
+  return checks;
+}
+
+/* The natural-language half of the order: one instruction an agent
+ * (or a reader) can act on, templated from the verdict's real pair
+ * and the desk's real rules. This is the same rule set the paper
+ * agent runs every cycle — printed per token, not decoration.
+ * F6: the exit side mirrors agent.py exactly — exits are evaluated
+ * ONLY when a scoring cycle runs (~2h), never in real time, in the
+ * code's priority order (red flags, then verdict decay, then
+ * take-profit / stop-loss), and the decay exit is the code's full
+ * rule: label WEAK / AVOID / INSUFFICIENT_DATA OR score below the
+ * floor — not score alone, and never in real time. */
+function orderInstruction(verdict, rules) {
+  rules = rules || agentRules(null);
+  var pair = (verdict && verdict.name) || "this pool";
+  var stake = rules.stakeUsd % 1 === 0 ? "$" + rules.stakeUsd
+    : fmtMoney(rules.stakeUsd);
+  return "Open a " + stake + " paper position in " + pair +
+    " if and only if the current verdict is STRONG with score ≥ " +
+    rules.minScore + " and zero red flags. Nothing exits in real " +
+    "time — exits are evaluated only when a scoring cycle runs " +
+    "(about every 2h). At the next cycle, close the position if a " +
+    "red flag has appeared, or the verdict has decayed (label WEAK, " +
+    "AVOID or INSUFFICIENT_DATA, or score below " + rules.decayFloor +
+    "), or the price return reaches " + _rulePct(rules.tpPct) +
+    " (take-profit) or " + _rulePct(rules.slPct) + " (stop-loss). " +
+    "One position per pool. Paper only — no real funds.";
+}
+
+var ORDER_STATUS = {
+  open: "POSITION_OPEN", qualifies: "QUALIFIES",
+  refused: "REFUSED", unknown: "UNKNOWN"
+};
+
+/* The structured half of the order: the same instruction as a
+ * machine-readable ticket. entry{} states the REQUIREMENTS (the
+ * gates), exit{} the locked exit rules; status is the desk's real
+ * stance from agentStance — never a claim that a tap ordered
+ * anything. F6: exit{} mirrors the instruction (and agent.py)
+ * exactly — evaluation happens at cycle time, and the decay exit
+ * carries the code's label set alongside the score floor. When the
+ * slip is printed for a rotated-out pool (fix round 10, F1), opts
+ * marks the ticket's basis as the last filed verdict. */
+function orderTicket(verdict, agentPayload, opts) {
+  var rules = agentRules(agentPayload);
+  var stance = agentStance(verdict, agentPayload);
+  var ticket = {
+    order: "PAPER_BUY",
+    pool: verdict ? verdict.pool_address : null,
+    mint: verdict ? (verdict.base_token_address || null) : null,
+    stake_usd: rules.stakeUsd,
+    entry: { label: "STRONG", min_score: rules.minScore, red_flags: 0 },
+    exit: {
+      evaluated: "at_cycle",
+      tp_pct: rules.tpPct, sl_pct: rules.slPct,
+      on_red_flag: true, on_decay_below: rules.decayFloor,
+      decay_labels: ["WEAK", "AVOID", "INSUFFICIENT_DATA"]
+    },
+    status: ORDER_STATUS[stance.kind] || "UNKNOWN"
+  };
+  if (opts && opts.archived) ticket.basis = "last_filed_verdict";
+  return ticket;
+}
+
+/* Everything the order slip renders, in one pure bundle. */
+function orderSlip(verdict, agentPayload, opts) {
+  var rules = agentRules(agentPayload);
+  return {
+    rules: rules,
+    stance: agentStance(verdict, agentPayload),
+    checks: orderChecks(verdict, rules),
+    instruction: orderInstruction(verdict, rules),
+    ticket: orderTicket(verdict, agentPayload, opts)
+  };
 }
 
 function filterVerdicts(verdicts, label) {
@@ -400,6 +563,7 @@ function initApp() {
     app: document.getElementById("view-app"),
     explore: document.getElementById("explore-btn"),
     datelineCycle: document.getElementById("dateline-cycle"),
+    tapeLabel: document.getElementById("tape-label"),
     bigTapeTrack: document.getElementById("big-tape-track"),
     editionCycle: document.getElementById("edition-cycle"),
     editionWire: document.getElementById("edition-wire"),
@@ -573,7 +737,14 @@ function initApp() {
     });
   }
 
+  /* F5: every renderDetail call takes a sequence token; async
+   * resolutions check it before touching the DOM, so a slow chain
+   * for pool A can never overwrite the detail of pool B the visitor
+   * has already navigated to. */
+  var detailSeq = 0;
+
   function renderDetail(address) {
+    var seq = ++detailSeq;
     els.detailBody.replaceChildren();
     hideStatus(els.detailStatus);
 
@@ -584,40 +755,63 @@ function initApp() {
     }
     showStatus(els.detailStatus, "Loading verdict…", "Fetching the two-sided verdict for this pool.", false);
 
-    var verdictReq = fetchJson("api/verdicts/" + address + ".json");
+    var verdictReq = fetchJson("api/verdicts/" + address + ".json").then(
+      function (p) { return { payload: p }; },
+      function (err) { return { error: err }; }
+    );
     var historyReq = fetchJson("api/history/" + address + ".json").then(
       function (h) { return h; },
-      function () { return null; } // history is an enhancement; verdict still renders
+      function () { return null; } // history failure degrades, never blocks
     );
     var agentReq = fetchJson("api/agent.json").then(
       function (a) { return a; },
       function () { return null; } // stance degrades to "unknown"; verdict still renders
     );
 
-    verdictReq.then(function (payload) {
-      if (!payload || payload.ok !== true || !payload.verdict) {
-        showStatus(els.detailStatus, "Pool not found",
-          "No verdict has been issued for this pool in the current snapshot.", true);
+    Promise.all([verdictReq, historyReq, agentReq]).then(function (res) {
+      if (seq !== detailSeq) return; // a newer navigation owns the view
+      var vRes = res[0], historyPayload = res[1], agentPayload = res[2];
+
+      if (vRes.payload && vRes.payload.ok === true && vRes.payload.verdict) {
+        hideStatus(els.detailStatus);
+        buildDetail(vRes.payload.verdict, historyPayload, agentPayload, null);
         return;
       }
-      hideStatus(els.detailStatus);
-      historyReq.then(function (historyPayload) {
-        agentReq.then(function (agentPayload) {
-          buildDetail(payload.verdict, historyPayload, agentPayload);
-        });
-      });
-    }).catch(function (err) {
-      if (err && err.status === 404) {
-        showStatus(els.detailStatus, "Pool not found",
-          "No verdict file exists for this pool — it is not in the current snapshot.", true);
-      } else {
+
+      /* F1: no current verdict file — the pool has rotated out of
+       * the snapshot. If a history file exists, the detail renders
+       * from its LATEST entry, labelled as the last verdict on
+       * file, instead of dead-ending on "Pool not found": the
+       * track record and the autopsy feed link here for exactly
+       * these pools, and their history is real. Nothing is
+       * fabricated — the archived entry is the pool's own last
+       * filed verdict, decay and all. */
+      var verdictMissing = !!vRes.payload ||
+        (vRes.error && vRes.error.status === 404);
+      var entries = historyPayload && historyPayload.ok === true &&
+        Array.isArray(historyPayload.history) ? historyPayload.history : [];
+      if (verdictMissing && entries.length > 0) {
+        hideStatus(els.detailStatus);
+        buildDetail(entries[entries.length - 1], historyPayload,
+          agentPayload, { archived: true });
+        return;
+      }
+
+      if (vRes.error && vRes.error.status !== 404) {
         showStatus(els.detailStatus, "Could not load this verdict",
           "The verdict file could not be fetched or parsed. Check your connection and reload.", true);
+      } else if (vRes.payload) {
+        showStatus(els.detailStatus, "Pool not found",
+          "No verdict has been issued for this pool in the current snapshot.", true);
+      } else {
+        showStatus(els.detailStatus, "Pool not found",
+          "No verdict file exists for this pool — it is not in the current snapshot.", true);
       }
     });
   }
 
-  function buildDetail(v, historyPayload, agentPayload) {
+  function buildDetail(v, historyPayload, agentPayload, opts) {
+    var archived = !!(opts && opts.archived);
     var body = els.detailBody;
     body.replaceChildren();
     var now = Date.now();
@@ -635,6 +829,21 @@ function initApp() {
       " · Pool created: " + (v.pool_created_at ? fmtUtc(v.pool_created_at) : "unknown") +
       " · Verdict issued: " + fmtUtc(v.verdict_at) + " (" + fmtAge(v.verdict_at, now) + ")"));
 
+    if (archived) {
+      /* F1: the rotated-out label — this page is the pool's last
+       * filed verdict, not a current one, and it says so before
+       * anything else on the page can be mistaken for live data. */
+      var banner = el("div", "archived-banner");
+      banner.appendChild(el("p", "archived-title",
+        "OFF THE CURRENT WIRE — last verdict on file"));
+      banner.appendChild(el("p", "detail-sub",
+        "This pool rotated out of the current snapshot, so there is no " +
+        "current verdict for it. What follows is the last verdict the " +
+        "bureau filed for it — kept on the record with its full history " +
+        "below, not a live call."));
+      head.appendChild(banner);
+    }
+
     var scoreRow = el("div", "detail-score-row");
     var big = el("span", "detail-score", fmtScore(v.score));
     big.style.color = scoreColor(v.score);
@@ -649,7 +858,7 @@ function initApp() {
      * themselves (a Jupiter deep-link they sign in their own wallet)
      * or the paper agent (whose real stance is read from the public
      * track record — never fabricated). */
-    body.appendChild(executorPanel(v, agentPayload));
+    body.appendChild(executorPanel(v, agentPayload, opts));
 
     /* two-sided panel — the signature view */
     var two = el("div", "two-sided");
@@ -674,12 +883,12 @@ function initApp() {
     }
 
     body.appendChild(subScores(v.sub_scores));
-    body.appendChild(timeline(historyPayload, v));
+    body.appendChild(timeline(historyPayload, v, archived));
   }
 
   /* ---------- executor panel ---------- */
 
-  function executorPanel(v, agentPayload) {
+  function executorPanel(v, agentPayload, opts) {
     var panel = el("div", "exec-panel");
     panel.appendChild(el("h2", null, "Who executes?"));
     panel.appendChild(el("p", "detail-sub",
@@ -729,60 +938,121 @@ function initApp() {
     agentBtn.addEventListener("click", function () {
       reveal.replaceChildren();
       var stance = agentStance(v, agentPayload);
-      if (stance.kind === "open") {
-        var pos = stance.position;
-        reveal.appendChild(el("h3", null, "The agent is already on it — paper position open"));
-        var ul = document.createElement("ul");
-        [
-          "Stake: " + fmtMoney(pos.stake_usd) + " paper",
-          "Entry price: " + fmtPrice(pos.entry_price) +
-            " · opened " + fmtUtc(pos.entry_at) +
-            " on a " + fmtScore(pos.entry_score) + " " + String(pos.entry_label || "") + " verdict",
-          "Unrealised P&L: " + fmtSignedMoney(pos.unrealised_pnl_usd) +
-            " at last price " + fmtPrice(pos.last_price) +
-            (pos.price_stale ? " (stale — pool not in the latest snapshot)" : "")
-        ].forEach(function (line) {
-          var li = document.createElement("li");
-          li.textContent = line;
-          ul.appendChild(li);
-        });
-        reveal.appendChild(ul);
-        reveal.appendChild(el("p", "detail-sub",
-          "Read from the agent's public track record (api/agent.json) — the full " +
-          "ledger is in the Track record section below. Paper only: no real funds move."));
-      } else if (stance.kind === "qualifies") {
-        reveal.appendChild(el("h3", null, "This verdict qualifies — the agent acts on it in the cycle"));
-        reveal.appendChild(el("p", "detail-sub",
-          "It passes every locked gate: label STRONG, score " + fmtScore(v.score) +
-          " ≥ " + AGENT_OPEN_MIN_SCORE + ", zero red flags. The agent opens paper " +
-          "positions on qualifying verdicts when a scoring cycle runs, provided a " +
-          "valid live price is available at that moment. No position is open for this " +
-          "pool yet — watch the public track record below; when the agent acts, it " +
-          "appears there first, on the record."));
-      } else if (stance.kind === "refused") {
-        reveal.appendChild(el("h3", null, "The agent will not touch this one"));
-        reveal.appendChild(el("p", "detail-sub",
-          "It fails the agent's locked open rules:"));
-        var rul = document.createElement("ul");
-        stance.reasons.forEach(function (reason) {
-          var li = document.createElement("li");
-          li.textContent = reason;
-          rul.appendChild(li);
-        });
-        reveal.appendChild(rul);
-        reveal.appendChild(el("p", "detail-sub",
-          "The rules do not bend per-pool — that refusal is the product. If fresh " +
-          "data re-earns a qualifying verdict, the agent reconsiders it next cycle."));
-      } else {
+      if (stance.kind === "unknown") {
+        /* No track record, no ticket: the desk's stance cannot be
+         * shown honestly, so no slip is printed at all. */
         reveal.appendChild(el("h3", null, "Agent stance unknown right now"));
         reveal.appendChild(el("p", "detail-sub",
           "The agent's public track record (api/agent.json) could not be loaded, " +
           "so its stance on this pool cannot be shown honestly. The verdict above " +
           "is unaffected — reload to try again."));
+        return;
       }
+      reveal.appendChild(orderSlipView(v, agentPayload, stance, opts));
     });
 
     return panel;
+  }
+
+  /* ---------- agent order slip ---------- */
+
+  /* The agent side of the executor panel (fix round 9): the order
+   * the paper desk works from, printed as a two-layer slip — a
+   * natural-language INSTRUCTION and the same order as a structured
+   * JSON ticket — with the entry checklist evaluated against the
+   * current verdict and the desk's real stance stamped on it.
+   * Everything is built by orderSlip() from the real verdict + the
+   * public track record; the JSON block is a <pre> whose textContent
+   * is the stringified ticket — text, never markup — and every other
+   * string goes through createElement + textContent as everywhere. */
+  function orderSlipView(v, agentPayload, stance, opts) {
+    var archived = !!(opts && opts.archived);
+    var data = orderSlip(v, agentPayload, opts);
+    var slip = el("div", "order-slip");
+
+    var stampText = stance.kind === "open" ? "POSITION OPEN"
+      : stance.kind === "qualifies" && archived ? "OFF THE WIRE"
+      : stance.kind === "qualifies" ? "QUEUED" : "ORDER REFUSED";
+    slip.appendChild(el("div", "slip-stamp stamp-" + stance.kind, stampText));
+    slip.appendChild(el("div", "slip-kicker",
+      "Order to the Paper Desk — the instruction the agent reads"));
+    if (archived) {
+      /* F1: on a rotated-out pool the slip is printed from the last
+       * filed verdict — the ticket carries basis=last_filed_verdict
+       * and the slip says so in words, too. */
+      slip.appendChild(el("p", "detail-sub",
+        "Printed from this pool's last filed verdict — the pool is off " +
+        "the current wire (see the banner above)."));
+    }
+
+    var instr = el("div", "slip-instruction");
+    instr.appendChild(el("span", "slip-instr-label", "INSTRUCTION:"));
+    instr.appendChild(document.createTextNode(" " + data.instruction));
+    slip.appendChild(instr);
+
+    slip.appendChild(el("pre", "slip-json",
+      JSON.stringify(data.ticket, null, 2)));
+
+    var checks = el("div", "slip-checks");
+    data.checks.forEach(function (check) {
+      var row = el("div", "slip-check");
+      row.appendChild(el("span", "slip-check-text", check.text));
+      row.appendChild(el("span", "slip-check-status " + check.status,
+        check.status === "pass" ? "PASS ✓"
+          : check.status === "fail" ? "FAIL ✗" : "CYCLE TIME"));
+      checks.appendChild(row);
+    });
+    slip.appendChild(checks);
+
+    if (stance.kind === "open") {
+      var pos = stance.position;
+      var held = el("div", "slip-held");
+      held.appendChild(el("div", null,
+        "HELD BY THE DESK — stake " + fmtMoney(pos.stake_usd) + " paper" +
+        " · entry " + fmtPrice(pos.entry_price) +
+        " · opened " + fmtUtc(pos.entry_at) +
+        " on a " + fmtScore(pos.entry_score) + " " +
+        String(pos.entry_label || "") + " verdict"));
+      held.appendChild(el("div", null,
+        "Unrealised P&L: " + fmtSignedMoney(pos.unrealised_pnl_usd) +
+        " at last price " + fmtPrice(pos.last_price) +
+        (pos.price_stale ? " (stale — pool not in the latest snapshot)" : "")));
+      slip.appendChild(held);
+      slip.appendChild(el("p", "detail-sub",
+        "Read from the agent's public track record (api/agent.json) — the full " +
+        "ledger is in the Track record section below. Paper only: no real funds move."));
+    } else if (stance.kind === "qualifies" && archived) {
+      /* F1: a rotated-out pool cannot be queued — the desk only
+       * acts on verdicts in the current snapshot. The gates passed
+       * on the last filed verdict; the queue claim must not. */
+      slip.appendChild(el("p", "slip-status-line",
+        "NOT QUEUED — the last filed verdict passes the desk's entry " +
+        "rules, but this pool is off the current wire and the desk acts " +
+        "only on verdicts in the current snapshot. If the pool returns " +
+        "to the wire and re-earns a qualifying verdict, the desk " +
+        "reconsiders it then."));
+    } else if (stance.kind === "qualifies") {
+      slip.appendChild(el("p", "slip-status-line",
+        "QUEUED — the desk opens this at the next cycle (~2h) if the verdict " +
+        "still qualifies. Nothing was ordered by this tap: the desk acts on " +
+        "its locked rules when a scoring cycle runs, and only with a valid " +
+        "live price at that moment. When it acts, the position appears in " +
+        "the public track record below, on the record."));
+    } else {
+      slip.appendChild(el("p", "slip-status-line",
+        "The desk refuses this order — it fails the locked entry rules:"));
+      var rul = document.createElement("ul");
+      stance.reasons.forEach(function (reason) {
+        var li = document.createElement("li");
+        li.textContent = reason;
+        rul.appendChild(li);
+      });
+      slip.appendChild(rul);
+      slip.appendChild(el("p", "detail-sub",
+        "The rules do not bend per-pool — that refusal is the product. If fresh " +
+        "data re-earns a qualifying verdict, the desk reconsiders it next cycle."));
+    }
+    return slip;
   }
 
   function decayTrack(current) {
@@ -837,7 +1107,7 @@ function initApp() {
     return wrap;
   }
 
-  function timeline(historyPayload, currentVerdict) {
+  function timeline(historyPayload, currentVerdict, archived) {
     var wrap = el("div", "timeline");
     wrap.appendChild(el("h2", null, "Verdict history — the living timeline"));
     var entries = historyPayload && Array.isArray(historyPayload.history)
@@ -872,7 +1142,8 @@ function initApp() {
     wrap.appendChild(list);
     wrap.appendChild(el("p", "detail-sub",
       entries.length + " verdict" + (entries.length > 1 ? "s" : "") +
-      " issued for this pool so far. The current verdict is " +
+      " issued for this pool so far. The " +
+      (archived ? "last filed verdict" : "current verdict") + " is " +
       decayStatus(currentVerdict.verdict_at, Date.now()) +
       " — verdicts decay and must be re-earned from fresh data."));
     return wrap;
@@ -1148,6 +1419,33 @@ function initApp() {
     }
   }
 
+  /* F4: the front's dateline + tape label carry the snapshot's age
+   * honestly. The dateline always prints "LAST PRINTED <age>" once
+   * the index is in; past the screener's own 12h stale threshold
+   * the wire status switches from WIRE OPEN to WIRE QUIET and the
+   * tape label stops claiming "this cycle". The cycle number (when
+   * derived) stays. With no snapshot timestamp, no age is printed —
+   * omission over invention, as everywhere on the front. */
+  function renderDateline() {
+    if (!els.datelineCycle) return;
+    var now = Date.now();
+    var stale = snapshotStale(state.index, now);
+    var parts = [stale ? "WIRE QUIET" : "WIRE OPEN"];
+    if (state.cycle) parts.push(cycleLabel(state.cycle));
+    var snapAt = state.index && state.index.snapshot_at;
+    if (snapAt && parseTime(snapAt) !== null) {
+      parts.push("LAST PRINTED " + fmtAge(snapAt, now).toUpperCase());
+    }
+    els.datelineCycle.textContent = parts.join(" · ");
+    els.datelineCycle.classList.toggle("wire-quiet", stale);
+    if (els.tapeLabel) {
+      els.tapeLabel.textContent = stale
+        ? "THE TAPE — LAST PRINTED " + fmtAge(snapAt, now).toUpperCase() +
+          " · THE WIRE HAS BEEN QUIET"
+        : "THE TAPE — AS PRINTED THIS CYCLE";
+    }
+  }
+
   /* The dateline cycle number is derived from the top pool's stored
    * history (see cycleCount); if there is no top verdict or the
    * history fetch fails, the dateline keeps its static "WIRE OPEN"
@@ -1155,13 +1453,14 @@ function initApp() {
    * shared with the index box header via state.cycle. */
   function deriveDateline() {
     if (!state.index || !els.datelineCycle) return;
+    renderDateline();
     var top = topVerdict(state.index.verdicts);
     if (!top) return;
     fetchJson("api/history/" + top.pool_address + ".json").then(function (h) {
       var n = cycleCount(h);
       if (n > 0) {
         state.cycle = n;
-        els.datelineCycle.textContent = "WIRE OPEN · " + cycleLabel(n);
+        renderDateline();
         renderEdition();
       }
     }).catch(function () {
@@ -1174,6 +1473,21 @@ function initApp() {
   function route() {
     var hash = window.location.hash || "#/";
     var m = hash.match(/^#\/pool\/(.+)$/);
+    var poolAddr = null;
+    if (m) {
+      /* F2: a malformed percent-encoding makes decodeURIComponent
+       * throw URIError. route() runs at boot BEFORE the data
+       * fetches start, so an unguarded throw here bricks the whole
+       * app for that visitor (one mangled shared link = a site that
+       * never loads). Guard it: an undecodable address is treated
+       * as an unknown route and lands on the front, like any other
+       * unrecognised hash. */
+      try {
+        poolAddr = decodeURIComponent(m[1]);
+      } catch (err) {
+        m = null;
+      }
+    }
     var isBand = hash === "#how" || hash === "#api" || hash === "#track" || hash === "#autopsy";
     var isApp = !!m || hash === "#/verdicts" || isBand;
 
@@ -1191,7 +1505,7 @@ function initApp() {
     if (m) {
       els.screener.hidden = true;
       els.detail.hidden = false;
-      renderDetail(decodeURIComponent(m[1]));
+      renderDetail(poolAddr);
       window.scrollTo(0, 0);
       return;
     }
@@ -1283,6 +1597,12 @@ if (typeof module !== "undefined" && module.exports) {
     scoreArrow: scoreArrow,
     agentStance: agentStance,
     AGENT_OPEN_MIN_SCORE: AGENT_OPEN_MIN_SCORE,
+    agentRules: agentRules,
+    orderChecks: orderChecks,
+    orderInstruction: orderInstruction,
+    orderTicket: orderTicket,
+    orderSlip: orderSlip,
+    snapshotStale: snapshotStale,
     isValidPoolAddress: isValidPoolAddress,
     filterVerdicts: filterVerdicts,
     sortVerdicts: sortVerdicts,
