@@ -2,24 +2,24 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:03:51.717580+00:00",
-  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
     "base_token_address": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
     "name": "DELIA / SOL",
-    "score": 80.26,
+    "score": 77.39,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 93.31,
-      "liquidity": 81.61,
-      "momentum_sanity": 45.6
+      "demand_proof": 93.16,
+      "liquidity": 81.38,
+      "momentum_sanity": 32.0
     },
     "bull_reasons": [
-      "1,824 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 1,424 : 1,366 (24h)",
-      "Volume per trader $256 \u2014 inside the organic band",
+      "1,720 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 1,356 : 1,282 (24h)",
+      "Volume per trader $255 \u2014 inside the organic band",
       "Activity present in 6/6 windows \u2014 not a single burst",
       "Pool has survived 2.1 days"
     ],
@@ -27,10 +27,10 @@
       "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-02T19:03:50.514104+00:00",
-    "verdict_at": "2026-12-02T19:03:51.274566+00:00",
+    "data_timestamp": "2026-12-02T19:33:08.159004+00:00",
+    "verdict_at": "2026-12-02T19:33:08.873293+00:00",
     "pool_created_at": "2026-11-30T16:08:00+00:00",
-    "reserve_in_usd": 25423.1953,
+    "reserve_in_usd": 24703.2108,
     "age_status": "fresh"
   }
 }

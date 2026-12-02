@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:03:51.717580+00:00",
-  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
   "empty": false,
   "pool_address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
-  "count": 7,
+  "count": 8,
   "history": [
     {
       "pool_address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
@@ -37,7 +37,7 @@
       "verdict_at": "2026-12-02T17:31:58.631847+00:00",
       "pool_created_at": "2026-12-02T00:18:02+00:00",
       "reserve_in_usd": 109025.2844,
-      "age_status": "aging",
+      "age_status": "stale",
       "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
     },
     {
@@ -69,7 +69,7 @@
       "verdict_at": "2026-12-02T17:32:40.132958+00:00",
       "pool_created_at": "2026-12-02T00:18:02+00:00",
       "reserve_in_usd": 109393.9962,
-      "age_status": "aging",
+      "age_status": "stale",
       "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
     },
     {
@@ -229,8 +229,40 @@
       "verdict_at": "2026-12-02T19:03:51.274566+00:00",
       "pool_created_at": "2026-12-02T00:18:02+00:00",
       "reserve_in_usd": 110047.7987,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
+    },
+    {
+      "pool_address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "base_token_address": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "name": "CatBoy / SOL",
+      "score": 78.85,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 93.49,
+        "momentum_sanity": 54.0
+      },
+      "bull_reasons": [
+        "12,587 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 12,547 : 5,617 (24h)",
+        "Volume per trader $159 \u2014 inside the organic band",
+        "Liquidity $111,307 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +2,294% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T19:33:08.159004+00:00",
+      "verdict_at": "2026-12-02T19:33:08.873293+00:00",
+      "pool_created_at": "2026-12-02T00:18:02+00:00",
+      "reserve_in_usd": 111306.8252,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
     }
   ]
 }

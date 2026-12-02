@@ -2,8 +2,8 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:03:51.717580+00:00",
-  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
   "empty": false,
   "pool_address": "GtK18EM48NrcUJYcUYoMaccgRj2jasSexJf6S6B2EkAd",
   "count": 2,
@@ -37,7 +37,7 @@
       "verdict_at": "2026-12-02T17:31:58.631847+00:00",
       "pool_created_at": "2026-12-02T17:31:04+00:00",
       "reserve_in_usd": 1629.9971,
-      "age_status": "aging",
+      "age_status": "stale",
       "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
     },
     {
@@ -69,7 +69,7 @@
       "verdict_at": "2026-12-02T17:32:40.132958+00:00",
       "pool_created_at": "2026-12-02T17:31:04+00:00",
       "reserve_in_usd": 1629.9971,
-      "age_status": "aging",
+      "age_status": "stale",
       "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
     }
   ]

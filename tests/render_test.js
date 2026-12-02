@@ -102,9 +102,11 @@ function notFound() {
 }
 
 /* Front-mode payloads: the top verdict is deliberately NOT first in
- * the index (the specimen pick must be by score), and its history
- * holds 4 entries across only 3 distinct snapshot timestamps (the
- * dateline cycle number must count distinct snapshots). */
+ * the index (the tape's top-verdict pick must be by score), and its
+ * history holds 4 entries across only 3 distinct snapshot timestamps
+ * (the dateline cycle number must count distinct snapshots). The
+ * agent/autopsy payloads carry the edition numbers the tape prints:
+ * 39 paper positions open, 0 deaths filed. */
 const TOP_ADDR = "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp";
 const LOW_ADDR = "B".repeat(40);
 function frontVerdict(addr, name, score, label) {
@@ -135,6 +137,19 @@ const frontHistory = {
     return v;
   }),
 };
+const frontAgent = {
+  ok: true, kind: "agent_track_record", api_version: "1", paper: true,
+  generated_at: new Date().toISOString(),
+  summary: { starting_balance_usd: 10000, cash_usd: 6100, equity_usd: 9991.6,
+             realised_pnl_usd: 0, unrealised_pnl_usd: -8.4, trades: 0,
+             wins: 0, losses: 0, win_rate_pct: null, open_positions: 39 },
+  entries: [], open_positions: [], closed_positions: [],
+};
+const frontAutopsy = {
+  ok: true, kind: "autopsy_feed", api_version: "1",
+  generated_at: new Date().toISOString(), empty: true, count: 0,
+  pools_tracked: 141, autopsies: [], note: "No autopsies yet.",
+};
 
 if (mode === "badindex") {
   global.fetch = () => Promise.resolve({
@@ -145,6 +160,8 @@ if (mode === "badindex") {
   global.fetch = (url) => {
     if (url === "api/index.json") return okJson(frontIndex);
     if (url === "api/history/" + TOP_ADDR + ".json") return okJson(frontHistory);
+    if (url === "api/agent.json") return okJson(frontAgent);
+    if (url === "api/autopsy.json") return okJson(frontAutopsy);
     if (url === "api/verdicts/" + TOP_ADDR + ".json") {
       return okJson({ ok: true, kind: "verdict", verdict: frontTop });
     }
@@ -212,8 +229,15 @@ function findAll(node, pred, out) {
     if (!allText(screenerStatus).includes("Could not load verdicts")) {
       fail("badindex: unexpected status text: " + allText(screenerStatus));
     }
-    /* No data -> no specimen, and no invented cycle number. */
-    if (!elementFor("specimen-slip").hidden) fail("badindex: specimen must stay hidden without data");
+    /* No data -> the big tape falls back to brand lines only (no
+     * invented edition numbers), and no cycle number is invented. */
+    const badTape = allText(elementFor("big-tape-track"));
+    if (!badTape.includes("THE TAPE NEVER LIES")) {
+      fail("badindex: tape should fall back to brand lines, got: " + badTape);
+    }
+    if (badTape.includes("POOLS ON THE WIRE") || badTape.includes("DEATHS FILED")) {
+      fail("badindex: tape must not invent edition numbers: " + badTape);
+    }
     if (allText(elementFor("dateline-cycle")).includes("CYCLE")) {
       fail("badindex: dateline must not invent a cycle number");
     }
@@ -230,11 +254,19 @@ function findAll(node, pred, out) {
     if (!allText(elementFor("freshness-line")).includes("No snapshot")) {
       fail("empty: freshness line should say no snapshot");
     }
-    /* Empty store -> specimen hidden entirely, dateline numberless.
-     * (The stub does not seed element text from the HTML, so the
-     * invariant checked here is that app.js never ADDS a cycle
-     * number — the static "WIRE OPEN" is template text.) */
-    if (!elementFor("specimen-slip").hidden) fail("empty: specimen must stay hidden with no verdicts");
+    /* Empty store -> the tape prints no verdict and no counts it
+     * never loaded (agent/autopsy 404 in this mode), and the
+     * dateline stays numberless. (The stub does not seed element
+     * text from the HTML, so the invariant checked here is that
+     * app.js never ADDS a cycle number — the static "WIRE OPEN" is
+     * template text.) */
+    const emptyTape = allText(elementFor("big-tape-track"));
+    if (emptyTape.includes("STRONG")) {
+      fail("empty: tape must not print a verdict from an empty store: " + emptyTape);
+    }
+    if (emptyTape.includes("DEATHS FILED") || emptyTape.includes("PAPER POSITIONS OPEN")) {
+      fail("empty: tape must not print counts from payloads that failed to load: " + emptyTape);
+    }
     if (allText(elementFor("dateline-cycle")).includes("CYCLE")) {
       fail("empty: dateline must not invent a cycle number, got: " + allText(elementFor("dateline-cycle")));
     }
@@ -243,20 +275,30 @@ function findAll(node, pred, out) {
   }
 
   if (mode === "front") {
-    /* Fix round 4: the specimen slip renders the REAL top verdict
-     * (picked by score, not by position), the dateline cycle number
-     * is derived from distinct snapshots in that pool's history, and
-     * tapping the slip lands on the pool's detail view. */
-    const slip = elementFor("specimen-slip");
-    if (slip.hidden) fail("front: specimen slip should be visible with data");
-    const slipText = allText(slip);
-    if (!slipText.includes("SPECIMEN")) fail("front: specimen kicker missing: " + slipText);
-    if (!slipText.includes("TopCoin / SOL")) fail("front: specimen should name the top verdict: " + slipText);
-    if (!slipText.includes("96.13")) fail("front: specimen should show the top score: " + slipText);
-    if (!slipText.includes("STRONG")) fail("front: specimen should show the top label: " + slipText);
-    if (!slipText.includes("decay: fresh")) fail("front: specimen decay not recomputed: " + slipText);
-    if (slipText.includes("LowCoin")) fail("front: specimen picked the wrong verdict");
-    if (slip.href !== "#/pool/" + TOP_ADDR) fail("front: specimen href wrong: " + slip.href);
+    /* Fix round 6: the big tape prints the REAL cycle — the top
+     * verdict picked BY SCORE (not position), the edition numbers
+     * from the agent/autopsy payloads — in two identical chunks for
+     * the seamless feed loop; the dateline cycle number is derived
+     * from distinct snapshots in the top pool's history; and the
+     * template itself carries neither the thin top tape nor the
+     * removed specimen slip. */
+    const track = elementFor("big-tape-track");
+    if (track.children.length !== 2) {
+      fail("front: tape track should hold exactly 2 chunks, got " + track.children.length);
+    }
+    if (track.children[0].textContent !== track.children[1].textContent) {
+      fail("front: tape chunks must be identical for the seamless loop");
+    }
+    const tapeText = allText(track);
+    for (const needle of ["TopCoin / SOL", "96.13", "STRONG",
+                          "2 POOLS ON THE WIRE", "39 PAPER POSITIONS OPEN",
+                          "0 DEATHS FILED",
+                          "EVERY VERDICT ARGUED FROM BOTH SIDES"]) {
+      if (!tapeText.includes(needle)) {
+        fail("front: tape print missing '" + needle + "': " + tapeText);
+      }
+    }
+    if (tapeText.includes("LowCoin")) fail("front: tape picked the wrong verdict");
     const dateline = allText(elementFor("dateline-cycle"));
     if (!dateline.includes("CYCLE 03")) {
       fail("front: dateline should derive CYCLE 03 from distinct snapshots, got: " + dateline);
@@ -264,12 +306,10 @@ function findAll(node, pred, out) {
     if (createdTags.includes("SCRIPT") || createdTags.includes("IMG")) {
       fail("front: a SCRIPT/IMG element was created from API data");
     }
-    /* Tap-through: the slip's hash opens that pool's detail view. */
-    currentHash = slip.href;
-    hashListeners.forEach((fn) => fn());
-    await flushAll();
-    if (!allText(detailBody).includes("Bull case")) {
-      fail("front: specimen tap-through did not render the detail view");
+    if (REAL_HTML.includes("specimen")) fail("front: specimen still in the template");
+    if (REAL_HTML.includes('class="tape"')) fail("front: thin top tape still in the template");
+    if (!REAL_HTML.includes("THE TAPE — AS PRINTED THIS CYCLE")) {
+      fail("front: big-tape label missing from the template");
     }
     console.log("render-front-ok");
     return;

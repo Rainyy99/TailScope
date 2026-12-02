@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "HNwbKiUqWCiaPbDBR6LQ5CiJ7Lz42x9dRtFa3CCND8tG",
+    "base_token_address": "ERbRJhskp9w6uoDJSQWdEWsZoXwdpseNmM7ynZ8Jpump",
+    "name": "BPCATE / SOL",
+    "score": 64.77,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 71.74,
+      "liquidity": 59.0,
+      "momentum_sanity": 56.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 3 : 1 (24h)",
+      "Volume per trader $45 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $1,529 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-02T19:33:07.328517+00:00",
+    "verdict_at": "2026-12-02T19:33:08.873293+00:00",
+    "pool_created_at": "2026-12-02T19:32:22+00:00",
+    "reserve_in_usd": 1529.4875,
+    "age_status": "fresh"
+  }
+}

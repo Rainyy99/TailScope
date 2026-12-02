@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:03:51.717580+00:00",
-  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
   "empty": false,
   "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-  "count": 7,
+  "count": 8,
   "history": [
     {
       "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
@@ -33,7 +33,7 @@
       "verdict_at": "2026-12-02T17:31:58.631847+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3567706.9403,
-      "age_status": "aging",
+      "age_status": "stale",
       "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
     },
     {
@@ -63,7 +63,7 @@
       "verdict_at": "2026-12-02T17:32:40.132958+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3565932.3014,
-      "age_status": "aging",
+      "age_status": "stale",
       "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
     },
     {
@@ -213,8 +213,38 @@
       "verdict_at": "2026-12-02T19:03:51.274566+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3576058.8974,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
+    },
+    {
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "name": "TRUMP / USDC",
+      "score": 87.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.32,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "864 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 592 : 571 (24h)",
+        "Volume per trader $3,182 \u2014 inside the organic band",
+        "Liquidity $3,579,214 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 683.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T19:33:08.159004+00:00",
+      "verdict_at": "2026-12-02T19:33:08.873293+00:00",
+      "pool_created_at": "2025-01-18T06:53:58+00:00",
+      "reserve_in_usd": 3579214.0081,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
     }
   ]
 }

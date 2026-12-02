@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "3PqCiX1HPF8ijLmGKNKc7sDaHgrC9i6nqnYNzC7xGmzX",
+    "base_token_address": "ANGPoivsdLdUh1BZACNULVRbev6db2Lc9WqivA7tpump",
+    "name": "GLV / SOL",
+    "score": 38.85,
+    "label": "WEAK",
+    "sub_scores": {
+      "demand_proof": 51.8,
+      "liquidity": 43.17,
+      "momentum_sanity": 0.0
+    },
+    "bull_reasons": [
+      "Buyers and sellers evenly matched (24h)",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $213 \u2014 any real position moves the price",
+      "Price -81% in 24h \u2014 demand is not holding the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-02T19:33:07.328517+00:00",
+    "verdict_at": "2026-12-02T19:33:08.873293+00:00",
+    "pool_created_at": "2026-12-02T19:32:07+00:00",
+    "reserve_in_usd": 212.8833,
+    "age_status": "fresh"
+  }
+}

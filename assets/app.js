@@ -219,8 +219,8 @@ function sortVerdicts(verdicts, mode) {
   return out;
 }
 
-/* The front page's specimen slip shows the single strongest verdict
- * of the loaded snapshot. The index is documented as best-first, but
+/* The front page's big tape prints the single strongest verdict of
+ * the loaded snapshot. The index is documented as best-first, but
  * the pick is made by score so it stays correct whatever the order. */
 function topVerdict(verdicts) {
   if (!Array.isArray(verdicts)) return null;
@@ -254,6 +254,55 @@ function cycleCount(historyPayload) {
   return Object.keys(seen).length;
 }
 
+/* Brand-only print for the big tape — used verbatim when no data has
+ * loaded (and as the static fallback baked into index.html). It
+ * carries no numbers, because numbers on the tape are data and data
+ * is printed from the payloads or not at all. */
+var TAPE_BRAND = "THE TAPE NEVER LIES ···· READING THE LONG TAIL ···· " +
+  "EVERY VERDICT ARGUED FROM BOTH SIDES ···· PAPER TRADES, PUBLIC LEDGER ···· " +
+  "WHEN A VERDICT DIES, WE PUBLISH THE AUTOPSY ···· ";
+
+/* The line the front page's big tape prints this cycle, built ONLY
+ * from payloads the app already fetched (index / agent / autopsy):
+ * the top verdict by score, then the edition numbers that exist —
+ * pools on the wire (index count), paper positions open (agent
+ * summary), deaths filed (autopsy count) — closing with the brand
+ * line. Any missing or malformed payload simply omits its piece;
+ * if nothing usable exists at all, the tape falls back to the
+ * brand-only print. Numbers are NEVER invented. */
+function tapeLine(indexPayload, agentPayload, autopsyPayload) {
+  var parts = [];
+  var top = indexPayload && Array.isArray(indexPayload.verdicts)
+    ? topVerdict(indexPayload.verdicts) : null;
+  if (top) {
+    parts.push((top.name || "Unnamed pool") + " " + fmtScore(top.score) +
+      " " + scoreArrow(top) + " " +
+      String(top.label || "").replace(/_/g, " "));
+  }
+  if (indexPayload && typeof indexPayload.count === "number" &&
+      isFinite(indexPayload.count)) {
+    parts.push(indexPayload.count + " POOLS ON THE WIRE");
+  } else if (top) {
+    parts.push(indexPayload.verdicts.length + " POOLS ON THE WIRE");
+  }
+  var open = agentPayload && agentPayload.summary &&
+    typeof agentPayload.summary.open_positions === "number" &&
+    isFinite(agentPayload.summary.open_positions)
+    ? agentPayload.summary.open_positions : null;
+  if (open !== null) parts.push(open + " PAPER POSITIONS OPEN");
+  var deaths = null;
+  if (autopsyPayload && typeof autopsyPayload.count === "number" &&
+      isFinite(autopsyPayload.count)) {
+    deaths = autopsyPayload.count;
+  } else if (autopsyPayload && Array.isArray(autopsyPayload.autopsies)) {
+    deaths = autopsyPayload.autopsies.length;
+  }
+  if (deaths !== null) parts.push(deaths + " DEATHS FILED");
+  if (parts.length === 0) return TAPE_BRAND;
+  parts.push("EVERY VERDICT ARGUED FROM BOTH SIDES");
+  return parts.join(" ···· ") + " ···· ";
+}
+
 /* ---------------- browser app ---------------- */
 
 if (typeof document !== "undefined") {
@@ -263,6 +312,8 @@ if (typeof document !== "undefined") {
 function initApp() {
   var state = {
     index: null,        // parsed index.json payload
+    agent: null,        // parsed agent.json payload (for the big tape)
+    autopsy: null,      // parsed autopsy.json payload (for the big tape)
     loadError: null,    // Error if index fetch/parse failed
     label: "ALL",
     sort: "score-desc"
@@ -273,7 +324,7 @@ function initApp() {
     app: document.getElementById("view-app"),
     explore: document.getElementById("explore-btn"),
     datelineCycle: document.getElementById("dateline-cycle"),
-    specimen: document.getElementById("specimen-slip"),
+    bigTapeTrack: document.getElementById("big-tape-track"),
     screener: document.getElementById("view-screener"),
     detail: document.getElementById("view-detail"),
     freshness: document.getElementById("freshness-line"),
@@ -857,9 +908,12 @@ function initApp() {
 
   function loadTrackRecord() {
     fetchJson("api/agent.json").then(function (payload) {
+      state.agent = payload;
       renderTrackRecord(payload);
+      renderTape();
     }).catch(function () {
       renderTrackRecord(null);
+      renderTape();
     });
   }
 
@@ -964,50 +1018,45 @@ function initApp() {
 
   function loadAutopsy() {
     fetchJson("api/autopsy.json").then(function (payload) {
+      state.autopsy = payload;
       renderAutopsy(payload);
+      renderTape();
     }).catch(function () {
       renderAutopsy(null);
+      renderTape();
     });
   }
 
-  /* ---------- front page: specimen slip + dateline cycle ---------- */
+  /* ---------- front page: big tape + dateline cycle ---------- */
 
-  /* Pure render from the already-fetched index payload: the current
-   * top verdict as a taped clipping under the Explore ticket. If the
-   * snapshot is missing or empty the slip stays hidden — it is never
-   * a placeholder and nothing on it is hard-coded. The slip is a
-   * plain anchor to the pool's detail view (default hash navigation,
-   * no JS handler, no hover transform — the round-3 tap rules).
-   * The dateline cycle number is derived from that pool's stored
-   * history (see cycleCount); if the history fetch fails, the
-   * dateline keeps its static "WIRE OPEN" with no number. */
-  function renderSpecimen() {
-    if (!els.specimen || !state.index) return;
+  /* The big physical tape band is the front's centrepiece: it prints
+   * the current cycle from the payloads already fetched (see
+   * tapeLine) — top verdict + edition numbers, duplicated into two
+   * identical chunks so the slow CSS feed loops seamlessly. All
+   * content is built with createElement + textContent. Called after
+   * every payload arrival (index / agent / autopsy), so the print
+   * completes as the data lands; with no data it prints the
+   * brand-only line — never an invented number. */
+  function renderTape() {
+    if (!els.bigTapeTrack) return;
+    var line = tapeLine(state.index, state.agent, state.autopsy);
+    els.bigTapeTrack.replaceChildren(
+      el("span", "big-tape-chunk", line),
+      el("span", "big-tape-chunk", line)
+    );
+  }
+
+  /* The dateline cycle number is derived from the top pool's stored
+   * history (see cycleCount); if there is no top verdict or the
+   * history fetch fails, the dateline keeps its static "WIRE OPEN"
+   * with no number — omission over invention. */
+  function deriveDateline() {
+    if (!state.index || !els.datelineCycle) return;
     var top = topVerdict(state.index.verdicts);
-    if (!top) {
-      els.specimen.hidden = true;
-      return;
-    }
-    var slip = els.specimen;
-    slip.replaceChildren();
-    slip.appendChild(el("div", "specimen-kicker", "SPECIMEN — FRESH OFF THE WIRE"));
-    var line = el("div", "specimen-line");
-    line.appendChild(document.createTextNode((top.name || "Unnamed pool") + " · "));
-    var score = el("span", "specimen-score",
-      fmtScore(top.score) + " " + scoreArrow(top) + " " +
-      String(top.label || "").replace(/_/g, " "));
-    score.style.color = scoreColor(top.score);
-    line.appendChild(score);
-    slip.appendChild(line);
-    slip.appendChild(el("div", "specimen-sub",
-      "top verdict this cycle · decay: " +
-      decayStatus(top.verdict_at, Date.now()) + " · full evidence inside"));
-    slip.href = "#/pool/" + top.pool_address;
-    slip.hidden = false;
-
+    if (!top) return;
     fetchJson("api/history/" + top.pool_address + ".json").then(function (h) {
       var n = cycleCount(h);
-      if (n > 0 && els.datelineCycle) {
+      if (n > 0) {
         els.datelineCycle.textContent =
           "WIRE OPEN · CYCLE " + (n < 10 ? "0" + n : String(n));
       }
@@ -1094,7 +1143,8 @@ function initApp() {
       state.index = payload;
       renderFreshness();
       renderFilters();
-      renderSpecimen();
+      renderTape();
+      deriveDateline();
       if (payload.empty || payload.verdicts.length === 0) {
         showStatus(els.screenerStatus, "No verdicts published yet",
           "The verdict store is empty right now. When the next snapshot is scored, verdicts will appear here.", false);
@@ -1133,6 +1183,8 @@ if (typeof module !== "undefined" && module.exports) {
     sortVerdicts: sortVerdicts,
     topVerdict: topVerdict,
     cycleCount: cycleCount,
+    tapeLine: tapeLine,
+    TAPE_BRAND: TAPE_BRAND,
     DECAY_STAGES: DECAY_STAGES,
     LABELS: LABELS
   };

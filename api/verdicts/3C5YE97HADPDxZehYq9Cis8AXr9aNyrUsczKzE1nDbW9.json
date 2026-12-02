@@ -2,25 +2,25 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:03:51.717580+00:00",
-  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
     "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
     "name": "TRUMP / USDC",
-    "score": 85.37,
+    "score": 87.62,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 89.62,
+      "demand_proof": 89.32,
       "liquidity": 100.0,
-      "momentum_sanity": 52.8
+      "momentum_sanity": 64.8
     },
     "bull_reasons": [
-      "878 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 609 : 576 (24h)",
-      "Volume per trader $3,213 \u2014 inside the organic band",
-      "Liquidity $3,576,059 \u2014 exits are feasible",
+      "864 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 592 : 571 (24h)",
+      "Volume per trader $3,182 \u2014 inside the organic band",
+      "Liquidity $3,579,214 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
       "Pool has survived 683.5 days"
     ],
@@ -28,10 +28,10 @@
       "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-02T19:03:50.514104+00:00",
-    "verdict_at": "2026-12-02T19:03:51.274566+00:00",
+    "data_timestamp": "2026-12-02T19:33:08.159004+00:00",
+    "verdict_at": "2026-12-02T19:33:08.873293+00:00",
     "pool_created_at": "2025-01-18T06:53:58+00:00",
-    "reserve_in_usd": 3576058.8974,
+    "reserve_in_usd": 3579214.0081,
     "age_status": "fresh"
   }
 }

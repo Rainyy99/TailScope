@@ -2,8 +2,8 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:03:51.717580+00:00",
-  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
   "empty": false,
   "pool_address": "FL1xtVB4vz4njX67uf4a3U77oWVpL3yqHPAcdSDhFXoh",
   "count": 1,
@@ -39,7 +39,7 @@
       "verdict_at": "2026-12-02T19:03:51.274566+00:00",
       "pool_created_at": "2026-12-02T19:01:00+00:00",
       "reserve_in_usd": 4006.2363,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
     }
   ]

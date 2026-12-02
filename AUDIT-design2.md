@@ -379,3 +379,130 @@ animation-dependent state.
   stamp slam and the drop-cap rendering are verified by construction
   + CSS rules + the test suite, not by screenshot. The owner's phone
   click-through remains the final visual gate.
+
+---
+
+# Fix round 6 — big tape centrepiece, approved mockup (3 Dec 2026)
+
+The owner approved the big-tape mockup ("Gas"): the front's
+centrepiece is the tape itself, printed large and physical. The
+round-5 detour (a ticker-machine illustration) was cancelled by the
+owner before it landed and never reached the site; this round
+replaces its slot. ONLY the front view changed. Not pushed (ORYN's
+step).
+
+## Removed — the specimen slip and the thin top tape
+- **Specimen slip (round 4) removed entirely**: the `#specimen-slip`
+  anchor is out of index.html, `renderSpecimen()` is out of app.js
+  (its dateline half survives as `deriveDateline()`), the
+  `.specimen*` styles are out of style.css, and its tests were
+  replaced by the tape tests below (test-enforced absence: the word
+  appears nowhere in site/). The big tape takes over its role —
+  printing the top verdict — and does it better: the whole edition,
+  not one pool.
+- **Thin top tape removed**: the black `.tape` strip above the front
+  (element, `.tape-track`/`.tape-chunk` styles, `tape-scroll`
+  keyframes) is gone; the big band replaces it.
+
+## Added — the big physical tape band
+Between the headline block and the story, inside the hero:
+- Label above the band: "THE TAPE — AS PRINTED THIS CYCLE" (mono,
+  letterspaced, muted gold `--gold`).
+- The band: cream paper (`--paper-raise`, #FBF7EA), hairline top/
+  bottom rules, a hard little shadow (`0 3px 0` ink at 15%), and
+  **sprocket-hole rows** along both edges — radial-gradient dots in
+  the page colour, punched through `::before`/`::after`.
+- The track holds exactly two identical chunks and feeds slowly
+  (`big-tape-feed`, 46s, translateX −50% loop); the feed stops under
+  `prefers-reduced-motion`.
+
+## Tape data path
+Printed by `renderTape()` from the pure helper `tapeLine(state.index,
+state.agent, state.autopsy)` — built ONLY from payloads the app
+already fetches (no new requests): the top verdict by score from
+`api/index.json` ("STONK / SOL 96.98 ▲ STRONG" on current data),
+then the edition numbers that exist — index `count` ("40 POOLS ON
+THE WIRE"), agent `summary.open_positions` ("39 PAPER POSITIONS
+OPEN"), autopsy `count` ("0 DEATHS FILED") — closing with "EVERY
+VERDICT ARGUED FROM BOTH SIDES". `loadTrackRecord`/`loadAutopsy` now
+stash their payloads in state and re-print the tape as each lands,
+so the print completes progressively. All content goes through
+createElement + textContent. Degradation is omission, never
+invention: a missing/malformed payload drops its piece; with
+nothing usable the tape prints the brand-only line (the same brand
+chunks the static template carries, so even a total JS/data failure
+leaves a correct front). The static template contains NO score and
+NO edition counts (test-enforced, as before).
+
+## Responsive stability (owner requirement)
+- **No viewport-height centring anywhere on the front**: the round-4
+  `.hero { justify-content: center }` is gone. Content flows
+  naturally under the dateline with fixed rem spacing (headline →
+  tape → story → ticket); leftover space collects in ONE place —
+  above the footer, which stays pinned by the 100svh flex body.
+  (The round-3/4 centring assertions were updated to assert its
+  absence.)
+- **No vw font sizing anywhere**: the two `clamp(…, vw, …)` sizes
+  (masthead, headline) became fixed rem steps — 1.85rem / 2.35rem
+  base, stepping up at `@media (min-width: 768px)` (2.3 / 2.9rem)
+  and `@media (min-width: 1100px)` (2.9 / 3.4rem) — and the measure
+  widens with them (front column 840 → 920 → 1040px). Single column
+  at every width (the two-column idea died with the illustration).
+  A phone in desktop mode reports a ~980px viewport and lands on
+  the tablet step — the same stable page as a real tablet; Windows
+  laptop/PC widths land on the desktop step. No horizontal scroll
+  at 360 / 768 / 980 / 1280 / 1920 by construction (fixed steps,
+  fluid column capped by max-width, tape band clips its own track).
+- The LATE EDITION stamp stays anchored inside the hero wrapper
+  (`position: relative` context, top-right, `pointer-events: none`),
+  and the headline now carries `padding-right: 7rem` so the stamp
+  can never cover headline text at any width; it cannot reach the
+  dateline row.
+
+## Kept intact
+Nameplate + double rules, dateline with the derived cycle number
+(`deriveDateline()` — same history-distinct-snapshots derivation as
+round 4), drop-cap story, red ticket Explore button with ALL round-3
+layers (id + explicit click handler, colour-only hover, tap hygiene,
+`[hidden]` guard, hashchange-first + safeInit boot), directory
+footer + CoinGecko credit, and the load choreography (re-sequenced:
+tape block enters at 0.56s between headline and story; reduced
+motion disables everything including the tape feed).
+
+## Tests (fix round 6)
+- `python3 -m unittest discover -s tests` → **135 tests, OK**
+  (128 + 8 new in `TestDesign6BigTape` + 1 dateline-wiring test,
+  − 2 superseded specimen tests).
+- New coverage: thin tape + specimen absence enforced across
+  HTML/JS/CSS; big-tape markup (label, band position between
+  headline and story, static print brand-only — no baked score or
+  counts, front cleanliness + single Explore button unchanged);
+  band styles (cream, hard shadow, sprocket radial-gradients, gold
+  mono label, 46s feed + reduced-motion stop); responsive rules
+  (768/1100 breakpoints present, NO vw in any font-size declaration,
+  desktop step carries 3.4rem, no two-column front grid); no
+  `justify-content: center` / `align-items: center` on any front
+  container; stamp context = hero wrapper + headline right padding;
+  tape wiring in app.js; node-level `tapeLine` — exact print string
+  on fixture payloads, brand fallback on empty/malformed, partial
+  data omits (never invents) counts.
+- Render suite: the `front` mode now asserts the tape prints the
+  fixture cycle (top verdict by score + "2 POOLS ON THE WIRE" +
+  "39 PAPER POSITIONS OPEN" + "0 DEATHS FILED") in two identical
+  chunks, the dateline still derives CYCLE 03, and the template
+  carries neither the thin tape nor the specimen; `badindex` asserts
+  the brand-only tape fallback; `empty` asserts no verdict/counts
+  are printed from an empty store. xss / nav modes pass unchanged.
+- `node --check site/assets/app.js` → clean. Local serve smoke
+  test: `/`, both assets, index/agent/autopsy/api JSON, api README,
+  and the top verdict's verdict + history files all 200; the served
+  front carries the big-tape markup. Verified against the REAL
+  exports in node: the current print is "STONK / SOL 96.98 ▲ STRONG
+  ···· 40 POOLS ON THE WIRE ···· 39 PAPER POSITIONS OPEN ···· 0
+  DEATHS FILED ···· EVERY VERDICT ARGUED FROM BOTH SIDES ····".
+
+## Honest limits (unchanged)
+- Still no headless browser on the VM: the tape feed seam, sprocket
+  rendering, breakpoint steps and 360px layout are verified by
+  construction + CSS rules + the test suite, not by screenshot. The
+  owner's phone click-through remains the final visual gate.

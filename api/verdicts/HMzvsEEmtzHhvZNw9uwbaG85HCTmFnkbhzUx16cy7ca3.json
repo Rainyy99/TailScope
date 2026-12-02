@@ -2,26 +2,26 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:03:51.717580+00:00",
-  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "generated_at": "2026-12-02T19:33:21.661180+00:00",
+  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
     "base_token_address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
     "name": "CATE / SOL",
-    "score": 95.55,
+    "score": 95.46,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 96.38,
+      "demand_proof": 96.21,
       "liquidity": 100.0,
       "momentum_sanity": 86.8
     },
     "bull_reasons": [
-      "3,460 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 2,547 : 1,933 (24h)",
+      "3,456 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 2,539 : 1,957 (24h)",
       "Volume per trader $530 \u2014 inside the organic band",
-      "Liquidity $1,441,858 \u2014 exits are feasible",
-      "Price +8.1% in 24h \u2014 positive but not parabolic",
+      "Liquidity $1,446,000 \u2014 exits are feasible",
+      "Price +9.9% in 24h \u2014 positive but not parabolic",
       "Activity present in 6/6 windows \u2014 not a single burst",
       "Pool has survived 129.1 days"
     ],
@@ -29,10 +29,10 @@
       "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-02T19:03:50.514104+00:00",
-    "verdict_at": "2026-12-02T19:03:51.274566+00:00",
+    "data_timestamp": "2026-12-02T19:33:08.159004+00:00",
+    "verdict_at": "2026-12-02T19:33:08.873293+00:00",
     "pool_created_at": "2026-07-26T16:32:43+00:00",
-    "reserve_in_usd": 1441857.9465,
+    "reserve_in_usd": 1445999.6214,
     "age_status": "fresh"
   }
 }

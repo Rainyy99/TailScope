@@ -58,24 +58,17 @@ code { font-family: var(--mono); font-size: 0.88em; color: var(--ink-soft); }
 
 h1, h2, .front-mast { font-family: var(--display); }
 
-/* ---------- tape ---------- */
-.tape {
-  background: var(--ink); color: var(--paper);
-  font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.06em;
-  overflow: hidden; white-space: nowrap; padding: 7px 0;
-  border-bottom: 3px solid var(--red);
-}
-.tape-track { display: inline-block; animation: tape-scroll 36s linear infinite; }
-.tape-chunk { display: inline-block; }
-@keyframes tape-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
-/* ---------- front view (fix round 4: approved newspaper revision) ---------- */
-/* The front fills the viewport: body is a 100svh flex column, the tape
- * takes its natural height, #view-front grows into the rest. Inside it,
- * the nameplate sits at the top like a newspaper's, the hero block is
- * vertically centred in the remaining space and the footer is pinned
- * to the bottom — no dead cream void at phone or desktop heights.
- * Everything is LEFT-aligned editorial; nothing is centred. */
+/* ---------- front view (rounds 4+6: approved newspaper front) ---------- */
+/* The front fills the viewport: body is a 100svh flex column and
+ * #view-front grows into the rest, so the footer is pinned to the
+ * bottom. Inside, the content flows NATURALLY downward with fixed
+ * rem spacing — nameplate, headline, big tape, story, ticket — and
+ * any leftover space collects in one place only: above the pinned
+ * footer (round 6 removed the round-4 vertical centring, which read
+ * as a hole mid-page on tall phone screens). Everything is
+ * LEFT-aligned editorial; type sizes step at the 768/1100
+ * breakpoints below — never vw — so phone desktop-mode, tablets and
+ * Windows screens all render the same stable page. */
 #view-front { flex: 1 0 auto; display: flex; flex-direction: column; }
 .front-main {
   flex: 1; display: flex; flex-direction: column;
@@ -88,7 +81,7 @@ h1, h2, .front-mast { font-family: var(--display); }
 .plate-rule { height: 8px; }
 .plate-rule-top { border-top: 5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
 .plate-rule-bottom { border-top: 1.5px solid var(--ink); border-bottom: 5px solid var(--ink); }
-.front-mast { font-weight: 900; font-size: clamp(1.85rem, 7.2vw, 2.9rem); line-height: 1.05; margin: 13px 0 5px; }
+.front-mast { font-weight: 900; font-size: 1.85rem; line-height: 1.05; margin: 13px 0 5px; }
 .front-mast span { color: var(--red); }
 .front-tagline {
   font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.14em;
@@ -106,13 +99,11 @@ h1, h2, .front-mast { font-family: var(--display); }
 }
 @keyframes wire-blink { 50% { opacity: 0.15; } }
 
-/* Hero: left-aligned, drop-cap story, the LATE EDITION stamp slammed
- * into the top-right corner. */
-.hero {
-  flex: 1; display: flex; flex-direction: column;
-  justify-content: center; align-items: flex-start;
-  position: relative; padding: 46px 0 12px;
-}
+/* Hero: left-aligned natural flow (no centring), drop-cap story,
+ * the LATE EDITION stamp anchored in the hero's top-right corner.
+ * The headline carries right padding so the stamp can never sit on
+ * top of headline text, at any width. */
+.hero { position: relative; padding: 30px 0 12px; }
 .late-stamp {
   position: absolute; top: 4px; right: 2px;
   font-family: var(--mono); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.1em;
@@ -120,14 +111,46 @@ h1, h2, .front-mast { font-family: var(--display); }
   padding: 5px 10px; background: rgba(239, 231, 210, 0.82);
   transform: rotate(-9deg); opacity: 0; pointer-events: none;
 }
-.front-h { font-weight: 900; font-size: clamp(2.35rem, 9vw, 3.4rem); line-height: 1.05; margin: 0 0 18px; max-width: 10em; }
+.front-h { font-weight: 900; font-size: 2.35rem; line-height: 1.05; margin: 0; max-width: 10em; padding-right: 7rem; }
 .h-line { display: block; }
 .front-h em { font-style: italic; font-weight: 600; color: var(--red); }
-.front-story { font-size: 1.02rem; line-height: 1.65; color: var(--ink-soft); margin: 0 0 30px; max-width: 31em; }
+.front-story { font-size: 1.02rem; line-height: 1.65; color: var(--ink-soft); margin: 26px 0 30px; max-width: 31em; }
 .front-story::first-letter {
   font-family: var(--display); font-weight: 900; font-size: 3.1em;
   float: left; line-height: 0.82; padding: 5px 9px 0 0; color: var(--ink);
 }
+
+/* The big physical tape (round 6 — the front's centrepiece, replacing
+ * the thin top tape and the round-4 verdict slip): a cream paper band with
+ * sprocket-hole rows punched along both edges, printing the current
+ * cycle (rendered by app.js from real data; the static template
+ * carries brand lines only). The track holds two identical chunks so
+ * the slow feed loops seamlessly at -50%. */
+.tape-block { margin-top: 26px; }
+.tape-label {
+  font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.16em;
+  color: var(--gold); margin: 0 0 7px;
+}
+.big-tape {
+  position: relative; overflow: hidden; white-space: nowrap;
+  background: var(--paper-raise);
+  border-top: 1.5px solid var(--hairline); border-bottom: 1.5px solid var(--hairline);
+  box-shadow: 0 3px 0 rgba(29, 26, 18, 0.15);
+  padding: 16px 0;
+}
+.big-tape::before, .big-tape::after {
+  content: ""; position: absolute; left: 0; right: 0; height: 8px;
+  background-image: radial-gradient(circle, var(--paper) 2.6px, rgba(160, 145, 105, 0.55) 2.9px, rgba(0, 0, 0, 0) 3.4px);
+  background-size: 17px 8px; background-repeat: repeat-x;
+}
+.big-tape::before { top: 3px; }
+.big-tape::after { bottom: 3px; }
+.big-tape-track { display: inline-block; animation: big-tape-feed 46s linear infinite; }
+.big-tape-chunk {
+  display: inline-block; font-family: var(--mono);
+  font-size: 0.92rem; font-weight: 600; color: var(--ink);
+}
+@keyframes big-tape-feed { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* The Explore button as a red wire ticket: perforation inset down its
  * left edge, hard ink shadow, press-down on :active. */
@@ -152,30 +175,26 @@ h1, h2, .front-mast { font-family: var(--display); }
 .explore-btn:hover { background: #7A1712; text-decoration: none; }
 .explore-btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 rgba(29, 26, 18, 0.9); }
 
-/* Specimen slip: one real verdict, torn off the wire and taped under
- * the button. Rendered by app.js from the loaded snapshot ONLY — the
- * element starts hidden and stays hidden when there is no data. */
-.specimen {
-  position: relative; display: block; margin-top: 32px; max-width: 350px;
-  background: var(--paper-raise); border: 1px solid var(--hairline);
-  border-left: 3px dashed var(--faint);
-  padding: 12px 14px; color: var(--ink);
-  box-shadow: 3px 4px 0 rgba(29, 26, 18, 0.18);
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
+/* Front responsive steps (round 6): single column at every size;
+ * type steps UP and the measure widens at tablet and desktop widths.
+ * Fixed rem steps only — no vw sizing anywhere, so a phone reporting
+ * a desktop-width viewport (desktop mode) lands on the tablet step
+ * and renders identically stable. */
+@media (min-width: 768px) {
+  .front-main { max-width: 920px; padding: 30px 34px 34px; }
+  .front-footer { max-width: 920px; padding-left: 34px; padding-right: 34px; }
+  .front-mast { font-size: 2.3rem; }
+  .front-h { font-size: 2.9rem; }
+  .front-story { font-size: 1.06rem; }
+  .big-tape-chunk { font-size: 1rem; }
 }
-.specimen::before {
-  content: ""; position: absolute; top: -8px; left: 26px; width: 64px; height: 16px;
-  background: rgba(232, 213, 160, 0.85); transform: rotate(-2deg);
-  border: 1px solid rgba(120, 90, 40, 0.25);
+@media (min-width: 1100px) {
+  .front-main { max-width: 1040px; }
+  .front-footer { max-width: 1040px; }
+  .front-mast { font-size: 2.9rem; }
+  .front-h { font-size: 3.4rem; }
+  .front-story { max-width: 34em; }
 }
-a.specimen:hover { text-decoration: none; box-shadow: 4px 5px 0 rgba(29, 26, 18, 0.3); }
-.specimen-kicker {
-  font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em;
-  color: var(--faint); margin-bottom: 4px;
-}
-.specimen-line { font-family: var(--mono); font-size: 0.86rem; font-weight: 700; }
-.specimen-sub { font-family: var(--mono); font-size: 0.68rem; color: var(--faint); margin-top: 3px; }
 
 /* Directory footer: a double-rule strip naming the bureau's desks
  * (text furniture, not navigation), then the data credit line. */
@@ -189,7 +208,7 @@ a.specimen:hover { text-decoration: none; box-shadow: 4px 5px 0 rgba(29, 26, 18,
 
 /* Load choreography — ONE orchestrated entrance, one-shot: nameplate
  * rules, masthead, tagline, dateline, headline lines staggered, the
- * stamp slamming in at ~0.7s, story, ticket, specimen, footer. Every
+ * stamp slamming in at ~0.7s, tape, story, ticket, footer. Every
  * animation is killed under prefers-reduced-motion below, where the
  * content simply stands fully visible. */
 @keyframes front-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
@@ -205,9 +224,9 @@ a.specimen:hover { text-decoration: none; box-shadow: 4px 5px 0 rgba(29, 26, 18,
 .dateline { animation: front-in 0.5s 0.26s ease both; }
 .h-line { animation: front-in 0.55s 0.36s ease both; }
 .h-line-2 { animation-delay: 0.48s; }
-.front-story { animation: front-in 0.55s 0.56s ease both; }
-.explore-btn { animation: front-in 0.55s 0.64s ease both; }
-.specimen { animation: front-in 0.55s 0.8s ease both; }
+.tape-block { animation: front-in 0.55s 0.56s ease both; }
+.front-story { animation: front-in 0.55s 0.64s ease both; }
+.explore-btn { animation: front-in 0.55s 0.72s ease both; }
 .front-footer { animation: front-in 0.5s 0.9s ease both; }
 .late-stamp { animation: stamp-slam 0.45s 0.72s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
 
@@ -562,13 +581,13 @@ a.card:hover { text-decoration: none; border-color: var(--ink); box-shadow: 4px 
 /* ---------- motion discipline ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .tape-track { animation: none; }
+  .big-tape-track { animation: none; }
   .card, .explore-btn, .exec-btn { transition: none; }
-  /* The whole front choreography (round 4) is disabled: no entrance
-   * stagger, no stamp slam, no blinking wire dot — every element
-   * stands at its natural, fully visible state. */
+  /* The whole front choreography is disabled: no entrance stagger,
+   * no stamp slam, no blinking wire dot, no tape feed — every
+   * element stands at its natural, fully visible state. */
   .plate-rule-top, .plate-rule-bottom, .front-mast, .front-tagline,
-  .dateline, .h-line, .front-story, .explore-btn, .specimen,
+  .dateline, .h-line, .tape-block, .front-story, .explore-btn,
   .front-footer, .late-stamp, .wire-dot { animation: none; }
   .late-stamp { opacity: 1; transform: rotate(-9deg); }
 }

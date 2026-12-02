@@ -254,11 +254,9 @@ class TestDesign2FrontAndExecutor(unittest.TestCase):
         # The front footer is only the data credit + repo link.
         self.assertIn("Data by CoinGecko API", front)
         self.assertIn("github.com/Rainyy99/TailScope", front)
-        # The tape carries brand lines only — no score-shaped numbers.
-        tape = html[html.index('class="tape"'):start]
-        self.assertIn("THE TAPE NEVER LIES", tape)
-        self.assertIsNone(re.search(r"\d{2}\.\d{2}", tape),
-                          "score-like number found on the front tape")
+        # (The design2 thin top tape was removed in round 6; the big
+        # tape band's static print is brand-only — see
+        # TestDesign6BigTape.)
 
     def test_executor_panel_wired_in_app_js(self):
         js = APP_JS.read_text(encoding="utf-8")
@@ -346,12 +344,14 @@ class TestDesign3FixesAndMenus(unittest.TestCase):
     def test_front_fills_viewport(self):
         css = self.CSS
         self.assertIn("100svh", css, "front must size to the small viewport height")
-        # Round 4 restructure: the nameplate sits at the top of
-        # .front-main and the HERO block (flex: 1 inside it) carries
-        # the vertical centring in the remaining space.
-        hero = re.search(r"\.hero\s*\{([^}]*)\}", css).group(1)
-        self.assertIn("justify-content: center", hero,
-                      "hero block must be vertically centred, not top-stuck")
+        # #view-front is the growing flex child of the 100svh body,
+        # so the footer pins to the bottom of tall screens.
+        front = re.search(r"#view-front\s*\{([^}]*)\}", css).group(1)
+        self.assertIn("flex: 1", front,
+                      "front view must grow to fill the viewport height")
+        # The vertical-centring assertions that used to live here
+        # (round 4) are superseded by round 6 — see
+        # TestDesign6BigTape.test_no_front_centring.
 
     def test_hidden_attribute_always_wins(self):
         # #view-front is display:flex (ID specificity) — without this
@@ -418,10 +418,12 @@ class TestDesign4FrontRevision(unittest.TestCase):
     """Fix round 4 (owner-approved front mockup): newspaper nameplate
     with double rules + dateline, left-aligned drop-cap hero, the
     LATE EDITION slam stamp, the Explore button as a red ticket, a
-    dynamic specimen slip (real top verdict only), a directory
-    footer, and one orchestrated load choreography that
+    directory footer, and one orchestrated load choreography that
     prefers-reduced-motion disables completely. The round-3 layered
-    navigation fixes must not regress."""
+    navigation fixes must not regress. (The round-4 specimen slip
+    was removed in round 6 — its tests moved to TestDesign6BigTape;
+    the topVerdict/cycleCount helpers survive and stay covered
+    here.)"""
 
     CSS = (SITE / "assets" / "style.css").read_text(encoding="utf-8") \
         if (SITE / "assets" / "style.css").exists() else ""
@@ -440,8 +442,12 @@ class TestDesign4FrontRevision(unittest.TestCase):
         self.assertIn('id="dateline-cycle"', front)
         # The static dateline carries NO cycle number — the number is
         # derived from real history data by app.js, never baked in.
+        # (Scoped to the dateline element: since round 6 the tape
+        # label legitimately contains the word CYCLE.)
         self.assertIn(">WIRE OPEN<", front)
-        self.assertNotIn("CYCLE", front)
+        dateline = front[front.index('id="dateline-cycle"'):
+                         front.index("SOLANA CITY EDITION")]
+        self.assertNotIn("CYCLE", dateline)
         # Headline is two separately staggerable lines, story present.
         self.assertEqual(front.count('class="h-line'), 2)
         self.assertIn("The tape never lies.", front)
@@ -454,26 +460,6 @@ class TestDesign4FrontRevision(unittest.TestCase):
         bottom = re.search(r"\.plate-rule-bottom\s*\{([^}]*)\}", self.CSS).group(1)
         self.assertIn("border-top: 1.5px", bottom)
         self.assertIn("border-bottom: 5px", bottom)
-
-    def test_specimen_slip_static_shell(self):
-        # The slip exists in the template ONLY as an empty, hidden
-        # anchor — its content is rendered by app.js from live data.
-        m = re.search(r'<a class="specimen" id="specimen-slip"[^>]*>', self.front)
-        self.assertIsNotNone(m, "specimen anchor missing from the front")
-        self.assertIn("hidden", m.group(0), "specimen must start hidden")
-        # No hard-coded score anywhere on the front (the tape rule,
-        # extended to the whole front view): scores are data, and
-        # data is rendered by JS or not at all.
-        self.assertIsNone(re.search(r"\d{2}\.\d{2}", self.front),
-                          "score-shaped number baked into the front template")
-        # Front cleanliness stays strict: the ONLY new dynamic pieces
-        # allowed are the specimen slip and the dateline cycle text.
-        for marker in ("verdict-grid", "freshness-line", "stat-card",
-                       "track-body", "autopsy-body", "label-filters",
-                       "sort-select", "screener-status", "command"):
-            self.assertNotIn(marker, self.front,
-                             f"feature markup crept onto the front: {marker}")
-        self.assertEqual(self.front.count('class="explore-btn"'), 1)
 
     def test_directory_footer(self):
         for marker in ("THE WIRE DESK", "THE PAPER DESK",
@@ -516,10 +502,12 @@ class TestDesign4FrontRevision(unittest.TestCase):
         self.assertIn("rotate(-9deg)", css)
         # Drop cap on the story.
         self.assertIn(".front-story::first-letter", css)
-        # prefers-reduced-motion disables ALL of it and leaves the
-        # stamp standing visible at its resting rotation.
+        # prefers-reduced-motion disables ALL of it (including the
+        # round-6 tape feed) and leaves the stamp standing visible
+        # at its resting rotation.
         rm = css[css.index("@media (prefers-reduced-motion: reduce)"):]
-        for sel in (".late-stamp", ".wire-dot", ".h-line", ".specimen"):
+        for sel in (".late-stamp", ".wire-dot", ".h-line",
+                    ".tape-block", ".big-tape-track"):
             self.assertIn(sel, rm, f"reduced-motion override missing: {sel}")
         self.assertIn("animation: none", rm)
         self.assertRegex(rm, r"\.late-stamp\s*\{\s*opacity:\s*1")
@@ -549,14 +537,181 @@ class TestDesign4FrontRevision(unittest.TestCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("front-helpers-ok", proc.stdout)
 
-    def test_specimen_wiring_in_app_js(self):
+    def test_dateline_wiring_in_app_js(self):
         js = APP_JS.read_text(encoding="utf-8")
-        self.assertIn('getElementById("specimen-slip")', js)
         self.assertIn('getElementById("dateline-cycle")', js)
-        self.assertIn("renderSpecimen()", js)
-        self.assertIn("SPECIMEN — FRESH OFF THE WIRE", js)
+        self.assertIn("deriveDateline()", js)
         # The cycle number comes from the top pool's history file.
         self.assertIn('fetchJson("api/history/" + top.pool_address + ".json")', js)
+
+
+@unittest.skipUnless(NODE, "node not available")
+class TestDesign6BigTape(unittest.TestCase):
+    """Fix round 6 (owner-approved big-tape mockup): the front's
+    centrepiece is now a big physical tape band — cream paper,
+    sprocket-hole edges — printing the current cycle from real data
+    (top verdict + edition numbers). The thin top tape and the
+    round-4 specimen slip are REMOVED entirely (element, render code,
+    styles, tests). The front flows naturally with fixed rem spacing
+    (no viewport centring, no vw type); type steps up and the measure
+    widens at 768px / 1100px breakpoints, single column throughout."""
+
+    CSS = (SITE / "assets" / "style.css").read_text(encoding="utf-8") \
+        if (SITE / "assets" / "style.css").exists() else ""
+
+    @classmethod
+    def setUpClass(cls):
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        cls.html = html
+        cls.front = html[html.index('id="view-front"'):html.index('id="view-app"')]
+        cls.js = APP_JS.read_text(encoding="utf-8")
+
+    def test_thin_tape_and_specimen_removed(self):
+        # Thin top tape: element + styles gone.
+        self.assertNotIn('class="tape"', self.html)
+        self.assertNotIn('class="tape ', self.html)
+        self.assertNotIn(".tape {", self.CSS)
+        self.assertNotIn(".tape-track", self.CSS)
+        self.assertNotIn("@keyframes tape-scroll", self.CSS)
+        # Specimen slip: element, render code and styles gone.
+        for token in ("specimen", "Specimen", "SPECIMEN"):
+            self.assertNotIn(token, self.html, f"{token} left in index.html")
+            self.assertNotIn(token, self.js, f"{token} left in app.js")
+            self.assertNotIn(token, self.CSS, f"{token} left in style.css")
+        self.assertNotIn("renderSpecimen", self.js)
+
+    def test_big_tape_markup(self):
+        front = self.front
+        self.assertIn('id="big-tape-track"', front)
+        self.assertIn("THE TAPE — AS PRINTED THIS CYCLE", front)
+        # The band sits between the headline and the story.
+        self.assertLess(front.index('class="front-h"'),
+                        front.index('class="tape-block"'))
+        self.assertLess(front.index('class="tape-block"'),
+                        front.index('class="front-story"'))
+        # The static template prints brand lines ONLY: no hard-coded
+        # score and no hard-coded edition counts — those are data,
+        # rendered by app.js from the payloads or not at all.
+        self.assertIsNone(re.search(r"\d{2}\.\d{2}", front),
+                          "score-shaped number baked into the front template")
+        for baked in ("POOLS ON THE WIRE", "PAPER POSITIONS OPEN",
+                      "DEATHS FILED"):
+            self.assertNotIn(baked, front,
+                             f"edition count baked into the template: {baked}")
+        self.assertIn("THE TAPE NEVER LIES", front)
+        # Front cleanliness stays strict (round 2/4 rule, unchanged).
+        for marker in ("verdict-grid", "freshness-line", "stat-card",
+                       "track-body", "autopsy-body", "label-filters",
+                       "sort-select", "screener-status", "command"):
+            self.assertNotIn(marker, front,
+                             f"feature markup crept onto the front: {marker}")
+        self.assertEqual(front.count('class="explore-btn"'), 1)
+
+    def test_big_tape_styles(self):
+        band = re.search(r"\.big-tape\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("background: var(--paper-raise)", band,
+                      "the band is cream paper (#FBF7EA)")
+        self.assertIn("box-shadow: 0 3px 0", band, "hard little shadow")
+        self.assertIn("#FBF7EA", self.CSS, "cream paper colour token")
+        # Sprocket-hole rows along both edges.
+        sprockets = re.search(r"\.big-tape::before[^{]*\{([^}]*)\}",
+                              self.CSS).group(1)
+        self.assertIn("radial-gradient", sprockets)
+        self.assertIn(".big-tape::after", self.CSS)
+        # Label: mono, letterspaced, muted gold.
+        label = re.search(r"\.tape-label\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("var(--mono)", label)
+        self.assertIn("letter-spacing", label)
+        self.assertIn("var(--gold)", label)
+        # Slow seamless feed (~46s), killed under reduced motion.
+        track = re.search(r"\.big-tape-track\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("big-tape-feed 46s", track)
+        self.assertIn("@keyframes big-tape-feed", self.CSS)
+        rm = self.CSS[self.CSS.index("@media (prefers-reduced-motion: reduce)"):]
+        self.assertIn(".big-tape-track", rm)
+
+    def test_responsive_rules(self):
+        css = self.CSS
+        self.assertIn("@media (min-width: 768px)", css)
+        self.assertIn("@media (min-width: 1100px)", css)
+        # No vw in ANY font-size declaration (fluid vw type is what
+        # made phone desktop-mode render unpredictably).
+        self.assertIsNone(re.search(r"font-size\s*:[^;}]*vw", css),
+                          "vw font sizing found")
+        # Type steps up at the breakpoints (single column throughout:
+        # no two-column front grid appears at desktop widths).
+        start = css.index("@media (min-width: 1100px)")
+        wide = css[start:start + 800]
+        self.assertIn("font-size: 3.4rem", wide)
+        self.assertNotIn("grid-template-columns", wide,
+                         "front must stay single-column at desktop widths")
+
+    def test_no_front_centring(self):
+        # Round 6 kills the round-4 vertical centring: no front
+        # container centres its content; leftover space collects
+        # above the pinned footer instead of mid-page.
+        for sel in (r"#view-front", r"\.front-main", r"\.hero"):
+            block = re.search(sel + r"\s*\{([^}]*)\}", self.CSS).group(1)
+            self.assertNotIn("justify-content: center", block,
+                             f"front container centres vertically: {sel}")
+            self.assertNotIn("align-items: center", block,
+                             f"front container centres horizontally: {sel}")
+
+    def test_stamp_anchored_in_hero(self):
+        # The stamp's positioning context is the hero wrapper, and
+        # the headline carries right padding so the stamp can never
+        # cover headline text; the stamp markup lives inside the
+        # hero, before the headline.
+        hero = re.search(r"\.hero\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("position: relative", hero)
+        hero_html = self.front[self.front.index('class="hero"'):
+                               self.front.index('class="tape-block"')]
+        self.assertIn("late-stamp", hero_html)
+        headline = re.search(r"\.front-h\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("padding-right", headline)
+
+    def test_tape_wiring_in_app_js(self):
+        js = self.js
+        self.assertIn('getElementById("big-tape-track")', js)
+        self.assertIn("renderTape()", js)
+        self.assertIn("tapeLine(state.index, state.agent, state.autopsy)", js)
+        # The tape re-prints as each payload lands.
+        self.assertIn("state.agent = payload", js)
+        self.assertIn("state.autopsy = payload", js)
+
+    def test_tape_line_helper_in_node(self):
+        # tapeLine prints the top verdict (by score) + the edition
+        # numbers from the payloads, in the approved order; missing
+        # payloads omit their piece; nothing usable -> brand only.
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const idx = {{ count: 2, verdicts: [
+          {{ name: "LowCoin / SOL", score: 41.5, label: "WEAK" }},
+          {{ name: "TopCoin / SOL", score: 96.13, label: "STRONG" }}] }};
+        const agent = {{ summary: {{ open_positions: 39 }} }};
+        const autopsy = {{ count: 0, autopsies: [] }};
+        const line = app.tapeLine(idx, agent, autopsy);
+        const want = "TopCoin / SOL 96.13 ▲ STRONG ···· 2 POOLS ON THE WIRE ···· " +
+                     "39 PAPER POSITIONS OPEN ···· 0 DEATHS FILED ···· " +
+                     "EVERY VERDICT ARGUED FROM BOTH SIDES ···· ";
+        if (line !== want) throw new Error("tape line wrong:\\n got: " + line + "\\nwant: " + want);
+        if (app.tapeLine(null, null, null) !== app.TAPE_BRAND)
+          throw new Error("no data must fall back to brand only");
+        if (app.tapeLine({{ verdicts: [] }}, null, null) !== app.TAPE_BRAND)
+          throw new Error("empty index must fall back to brand only");
+        const partial = app.tapeLine(idx, null, null);
+        if (!partial.includes("TopCoin / SOL")) throw new Error("partial lost the top verdict");
+        if (partial.includes("DEATHS FILED") || partial.includes("PAPER POSITIONS OPEN"))
+          throw new Error("partial invented counts: " + partial);
+        const junk = app.tapeLine({{ count: "40", verdicts: "nope" }},
+                                  {{ summary: {{}} }}, {{ count: "0" }});
+        if (junk !== app.TAPE_BRAND) throw new Error("malformed payloads must yield brand only: " + junk);
+        console.log("tape-line-ok");
+        """
+        proc = subprocess.run([NODE, "-e", script], capture_output=True,
+                              text=True, timeout=30)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("tape-line-ok", proc.stdout)
 
 
 if __name__ == "__main__":
