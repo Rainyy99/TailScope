@@ -182,7 +182,7 @@ class TestJsSafety(unittest.TestCase):
         const app = require({json.dumps(str(APP_JS))});
         const good = "So11111111111111111111111111111111111111112";
         const url = app.jupiterUrl(good);
-        if (url !== "https://jup.ag/swap/SOL-" + good) throw new Error("bad url: " + url);
+        if (url !== "https://jup.ag/swap?sell=" + good + "&buy=" + good) throw new Error("bad url: " + url);
         if (app.jupiterUrl("<script>alert(1)</script>") !== null) throw new Error("xss addr accepted");
         if (app.jupiterUrl(null) !== null) throw new Error("null accepted");
         if (app.jupiterUrl("") !== null) throw new Error("empty accepted");
@@ -194,6 +194,21 @@ class TestJsSafety(unittest.TestCase):
         console.log("unit4-helpers-ok");
         """
         self.assertIn("unit4-helpers-ok", self.run_node(script))
+
+    def test_jupiter_url_regression_exact(self):
+        # Fix round 8 regression: jup.ag ignores the legacy
+        # /swap/SOL-<mint> path and falls back to SOL->USDC. Pin the
+        # exact query-format URL for a real fixture mint (STONK).
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const mint = "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx";
+        const url = app.jupiterUrl(mint);
+        const want = "https://jup.ag/swap?sell=So11111111111111111111111111111111111111112&buy=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx";
+        if (url !== want) throw new Error("bad url: " + url);
+        if (url.includes("SOL-")) throw new Error("legacy path segment present: " + url);
+        console.log("jupiter-url-regression-ok");
+        """
+        self.assertIn("jupiter-url-regression-ok", self.run_node(script))
 
     def test_agent_json_exported(self):
         agent = load_json(API / "agent.json")

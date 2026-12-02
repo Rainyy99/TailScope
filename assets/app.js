@@ -137,10 +137,14 @@ function fmtPct(value) {
 }
 
 /* The ONLY outbound execution path: a plain Jupiter swap link the user
- * opens and signs in their own wallet. TailScope never holds keys. */
+ * opens and signs in their own wallet. TailScope never holds keys.
+ * Jupiter's current deep-link format is query-based with explicit mints
+ * (sell = wrapped SOL, buy = the token); the legacy /swap/SOL-<mint>
+ * path format is ignored by jup.ag, which falls back to SOL->USDC. */
+var WSOL_MINT = "So11111111111111111111111111111111111111112";
 function jupiterUrl(baseTokenAddress) {
   if (!isValidPoolAddress(baseTokenAddress)) return null;
-  return "https://jup.ag/swap/SOL-" + baseTokenAddress;
+  return "https://jup.ag/swap?sell=" + WSOL_MINT + "&buy=" + baseTokenAddress;
 }
 
 /* Ticker-tape direction arrow for a verdict, by label. */

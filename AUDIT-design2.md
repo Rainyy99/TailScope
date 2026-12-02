@@ -618,3 +618,7 @@ dynamic/furniture additions — the feature-marker ban is unchanged.
   verified by construction + CSS rules + the test suite, not by
   screenshot. The owner's phone click-through remains the final
   visual gate.
+
+## Fix round 8 — Jupiter deep-link format
+
+Owner-reported and screenshot-verified: tapping "I'll execute it myself" on a token detail page opened jup.ag with Sell SOL / Buy USDC instead of SOL → the token. The mint in our data was always correct; the fault was the URL format — `jupiterUrl()` built the legacy path form `https://jup.ag/swap/SOL-<mint>`, which Jupiter's current app no longer parses, so it ignored the pair and fell back to its default SOL→USDC (rewriting the URL to `?buy=EPjFWdd5…`). The helper now builds Jupiter's current query format, `https://jup.ag/swap?sell=So11111111111111111111111111111111111111112&buy=<base_token_address>` (sell = wrapped SOL mint constant, buy = the verdict's `base_token_address`); the invalid-mint fallback to the pool's GeckoTerminal page is unchanged. A new regression test pins the exact URL for the STONK fixture mint (sell mint exact, buy mint exact, no `SOL-` path segment), the pre-existing helper test was updated to the new format, and the full suite passes 145/145 with `node --check` clean and a local smoke test returning 200 on the front, both assets, and the index/agent/autopsy/api/verdict/history JSON.
