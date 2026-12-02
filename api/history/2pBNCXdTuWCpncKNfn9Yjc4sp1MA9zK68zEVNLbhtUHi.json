@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:33:21.661180+00:00",
-  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "pool_address": "2pBNCXdTuWCpncKNfn9Yjc4sp1MA9zK68zEVNLbhtUHi",
-  "count": 1,
+  "count": 2,
   "history": [
     {
       "pool_address": "2pBNCXdTuWCpncKNfn9Yjc4sp1MA9zK68zEVNLbhtUHi",
@@ -35,8 +35,41 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-12-02T19:32:15+00:00",
       "reserve_in_usd": 2080.1727,
-      "age_status": "fresh",
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
+    },
+    {
+      "pool_address": "2pBNCXdTuWCpncKNfn9Yjc4sp1MA9zK68zEVNLbhtUHi",
+      "base_token_address": "3cZgQemzN8QqXQ3SeRmfiFgXTcdCbvfNV4US5gADtQ1W",
+      "name": "AIWRLDOS / SOL",
+      "score": 79.54,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.19,
+        "liquidity": 61.47,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 30 : 11 (24h)",
+        "Volume per trader $51 \u2014 inside the organic band",
+        "Price +12.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 33 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,080 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T20:52:30.235669+00:00",
+      "verdict_at": "2026-12-02T20:52:30.237609+00:00",
+      "pool_created_at": "2026-12-02T19:32:15+00:00",
+      "reserve_in_usd": 2080.1727,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
     }
   ]
 }

@@ -60,6 +60,10 @@ here requires payment, an API key, or a wallet.
 ## Verdict fields
 
 - `pool_address`, `base_token_address`, `name` — pool identity (Solana)
+- `quote_token_address`, `quote_symbol` — the quote side of the pair:
+  the mint a swap into this pool sells (e.g. USDC), and its symbol.
+  Present on verdicts scored since fix round 12; older stored
+  verdicts may lack them (consumers fall back to SOL)
 - `score` — Demand Score, 0-100
 - `label` — STRONG / WATCH / WEAK / AVOID / INSUFFICIENT_DATA
 - `sub_scores` — `demand_proof`, `liquidity`, `momentum_sanity` (0-100 each)

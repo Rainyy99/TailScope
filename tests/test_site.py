@@ -11,6 +11,7 @@ Covers the AUDIT-unit3 failure paths that can be checked headlessly:
   client-side decay math matches tailscope.scoring.decay_status.
 """
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -195,6 +196,22 @@ class TestJsSafety(unittest.TestCase):
         if (app.fmtSignedMoney(10) !== "+$10.00") throw new Error("fmtSignedMoney");
         if (!app.fmtPrice(0.0000000326).includes("3.26")) throw new Error("fmtPrice tiny: " + app.fmtPrice(0.0000000326));
         if (app.fmtPrice(0) !== "unknown") throw new Error("fmtPrice zero");
+        // Fix round 12: the sell side is the pool's real quote mint
+        // when one is supplied; a missing or malformed quote falls
+        // back to wrapped SOL (the pre-round-12 behaviour).
+        const usdc = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
+        if (app.jupiterUrl(good, usdc) !== "https://jup.ag/swap?sell=" + usdc + "&buy=" + good)
+          throw new Error("quote-aware url: " + app.jupiterUrl(good, usdc));
+        if (app.jupiterUrl(good, "not a mint") !== url) throw new Error("garbage quote must fall back");
+        if (app.jupiterUrl(good, null) !== url) throw new Error("missing quote must fall back");
+        if (app.quoteSymbol({{ name: "STONK / USDC" }}) !== "USDC") throw new Error("quoteSymbol from name");
+        if (app.quoteSymbol({{ name: "X / SOL", quote_symbol: "USDC" }}) !== "USDC") throw new Error("quoteSymbol field wins");
+        if (app.quoteSymbol({{ name: "NoSeparator" }}) !== "SOL") throw new Error("quoteSymbol default");
+        // fmtUsd micro rule (round 12): a non-zero sub-cent reserve
+        // keeps significant figures; exactly zero stays "$0.00".
+        if (!app.fmtUsd(0.0049).includes("0.0049")) throw new Error("fmtUsd tiny: " + app.fmtUsd(0.0049));
+        if (app.fmtUsd(0) !== "$0.00") throw new Error("fmtUsd zero");
+        if (app.fmtUsd(0.9511) !== "$0.95") throw new Error("fmtUsd normal: " + app.fmtUsd(0.9511));
         console.log("unit4-helpers-ok");
         """
         self.assertIn("unit4-helpers-ok", self.run_node(script))
@@ -213,6 +230,22 @@ class TestJsSafety(unittest.TestCase):
         console.log("jupiter-url-regression-ok");
         """
         self.assertIn("jupiter-url-regression-ok", self.run_node(script))
+
+    def test_jupiter_url_usdc_regression_exact(self):
+        # Fix round 12 regression: a USDC-quoted pool must pre-fill
+        # a USDC sell. STONK/USDC is a real pool on the wire; its
+        # base mint is the STONK mint from the round-8 test and its
+        # quote mint is the canonical USDC mint. Pin the exact URL.
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const stonk = "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx";
+        const usdc = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
+        const url = app.jupiterUrl(stonk, usdc);
+        const want = "https://jup.ag/swap?sell=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&buy=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx";
+        if (url !== want) throw new Error("bad USDC url: " + url);
+        console.log("jupiter-url-usdc-regression-ok");
+        """
+        self.assertIn("jupiter-url-usdc-regression-ok", self.run_node(script))
 
     def test_agent_json_exported(self):
         agent = load_json(API / "agent.json")
@@ -1405,6 +1438,52 @@ class TestDesign11DesktopModeCompat(unittest.TestCase):
                            "tall viewports must grow the section gaps")
         self.assertIn(".hero", tall)
         self.assertIn(".edition-box", tall)
+
+
+class TestRound12RealDataMatrix(unittest.TestCase):
+    """Fix round 12: the real-data matrix. The round-10 audit was
+    fixture-blind — it never rendered a non-SOL pair, so the
+    quote-blind Jupiter link shipped. These tests run over the REAL
+    exports: every verdict must carry its quote mint + symbol, and
+    the strict matrix render (tests/render_test.js, mode "matrix")
+    must report zero findings across every pool, position and
+    rotated-out pool."""
+
+    BASE58 = re.compile(r"^[1-9A-HJ-NP-Za-km-z]{32,44}$")
+
+    def test_exports_carry_quote_fields(self):
+        index = load_json(API / "index.json")
+        self.assertGreater(len(index["verdicts"]), 0)
+        for v in index["verdicts"]:
+            self.assertIn("quote_token_address", v, v["name"])
+            self.assertRegex(v["quote_token_address"] or "", self.BASE58,
+                             v["name"])
+            want_symbol = v["name"].rsplit(" / ", 1)[-1] if " / " in v["name"] else None
+            self.assertEqual(v.get("quote_symbol"), want_symbol, v["name"])
+            per_pool = load_json(API / "verdicts" / f"{v['pool_address']}.json")
+            self.assertEqual(per_pool["verdict"].get("quote_token_address"),
+                             v["quote_token_address"], v["name"])
+        # Archived path: every history file's latest entry carries
+        # the quote fields too (backfilled from the raw caches).
+        for hist_path in (API / "history").glob("*.json"):
+            hist = load_json(hist_path)
+            if not hist.get("history"):
+                continue
+            last = hist["history"][-1]
+            self.assertIn("quote_token_address", last, hist_path.name)
+            self.assertRegex(last["quote_token_address"] or "", self.BASE58,
+                             hist_path.name)
+
+    @unittest.skipUnless(NODE, "node not available")
+    def test_real_data_matrix_strict(self):
+        script = str(ROOT / "tests" / "render_test.js")
+        env = dict(os.environ, MATRIX_STRICT="1")
+        proc = subprocess.run([NODE, script, "matrix"], capture_output=True,
+                              text=True, timeout=180, env=env)
+        self.assertEqual(proc.returncode, 0,
+                         f"matrix strict failed:\n{proc.stdout}\n{proc.stderr}")
+        self.assertIn("render-matrix-ok", proc.stdout)
+        self.assertIn("findings=0", proc.stdout)
 
 
 if __name__ == "__main__":

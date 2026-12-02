@@ -91,6 +91,11 @@ function fmtUsd(value) {
   }
   if (value >= 1e6) return "$" + (value / 1e6).toFixed(2) + "M";
   if (value >= 1e3) return "$" + (value / 1e3).toFixed(1) + "K";
+  /* Fix round 12: a non-zero sub-cent value (a dust-sized reserve)
+   * must not round away to "$0.00" — the same significant-figure
+   * form fmtPrice uses. Exactly zero still prints "$0.00": zero is
+   * zero, and a NO_LIQUIDITY pool's reserve really is nothing. */
+  if (value > 0 && value < 0.01) return "$" + value.toPrecision(3);
   return "$" + value.toFixed(2);
 }
 
@@ -133,8 +138,13 @@ function fmtSignedMoney(value) {
   return (value > 0 ? "+" : "") + fmtMoney(value);
 }
 
-/* Pool prices can be far below a cent; keep significant digits instead
- * of rounding a real price to $0.00. */
+/* Token-price format (fix round 12 documents the rule): at or above
+ * a cent, prices print like money (fmtMoney — 2 decimals, thousands
+ * separators). Below a cent they print with 3 SIGNIFICANT FIGURES
+ * (2.17e-06 -> "$0.00000217"), so a real micro price never rounds
+ * away to "$0.00". Zero, negative, missing or non-finite prices are
+ * not prices at all and print "unknown". fmtUsd applies the same
+ * sub-cent rule to reserve figures. */
 function fmtPrice(value) {
   if (value === null || value === undefined || typeof value !== "number" || !isFinite(value) || value <= 0) {
     return "unknown";
@@ -153,12 +163,33 @@ function fmtPct(value) {
 /* The ONLY outbound execution path: a plain Jupiter swap link the user
  * opens and signs in their own wallet. TailScope never holds keys.
  * Jupiter's current deep-link format is query-based with explicit mints
- * (sell = wrapped SOL, buy = the token); the legacy /swap/SOL-<mint>
- * path format is ignored by jup.ag, which falls back to SOL->USDC. */
+ * (sell = the pool's quote mint, buy = the token); the legacy
+ * /swap/SOL-<mint> path format is ignored by jup.ag, which falls back
+ * to SOL->USDC.
+ * Fix round 12: the sell side is the pool's ACTUAL quote mint — a
+ * USDC-quoted pool must pre-fill a USDC sell, not SOL (the round-12
+ * matrix caught 20 pools, wire + rotated, selling the wrong side).
+ * Verdicts scored before the pipeline carried quote_token_address
+ * (and any malformed quote value) fall back to wrapped SOL, the
+ * pre-round-12 behaviour. */
 var WSOL_MINT = "So11111111111111111111111111111111111111112";
-function jupiterUrl(baseTokenAddress) {
+function jupiterUrl(baseTokenAddress, quoteTokenAddress) {
   if (!isValidPoolAddress(baseTokenAddress)) return null;
-  return "https://jup.ag/swap?sell=" + WSOL_MINT + "&buy=" + baseTokenAddress;
+  var sell = isValidPoolAddress(quoteTokenAddress) ? quoteTokenAddress : WSOL_MINT;
+  return "https://jup.ag/swap?sell=" + sell + "&buy=" + baseTokenAddress;
+}
+
+/* The quote symbol a verdict names for its pair: the exported
+ * quote_symbol when present, else the quote side of the pair name
+ * ("STONK / USDC" -> "USDC"), else SOL (the historical default). */
+function quoteSymbol(verdict) {
+  if (verdict && typeof verdict.quote_symbol === "string" && verdict.quote_symbol) {
+    return verdict.quote_symbol;
+  }
+  var name = verdict && typeof verdict.name === "string" ? verdict.name : "";
+  var idx = name.lastIndexOf(" / ");
+  if (idx >= 0 && name.slice(idx + 3).trim()) return name.slice(idx + 3).trim();
+  return "SOL";
 }
 
 /* Ticker-tape direction arrow for a verdict, by label. */
@@ -910,7 +941,7 @@ function initApp() {
     selfBtn.addEventListener("click", function () {
       reveal.replaceChildren();
       reveal.appendChild(el("h3", null, "Your execution — you sign, you keep custody"));
-      var jup = jupiterUrl(v.base_token_address);
+      var jup = jupiterUrl(v.base_token_address, v.quote_token_address);
       if (jup) {
         var link = el("a", "jupiter-link", "Open this pool on Jupiter ↗");
         link.href = jup;
@@ -918,7 +949,7 @@ function initApp() {
         link.rel = "noopener noreferrer";
         reveal.appendChild(link);
         reveal.appendChild(el("p", "detail-sub",
-          "The link pre-fills a SOL → this token swap on Jupiter. Review the " +
+          "The link pre-fills a " + quoteSymbol(v) + " → this token swap on Jupiter. Review the " +
           "route, the price impact and the amount yourself, then sign in your " +
           "own wallet — TailScope never touches your keys at any step."));
       } else {
@@ -1594,6 +1625,7 @@ if (typeof module !== "undefined" && module.exports) {
     fmtPrice: fmtPrice,
     fmtPct: fmtPct,
     jupiterUrl: jupiterUrl,
+    quoteSymbol: quoteSymbol,
     scoreArrow: scoreArrow,
     agentStance: agentStance,
     AGENT_OPEN_MIN_SCORE: AGENT_OPEN_MIN_SCORE,

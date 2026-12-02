@@ -258,6 +258,66 @@ const staleIndex = Object.assign({}, frontIndex, {
   snapshot_at: new Date(Date.now() - 2 * 86400000).toISOString(),
 });
 
+/* Matrix mode (fix round 12): the fetch stub serves the REAL static
+ * exports from ../site/api off disk, so every pool on the wire, every
+ * open position and every rotated-out pool is rendered with its real
+ * data — the fixture modes above can never see a class of bug that
+ * only real data triggers (USDC-quoted pairs, micro prices, ...). */
+const MATRIX = { findings: [], api: null, gt: null };
+if (mode === "matrix") {
+  const fsx = require("fs");
+  const apiDir = path.join(__dirname, "..", "site", "api");
+  function readApi(rel) {
+    try { return JSON.parse(fsx.readFileSync(path.join(apiDir, rel), "utf8")); }
+    catch (e) { return null; }
+  }
+  global.fetch = (url) => {
+    const m = url.match(/^api\/(.+)$/);
+    if (!m) return notFound();
+    const payload = readApi(m[1]);
+    return payload === null ? notFound() : okJson(payload);
+  };
+  /* Ground truth, read straight from the exports + the raw
+   * GeckoTerminal caches (the only place quote mints exist for
+   * pools whose stored verdicts predate the quote fields). */
+  const gtIndex = readApi("index.json");
+  const gtAgent = readApi("agent.json");
+  const gtAutopsy = readApi("autopsy.json");
+  const histories = {};
+  for (const f of fsx.readdirSync(path.join(apiDir, "history"))) {
+    if (f.endsWith(".json")) {
+      histories[f.slice(0, -5)] = readApi("history/" + f);
+    }
+  }
+  const quoteByPool = {};
+  const rawDir = path.join(__dirname, "..", "data", "raw");
+  if (fsx.existsSync(rawDir)) {
+    for (const f of fsx.readdirSync(rawDir).sort()) {
+      if (!f.endsWith(".json")) continue;
+      let payload = null;
+      try { payload = JSON.parse(fsx.readFileSync(path.join(rawDir, f), "utf8")); }
+      catch (e) { continue; }
+      for (const pool of payload.data || []) {
+        const attrs = pool.attributes || {};
+        const rels = pool.relationships || {};
+        const rid = (k) => {
+          const id = ((rels[k] || {}).data || {}).id;
+          return typeof id === "string" && id.startsWith("solana_")
+            ? id.slice("solana_".length) : id;
+        };
+        if (attrs.address) {
+          quoteByPool[attrs.address] = {
+            mint: rid("quote_token"),
+            name: attrs.name || "",
+          };
+        }
+      }
+    }
+  }
+  MATRIX.gt = { index: gtIndex, agent: gtAgent, autopsy: gtAutopsy,
+                histories: histories, quoteByPool: quoteByPool };
+}
+
 if (mode === "badindex") {
   global.fetch = () => Promise.resolve({
     ok: true, status: 200,
@@ -317,7 +377,7 @@ if (mode === "badindex") {
     }
     return notFound();
   };
-} else {
+} else if (mode !== "matrix") {
   /* Default (xss) mode: the agent payload is an empty but valid
    * track record, so the detail view's order slip can render its
    * refused branch for the AVOID fixture verdict. */
@@ -375,7 +435,7 @@ function findAll(node, pred, out) {
    * unguarded decodeURIComponent used to throw inside the boot
    * route() call and brick the whole app (no fetches ever ran). */
   if (mode === "badhash") currentHash = "#/pool/%E0%A4%A";
-  require(APP);
+  MATRIX.api = require(APP);
   await flushAll();
 
   const grid = elementFor("verdict-grid");
@@ -741,6 +801,315 @@ function findAll(node, pred, out) {
       fail("archived: live QUEUED copy leaked onto a rotated-out pool");
     }
     console.log("render-archived-ok");
+    return;
+  }
+
+  if (mode === "matrix") {
+    /* Fix round 12 — the REAL-DATA matrix. Every pool in the real
+     * index is rendered through the screener, its detail view and
+     * the order slip; every open position through the track record;
+     * every history-only pool through the archived detail path.
+     * Anomalies are COLLECTED (not fail-fast) so one run maps the
+     * whole surface; MATRIX_STRICT=1 turns any finding into a
+     * failure (the permanent test in test_site.py runs strict). */
+    const API = MATRIX.api;
+    const GT = MATRIX.gt;
+    const WSOL = "So11111111111111111111111111111111111111112";
+    const USDC = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
+    const findings = MATRIX.findings;
+    const flag = (scope, pool, kind, detail) =>
+      findings.push({ scope, pool, kind, detail });
+    const BAD_TEXT = ["NaN", "undefined", "[object", "Invalid Date"];
+    function scanBad(scope, pool, text) {
+      for (const bad of BAD_TEXT) {
+        if (text.includes(bad)) flag(scope, pool, "bad-text", "'" + bad + "' rendered");
+      }
+    }
+    function priceContexts(scope, pool, text, truth) {
+      /* Every "entry $X" / "last price $X" in a render must be the
+       * real price formatted — never $0.00 for a non-zero price. */
+      const re = /(entry|last price)\s+(\$[0-9.,]+)/g;
+      let m;
+      while ((m = re.exec(text)) !== null) {
+        if (m[2] === "$0.00") {
+          flag(scope, pool, "price-zeroed",
+            "'" + m[1] + " $0.00' rendered (truth: " +
+            JSON.stringify(truth || {}) + ")");
+        }
+      }
+    }
+    async function gotoPool(addr) {
+      currentHash = "#/pool/" + addr;
+      hashListeners.forEach((fn) => fn());
+      await flushAll();
+    }
+    function clickExec(which) {
+      const btns = findAll(detailBody, (n) =>
+        n.className.split(/\s+/).includes("exec-btn") &&
+        n.className.split(/\s+/).includes(which));
+      if (btns.length !== 1) return false;
+      (btns[0]._listeners.click || []).forEach((fn) => fn({ preventDefault() {} }));
+      return true;
+    }
+    function checkDetail(addr, v, archived) {
+      const scope = archived ? "archived" : "detail";
+      const text = allText(detailBody);
+      /* The ticket <pre> is machine-readable JSON — a null there is
+       * data, not a render bug; scan the page WITHOUT it. */
+      const pres = findAll(detailBody, (n) => n.tagName === "PRE");
+      let prose = text;
+      pres.forEach((p) => { prose = prose.replace(p.textContent, ""); });
+      scanBad(scope, addr, prose);
+      if (!text.includes("Bull case")) flag(scope, addr, "missing-section", "no Bull case panel");
+      if (!text.includes("Bear case")) flag(scope, addr, "missing-section", "no Bear case panel");
+      if (!text.includes("Sub-scores")) flag(scope, addr, "missing-section", "no Sub-scores");
+      for (const side of ["bull_reasons", "bear_points"]) {
+        const items = v[side];
+        if (Array.isArray(items) && items.length > 0 && !text.includes(String(items[0]))) {
+          flag(scope, addr, "missing-evidence", side + "[0] not rendered: " + String(items[0]).slice(0, 60));
+        }
+      }
+      const sub = v.sub_scores || {};
+      for (const key of ["demand_proof", "liquidity", "momentum_sanity"]) {
+        if (typeof sub[key] !== "number") {
+          flag(scope, addr, "data-gap", "sub_scores." + key + " missing/not a number");
+        } else if (!text.includes(API.fmtScore(sub[key]))) {
+          flag(scope, addr, "missing-evidence", "sub-score " + key + "=" + sub[key] + " not rendered");
+        }
+      }
+      const stage = API.decayStatus(v.verdict_at, Date.now());
+      const want = (archived ? "last filed verdict is " : "current verdict is ") + stage;
+      if (!text.includes(want)) {
+        flag(scope, addr, "decay-mismatch", "timeline footer lacks '" + want + "'");
+      }
+      if (archived && !text.includes("OFF THE CURRENT WIRE")) {
+        flag(scope, addr, "missing-banner", "archived banner missing");
+      }
+      const hist = GT.histories[addr];
+      if (hist && Array.isArray(hist.history)) {
+        const n = hist.history.length;
+        if (!text.includes(n + " verdict" + (n > 1 ? "s" : "") + " issued")) {
+          flag(scope, addr, "timeline-count", "history count " + n + " not rendered");
+        }
+      }
+      return text;
+    }
+    function checkSelfExec(addr, v, archived) {
+      const scope = archived ? "archived" : "detail";
+      if (!clickExec("self")) { flag(scope, addr, "missing-button", "self-execute button missing"); return; }
+      const links = findAll(detailBody, (n) =>
+        n.tagName === "A" && n.className.split(/\s+/).includes("jupiter-link"));
+      if (links.length !== 1) { flag(scope, addr, "missing-link", "execution link missing"); return; }
+      const href = links[0].href || "";
+      const base = v.base_token_address;
+      if (!base) {
+        if (!href.includes("geckoterminal.com")) {
+          flag(scope, addr, "link-wrong", "no mint on file but link is not the GeckoTerminal fallback: " + href);
+        }
+        return;
+      }
+      if (!href.startsWith("https://jup.ag/swap?")) {
+        flag(scope, addr, "link-wrong", "mint on file but link is not Jupiter: " + href);
+        return;
+      }
+      const q = href.split("?")[1] || "";
+      const params = {};
+      q.split("&").forEach((kv) => { const i = kv.indexOf("="); params[kv.slice(0, i)] = kv.slice(i + 1); });
+      if (params.buy !== base) {
+        flag(scope, addr, "link-wrong", "buy mint " + params.buy + " != base " + base);
+      }
+      /* Expected sell side: the verdict's own quote field when the
+       * export carries one; otherwise the raw-cache ground truth;
+       * otherwise WSOL (the documented fallback). */
+      let expected = null, source = "";
+      if (v.quote_token_address) { expected = v.quote_token_address; source = "verdict field"; }
+      else if (GT.quoteByPool[addr] && GT.quoteByPool[addr].mint) {
+        expected = GT.quoteByPool[addr].mint; source = "raw cache";
+      } else { expected = WSOL; source = "WSOL fallback"; }
+      if (params.sell !== expected) {
+        flag(scope, addr, "quote-mismatch",
+          "sell=" + params.sell + " but quote is " + expected + " (" + source + ") for " + (v.name || addr));
+      }
+      /* Hard external truths from the pair name itself. */
+      const sym = String(v.name || "").split(" / ").pop();
+      if (sym === "USDC" && params.sell !== USDC) {
+        flag(scope, addr, "quote-mismatch", "USDC pair sells " + params.sell);
+      }
+      if (sym === "SOL" && params.sell !== WSOL) {
+        flag(scope, addr, "quote-mismatch", "SOL pair sells " + params.sell);
+      }
+      /* The reveal copy must name the same quote the link sells —
+       * "a SOL → this token swap" under a USDC link is the same lie
+       * in prose. */
+      const wantSym = v.quote_symbol || sym;
+      if (wantSym && !allText(detailBody).includes(wantSym + " → this token")) {
+        flag(scope, addr, "copy-quote",
+          "self-execute copy does not name the " + wantSym + " quote");
+      }
+    }
+    async function checkSlip(addr, v, archived) {
+      const scope = archived ? "archived" : "detail";
+      const stance = API.agentStance(v, GT.agent);
+      if (!clickExec("agent")) { flag(scope, addr, "missing-button", "agent button missing"); return; }
+      await flushAll();
+      const text = allText(detailBody);
+      if (stance.kind === "unknown") {
+        if (!text.includes("Agent stance unknown")) {
+          flag(scope, addr, "stance-mismatch", "expected the unknown-stance message");
+        }
+        return;
+      }
+      const wantStamp = stance.kind === "open" ? "POSITION OPEN"
+        : stance.kind === "qualifies" ? (archived ? "NOT QUEUED" : "QUEUED")
+        : "ORDER REFUSED";
+      if (!text.includes(wantStamp)) {
+        flag(scope, addr, "stance-mismatch",
+          "expected stamp '" + wantStamp + "' (agentStance=" + stance.kind + ")");
+      }
+      const pres = findAll(detailBody, (n) => n.tagName === "PRE");
+      if (pres.length !== 1) { flag(scope, addr, "slip-missing", "no JSON ticket rendered"); return; }
+      let ticket = null;
+      try { ticket = JSON.parse(pres[0].textContent); }
+      catch (e) { flag(scope, addr, "slip-bad-json", e.message); return; }
+      if (ticket.pool !== addr) flag(scope, addr, "slip-field", "ticket.pool mismatch");
+      if (ticket.mint !== (v.base_token_address || null)) {
+        flag(scope, addr, "slip-field", "ticket.mint " + ticket.mint + " != " + v.base_token_address);
+      }
+      const wantStatus = { open: "POSITION_OPEN", qualifies: "QUALIFIES",
+                           refused: "REFUSED" }[stance.kind];
+      if (ticket.status !== wantStatus) {
+        flag(scope, addr, "slip-field", "ticket.status " + ticket.status + " != " + wantStatus);
+      }
+      if (archived && ticket.basis !== "last_filed_verdict") {
+        flag(scope, addr, "slip-field", "archived ticket lacks basis=last_filed_verdict");
+      }
+      if (stance.kind === "open") {
+        const pos = stance.position;
+        if (!text.includes(API.fmtPrice(pos.entry_price))) {
+          flag(scope, addr, "price-missing", "held entry price " + pos.entry_price + " not rendered");
+        }
+        if (!text.includes(API.fmtPrice(pos.last_price))) {
+          flag(scope, addr, "price-missing", "held last price " + pos.last_price + " not rendered");
+        }
+        priceContexts(scope, addr, text, pos);
+      }
+    }
+
+    /* ---- front ---- */
+    const tapeText = allText(elementFor("big-tape-track"));
+    scanBad("front", null, tapeText);
+    const top = API.topVerdict(GT.index.verdicts);
+    if (top && !tapeText.includes(top.name)) {
+      flag("front", top.pool_address, "tape-top", "tape does not print the top verdict " + top.name);
+    }
+    const edPaper = allText(elementFor("edition-paper"));
+    if (!edPaper.includes(API.fmtMoney(GT.agent.summary.equity_usd))) {
+      flag("front", null, "edition-equity", "edition paper row lacks the real equity: " + edPaper);
+    }
+    if (!allText(elementFor("dateline-cycle")).includes("LAST PRINTED")) {
+      flag("front", null, "dateline-age", "dateline lacks the snapshot age");
+    }
+
+    /* ---- screener over all rows ---- */
+    const cards = findAll(grid, (n) => n.className.split(/\s+/).includes("card"));
+    if (cards.length !== GT.index.verdicts.length) {
+      flag("screener", null, "card-count", cards.length + " cards for " + GT.index.verdicts.length + " verdicts");
+    }
+    const byHref = {};
+    cards.forEach((c) => { byHref[c.href] = c; });
+    for (const v of GT.index.verdicts) {
+      const card = byHref["#/pool/" + v.pool_address];
+      if (!card) { flag("screener", v.pool_address, "card-missing", "no card for " + v.name); continue; }
+      const ct = allText(card);
+      scanBad("screener", v.pool_address, ct);
+      if (!ct.includes(v.name)) flag("screener", v.pool_address, "card-name", "card lacks its pair name");
+      if (!ct.includes(API.fmtScore(v.score))) {
+        flag("screener", v.pool_address, "card-score", "card lacks score " + v.score);
+      }
+    }
+
+    /* ---- track record over all positions ---- */
+    const trackText = allText(elementFor("track-body"));
+    scanBad("track", null, trackText);
+    priceContexts("track", null, trackText, null);
+    for (const pos of GT.agent.open_positions) {
+      if (!trackText.includes(pos.name)) {
+        flag("track", pos.pool_address, "row-missing", "open position not listed: " + pos.name);
+      }
+      for (const key of ["entry_price", "last_price"]) {
+        const val = pos[key];
+        if (typeof val === "number" && val > 0) {
+          const rendered = API.fmtPrice(val);
+          if (rendered === "$0.00" || rendered === "unknown") {
+            flag("track", pos.pool_address, "price-zeroed",
+              key + " " + val + " formats to '" + rendered + "'");
+          } else if (!trackText.includes(rendered)) {
+            flag("track", pos.pool_address, "price-missing",
+              key + " " + val + " (" + rendered + ") not in the track render");
+          }
+        }
+      }
+    }
+    for (const pos of GT.agent.closed_positions || []) {
+      for (const key of ["entry_price", "exit_price"]) {
+        const val = pos[key];
+        if (typeof val === "number" && val > 0 && API.fmtPrice(val) === "$0.00") {
+          flag("track", pos.pool_address, "price-zeroed", "closed " + key + " " + val + " formats to $0.00");
+        }
+      }
+    }
+
+    /* ---- autopsy ---- */
+    const autopsyText = allText(elementFor("autopsy-body")) +
+      allText(elementFor("autopsy-status"));
+    scanBad("autopsy", null, autopsyText);
+    if ((GT.autopsy.count || 0) === 0 && !autopsyText.includes("No autopsies yet")) {
+      flag("autopsy", null, "empty-state", "empty feed does not render its empty state");
+    }
+    for (const rec of GT.autopsy.autopsies || []) {
+      if (!autopsyText.includes(rec.name)) {
+        flag("autopsy", rec.pool_address, "row-missing", "autopsy record not rendered: " + rec.name);
+      }
+    }
+
+    /* ---- detail + slip for every current pool ---- */
+    for (const v of GT.index.verdicts) {
+      await gotoPool(v.pool_address);
+      checkDetail(v.pool_address, v, false);
+      checkSelfExec(v.pool_address, v, false);
+      await checkSlip(v.pool_address, v, false);
+    }
+
+    /* ---- archived detail for every history-only pool ---- */
+    const wireSet = new Set(GT.index.verdicts.map((v) => v.pool_address));
+    let archivedCount = 0;
+    for (const addr of Object.keys(GT.histories)) {
+      if (wireSet.has(addr)) continue;
+      const hist = GT.histories[addr];
+      if (!hist || !Array.isArray(hist.history) || hist.history.length === 0) continue;
+      archivedCount++;
+      const last = hist.history[hist.history.length - 1];
+      await gotoPool(addr);
+      checkDetail(addr, last, true);
+      checkSelfExec(addr, last, true);
+      await checkSlip(addr, last, true);
+    }
+
+    console.log("MATRIX pools=" + GT.index.verdicts.length +
+      " positions=" + GT.agent.open_positions.length +
+      " archived=" + archivedCount +
+      " findings=" + findings.length);
+    for (const f of findings) {
+      console.log("FINDING " + JSON.stringify(f));
+    }
+    try {
+      require("fs").writeFileSync("/tmp/matrix-findings.json",
+        JSON.stringify(findings, null, 1));
+    } catch (e) { /* the stdout lines above are the record */ }
+    if (process.env.MATRIX_STRICT === "1" && findings.length > 0) {
+      fail("matrix: " + findings.length + " finding(s) in strict mode");
+    }
+    console.log("render-matrix-ok");
     return;
   }
 

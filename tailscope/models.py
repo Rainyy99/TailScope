@@ -150,6 +150,14 @@ class Verdict:
     pool_created_at: Optional[str]
     reserve_in_usd: Optional[float]
     age_status: str = "fresh"         # fresh / aging / stale / dead (by verdict age)
+    # Quote side of the pair (fix round 12): the mint a self-execute
+    # swap must SELL. PoolSnapshot always carried it from
+    # GeckoTerminal; the Verdict used to drop it, which left every
+    # export quote-blind and forced the front end to assume SOL.
+    # Optional + defaulted: verdicts stored before this field existed
+    # simply lack it, and consumers fall back (see app.js jupiterUrl).
+    quote_token_address: Optional[str] = None
+    quote_symbol: Optional[str] = None  # quote side of the pair name, e.g. "USDC"
 
     def to_dict(self) -> dict:
         return asdict(self)

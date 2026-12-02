@@ -248,5 +248,37 @@ class TestFetchFailures(unittest.TestCase):
                                      sleep=lambda s: None)
 
 
+class TestQuoteCarriage(unittest.TestCase):
+    """Fix round 12: the Verdict must carry the pool's quote side
+    from the snapshot — GeckoTerminal provides the quote mint and
+    PoolSnapshot parses it, but the Verdict used to drop it, leaving
+    every export quote-blind (the USDC-pair Jupiter bug)."""
+
+    USDC = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    WSOL = "So11111111111111111111111111111111111111112"
+
+    def test_usdc_quote_carried(self):
+        pool = make_pool(name="TEST / USDC")
+        pool["relationships"]["quote_token"] = {
+            "data": {"id": f"solana_{self.USDC}", "type": "token"}}
+        v = score_pool(snap_of(pool), now=NOW)
+        self.assertEqual(v.quote_token_address, self.USDC)
+        self.assertEqual(v.quote_symbol, "USDC")
+        self.assertEqual(v.to_dict()["quote_token_address"], self.USDC)
+
+    def test_sol_quote_carried(self):
+        v = score_pool(snap_of(make_pool()), now=NOW)
+        self.assertEqual(v.quote_token_address, self.WSOL)
+        self.assertEqual(v.quote_symbol, "SOL")
+
+    def test_unseparated_name_yields_no_symbol(self):
+        pool = make_pool(name="NoSeparator")
+        v = score_pool(snap_of(pool), now=NOW)
+        self.assertIsNone(v.quote_symbol)
+        # The mint is carried regardless — only the symbol is derived
+        # from the name.
+        self.assertEqual(v.quote_token_address, self.WSOL)
+
+
 if __name__ == "__main__":
     unittest.main()

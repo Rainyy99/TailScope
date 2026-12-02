@@ -2,14 +2,14 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:33:21.661180+00:00",
-  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "HVyFcWZ17RGcd6UkThjbGqPshKUjP4X9tAAnzHaxiAk1",
     "base_token_address": "6K1exfT98xAwoys4cosG8AgaHrQZfTdMbmwVy6doPuNR",
     "name": "MONKEY / SOL",
-    "score": 4.23,
+    "score": 19.23,
     "label": "AVOID",
     "sub_scores": {
       "demand_proof": 52.04,
@@ -25,18 +25,17 @@
       "Volume per trader only $0.17 \u2014 dust-sized trades, no real size behind demand",
       "Liquidity only $1 \u2014 any real position moves the price",
       "Price already +6,716% in 24h \u2014 late entries chase the top",
-      "Pool is 1 minutes old \u2014 no track record, highest rug window",
-      "RED FLAG: INFANT_PUMP",
       "RED FLAG: EXTREME_PRICE_MOVE"
     ],
     "red_flags": [
-      "INFANT_PUMP",
       "EXTREME_PRICE_MOVE"
     ],
-    "data_timestamp": "2026-12-02T19:33:07.328517+00:00",
-    "verdict_at": "2026-12-02T19:33:08.873293+00:00",
+    "data_timestamp": "2026-12-02T20:52:30.235669+00:00",
+    "verdict_at": "2026-12-02T20:52:30.237609+00:00",
     "pool_created_at": "2026-12-02T19:32:01+00:00",
     "reserve_in_usd": 0.9511,
-    "age_status": "fresh"
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
   }
 }

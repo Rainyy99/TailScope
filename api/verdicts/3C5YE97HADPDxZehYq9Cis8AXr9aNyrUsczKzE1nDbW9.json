@@ -2,8 +2,8 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:33:21.661180+00:00",
-  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
@@ -22,16 +22,18 @@
       "Volume per trader $3,182 \u2014 inside the organic band",
       "Liquidity $3,579,214 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 683.5 days"
+      "Pool has survived 683.6 days"
     ],
     "bear_points": [
       "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-02T19:33:08.159004+00:00",
-    "verdict_at": "2026-12-02T19:33:08.873293+00:00",
+    "data_timestamp": "2026-12-02T20:52:30.237054+00:00",
+    "verdict_at": "2026-12-02T20:52:30.237609+00:00",
     "pool_created_at": "2025-01-18T06:53:58+00:00",
     "reserve_in_usd": 3579214.0081,
-    "age_status": "fresh"
+    "age_status": "fresh",
+    "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "quote_symbol": "USDC"
   }
 }

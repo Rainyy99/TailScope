@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:33:21.661180+00:00",
-  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
-  "count": 4,
+  "count": 5,
   "history": [
     {
       "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
@@ -34,7 +34,9 @@
       "verdict_at": "2026-12-02T17:49:38.541195+00:00",
       "pool_created_at": "2026-11-23T21:11:11+00:00",
       "reserve_in_usd": 43871.4996,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
     },
     {
@@ -62,7 +64,9 @@
       "verdict_at": "2026-12-02T18:40:12.369899+00:00",
       "pool_created_at": "2026-11-23T21:11:11+00:00",
       "reserve_in_usd": 43812.4991,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
     },
     {
@@ -91,6 +95,8 @@
       "pool_created_at": "2026-11-23T21:11:11+00:00",
       "reserve_in_usd": 44733.0178,
       "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
     },
     {
@@ -118,8 +124,40 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-11-23T21:11:11+00:00",
       "reserve_in_usd": 45199.3609,
-      "age_status": "fresh",
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
+    },
+    {
+      "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "name": "JIMMY / SOL",
+      "score": 80.11,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.88,
+        "liquidity": 86.24,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "1,839 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $190 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 9.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,399 : 1,167 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T20:52:30.237054+00:00",
+      "verdict_at": "2026-12-02T20:52:30.237609+00:00",
+      "pool_created_at": "2026-11-23T21:11:11+00:00",
+      "reserve_in_usd": 45199.3609,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
     }
   ]
 }

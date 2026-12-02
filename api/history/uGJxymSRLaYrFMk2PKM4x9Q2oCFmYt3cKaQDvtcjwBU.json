@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:33:21.661180+00:00",
-  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
-  "count": 8,
+  "count": 9,
   "history": [
     {
       "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
@@ -38,6 +38,8 @@
       "pool_created_at": "2026-12-02T07:46:35+00:00",
       "reserve_in_usd": 55994.3604,
       "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
     },
     {
@@ -70,6 +72,8 @@
       "pool_created_at": "2026-12-02T07:46:35+00:00",
       "reserve_in_usd": 56752.1954,
       "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
     },
     {
@@ -101,7 +105,9 @@
       "verdict_at": "2026-12-02T17:42:06.504306+00:00",
       "pool_created_at": "2026-12-02T07:46:35+00:00",
       "reserve_in_usd": 63328.6941,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
     },
     {
@@ -133,7 +139,9 @@
       "verdict_at": "2026-12-02T17:47:23.230062+00:00",
       "pool_created_at": "2026-12-02T07:46:35+00:00",
       "reserve_in_usd": 67408.2265,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
     },
     {
@@ -165,7 +173,9 @@
       "verdict_at": "2026-12-02T17:49:38.541195+00:00",
       "pool_created_at": "2026-12-02T07:46:35+00:00",
       "reserve_in_usd": 70097.9314,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
     },
     {
@@ -197,7 +207,9 @@
       "verdict_at": "2026-12-02T18:40:12.369899+00:00",
       "pool_created_at": "2026-12-02T07:46:35+00:00",
       "reserve_in_usd": 79967.5012,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
     },
     {
@@ -230,6 +242,8 @@
       "pool_created_at": "2026-12-02T07:46:35+00:00",
       "reserve_in_usd": 80376.7053,
       "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
     },
     {
@@ -261,8 +275,44 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-12-02T07:46:35+00:00",
       "reserve_in_usd": 77404.139,
-      "age_status": "fresh",
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
+    },
+    {
+      "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "base_token_address": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "name": "Jellykit / SOL",
+      "score": 71.33,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.87,
+        "liquidity": 90.57,
+        "momentum_sanity": 33.6
+      },
+      "bull_reasons": [
+        "12,109 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,178 : 8,865 (24h)",
+        "Volume per trader $398 \u2014 inside the organic band",
+        "Liquidity $77,404 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +2,780% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T20:52:30.237054+00:00",
+      "verdict_at": "2026-12-02T20:52:30.237609+00:00",
+      "pool_created_at": "2026-12-02T07:46:35+00:00",
+      "reserve_in_usd": 77404.139,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
     }
   ]
 }

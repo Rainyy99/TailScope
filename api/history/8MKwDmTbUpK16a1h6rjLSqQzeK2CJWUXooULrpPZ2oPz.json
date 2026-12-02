@@ -2,8 +2,8 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:33:21.661180+00:00",
-  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "pool_address": "8MKwDmTbUpK16a1h6rjLSqQzeK2CJWUXooULrpPZ2oPz",
   "count": 2,
@@ -35,6 +35,8 @@
       "pool_created_at": "2026-12-02T17:30:50+00:00",
       "reserve_in_usd": 2453.0723,
       "age_status": "stale",
+      "quote_token_address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "quote_symbol": "SPCX",
       "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
     },
     {
@@ -64,6 +66,8 @@
       "pool_created_at": "2026-12-02T17:30:50+00:00",
       "reserve_in_usd": 2453.0723,
       "age_status": "stale",
+      "quote_token_address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "quote_symbol": "SPCX",
       "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
     }
   ]

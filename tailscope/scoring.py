@@ -325,6 +325,18 @@ def refresh_decay(verdict: Verdict, now: datetime) -> Verdict:
 # Main entry
 # ---------------------------------------------------------------------------
 
+def quote_symbol_of(name: Optional[str]) -> Optional[str]:
+    """The quote side of a GeckoTerminal pair name ("STONK / USDC"
+    -> "USDC"). The raw payload carries no token-symbol table (no
+    `included` section), so the pair name — which GeckoTerminal
+    itself formats as "BASE / QUOTE" — is the symbol source. A name
+    without the separator yields None rather than a guess."""
+    if not name or " / " not in name:
+        return None
+    symbol = name.rsplit(" / ", 1)[-1].strip()
+    return symbol or None
+
+
 def score_pool(snap: PoolSnapshot, now: datetime = None) -> Verdict:
     """Score one pool snapshot into a two-sided living verdict."""
     now = now or datetime.now(timezone.utc)
@@ -371,6 +383,8 @@ def score_pool(snap: PoolSnapshot, now: datetime = None) -> Verdict:
         pool_created_at=snap.pool_created_at.isoformat() if snap.pool_created_at else None,
         reserve_in_usd=snap.reserve_in_usd,
         age_status=decay_status(now, now),
+        quote_token_address=snap.quote_token_address,
+        quote_symbol=quote_symbol_of(snap.name),
     )
 
 

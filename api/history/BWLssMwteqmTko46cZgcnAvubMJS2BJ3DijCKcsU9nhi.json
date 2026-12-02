@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T19:33:21.661180+00:00",
-  "snapshot_at": "2026-12-02T19:33:08.873293+00:00",
+  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "pool_address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
-  "count": 8,
+  "count": 9,
   "history": [
     {
       "pool_address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
@@ -34,6 +34,8 @@
       "pool_created_at": "2026-12-01T23:02:30+00:00",
       "reserve_in_usd": 9572.0108,
       "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
     },
     {
@@ -62,6 +64,8 @@
       "pool_created_at": "2026-12-01T23:02:30+00:00",
       "reserve_in_usd": 9704.6488,
       "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
     },
     {
@@ -89,7 +93,9 @@
       "verdict_at": "2026-12-02T17:42:06.504306+00:00",
       "pool_created_at": "2026-12-01T23:02:30+00:00",
       "reserve_in_usd": 9692.8114,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
     },
     {
@@ -117,7 +123,9 @@
       "verdict_at": "2026-12-02T17:47:23.230062+00:00",
       "pool_created_at": "2026-12-01T23:02:30+00:00",
       "reserve_in_usd": 9755.8255,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
     },
     {
@@ -145,7 +153,9 @@
       "verdict_at": "2026-12-02T17:49:38.541195+00:00",
       "pool_created_at": "2026-12-01T23:02:30+00:00",
       "reserve_in_usd": 9687.8008,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
     },
     {
@@ -173,7 +183,9 @@
       "verdict_at": "2026-12-02T18:40:12.369899+00:00",
       "pool_created_at": "2026-12-01T23:02:30+00:00",
       "reserve_in_usd": 9716.9689,
-      "age_status": "aging",
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
     },
     {
@@ -202,6 +214,8 @@
       "pool_created_at": "2026-12-01T23:02:30+00:00",
       "reserve_in_usd": 9531.5713,
       "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
     },
     {
@@ -229,8 +243,40 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-12-01T23:02:30+00:00",
       "reserve_in_usd": 9657.5428,
-      "age_status": "fresh",
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
+    },
+    {
+      "pool_address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "base_token_address": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+      "name": "BUFFETTCOIN / SOL",
+      "score": 75.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.32,
+        "liquidity": 73.82,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "9,136 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 8,487 : 7,766 (24h)",
+        "Volume per trader $501 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price -51% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T20:52:30.237054+00:00",
+      "verdict_at": "2026-12-02T20:52:30.237609+00:00",
+      "pool_created_at": "2026-12-01T23:02:30+00:00",
+      "reserve_in_usd": 9657.5428,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
     }
   ]
 }

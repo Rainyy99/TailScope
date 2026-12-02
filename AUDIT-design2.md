@@ -886,3 +886,81 @@ spacing only).
 VM — the one-line fits rest on the character math above (now
 encoded as test assertions) plus CSS construction; the owner's
 desktop-mode click-through remains the final visual gate.
+
+---
+
+## Fix round 12 — real-data matrix (USDC pairs, micro-prices, quote-aware links)
+
+Owner's catch: the round-10 audit was fixture-blind — "pair USDC
+ga kebaca". This round audited the REAL exports pool by pool and
+fixed what the matrix found. Full record: `AUDIT-matrix.md`.
+
+**The matrix (new permanent harness).** `tests/render_test.js`
+mode `matrix` boots app.js against the real `site/api/` exports
+(fetch stub serves disk): front, screener over all 40 verdicts,
+detail + self-execute + order slip for all 40 wire pools, track
+record over all 39 open positions, archived details + slips for
+all 121 rotated-out pools, autopsy. Per render it cross-checks
+text anomalies, price formats, Jupiter sell/buy mints vs the
+pool's real quote/base (ground truth from the raw GeckoTerminal
+caches), slip stance + ticket vs agentStance, decay stage vs
+verdict_at, section presence, timeline counts. Pre-fix run: **24
+findings, one class**; post-fix strict run: **0 findings**, now
+wired as a permanent test (`MATRIX_STRICT=1`).
+
+**Finding M1 — quote-blind self-execute (20 pools).** Every
+Jupiter link sold WSOL. Wire offenders: STONK/USDC, Bonk/USDC,
+TRUMP/USDC (USDC), SI/NVDAx (NVDAx), BUFFETT/BRK.Bx, Warren/BRK.Bx
+(BRK.Bx), HOLDCO/PUMP (PUMP); rotated offenders incl. master/USDC
+and the SPCX-quoted pools. Root cause: `PoolSnapshot` always
+parsed the quote mint from GeckoTerminal, but the `Verdict`
+dropped it, so no export carried it. The reveal copy compounded
+it by naming SOL for every pool.
+
+**Pipeline fix.** `Verdict` gains `quote_token_address` +
+`quote_symbol` (Optional, defaulted — old snapshots without them
+still parse; `score_pool` populates both, symbol derived from the
+pair name's quote side since the payload has no token table).
+Export README documents both fields. Stored history backfilled
+from the raw caches (320 verdict entries, 161/161 pools; identity
+fields only). Wire re-scored from cache through the fixed
+pipeline: quote fields on all 40; the only score movement was
+three pools gaining exactly the 15-pt INFANT_PUMP penalty expiry
+(BORK 45.73->60.73, wind 42.76->57.76, MONKEY 4.23->19.23 — clock
+behaviour, same as any cycle). **The agent was not run:
+agent.json is identical beyond `generated_at`; the ledger is
+untouched.**
+
+**Front-end fix.** `jupiterUrl(base, quote)` sells the pool's
+actual quote mint, WSOL fallback for missing/malformed quotes
+(pre-round-12 behaviour preserved for old data); the archived
+path passes the history entry's own quote mint; the reveal copy
+names the real quote symbol (`quoteSymbol()` helper: exported
+field, else pair-name side, else SOL).
+
+**Micro-prices — premise checked, one latent fix.** The brief's
+"$0.00 price" defect does NOT reproduce: `fmtPrice` was already
+adaptive (3 significant figures below a cent) at every price
+render site — all 78 position prices verified, Bonk's 2.17e-06
+prints `$0.00000217`. The rule is now documented in code and
+pinned by the strict matrix. The one same-class gap the matrix
+pass found by inspection: `fmtUsd` rounded sub-cent reserves to
+"$0.00" — no current pool in the danger band (min non-zero
+reserve $0.9511), fixed anyway with the same significant-figure
+branch; exactly-zero still prints "$0.00".
+
+**Tests — suite 164 -> 170, all green.** New: exact USDC Jupiter
+URL regression (STONK mint + `sell=EPjFWdd5…TDt1v`); helpers
+extended (quote URL, garbage/missing-quote fallback, quoteSymbol,
+fmtUsd micro/zero/normal); export quote-field integrity over
+index + per-pool + all history files; the strict real-data
+matrix as a permanent test; pipeline quote carriage in
+test_tailscope (USDC carried, SOL carried, unseparated name ->
+symbol None, mint still carried). `node --check` clean on
+app.js + render_test.js; local smoke 200s across /, assets, API
+JSONs, README, USDC verdict + rotated history files.
+
+**Kept intact:** every prior round — textContent-only rendering,
+[hidden] guard, nav layers, slip rules pinned to agent.py,
+reduced-motion, desktop-mode CSS. Presentation/export only: no
+agent decision logic changed anywhere.
