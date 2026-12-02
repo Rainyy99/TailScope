@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "autopsy_feed",
   "api_version": "1",
-  "generated_at": "2026-12-02T17:49:39.188025+00:00",
-  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
   "empty": false,
   "count": 0,
-  "pools_tracked": 101,
+  "pools_tracked": 141,
   "agent_outcomes_available": true,
   "death_rules": [
     {

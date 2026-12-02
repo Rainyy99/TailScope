@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "empty": false,
+  "pool_address": "4iCGt19NSpubW4Ho1VRBx5e6Ykdoju8Xyk62dKTc8WUo",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "4iCGt19NSpubW4Ho1VRBx5e6Ykdoju8Xyk62dKTc8WUo",
+      "base_token_address": "8fo7q9NGag1hVD1cjGsapwVShq87ZMhkSYkfwJWgXvHh",
+      "name": "Mauricio / SOL",
+      "score": 39.7,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 43.65,
+        "liquidity": 59.6,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $72 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 1 : 0 (24h) \u2014 exit pressure",
+        "Liquidity only $1,649 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T18:40:10.113411+00:00",
+      "verdict_at": "2026-12-02T18:40:12.369899+00:00",
+      "pool_created_at": "2026-12-02T18:38:33+00:00",
+      "reserve_in_usd": 1648.57504580212,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
+    }
+  ]
+}

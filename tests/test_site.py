@@ -94,12 +94,23 @@ class TestSiteReferences(unittest.TestCase):
         self.assertTrue((API / "history").is_dir())
 
     def test_no_external_assets(self):
+        # Design2 (Ticker Tape): the page loads Google Fonts (with system
+        # fallbacks) and links out via ordinary anchors (repo, Jupiter —
+        # the latter built in app.js). What stays forbidden: external
+        # ASSETS (link/script/img) from anywhere except Google Fonts,
+        # and any CDN reference in the CSS.
         html = INDEX_HTML.read_text(encoding="utf-8")
         css = (SITE / "assets" / "style.css").read_text(encoding="utf-8")
-        for blob, name in ((html, "index.html"), (css, "style.css")):
-            self.assertNotIn("http://", blob, f"external asset in {name}")
-            self.assertNotIn("https://", blob, f"external asset in {name}")
-            self.assertNotIn("//cdn", blob, f"CDN reference in {name}")
+        for tag in re.findall(r"<(?:link|script|img)\b[^>]*>", html):
+            m = re.search(r'(?:href|src)="([^"]+)"', tag)
+            if m and m.group(1).startswith(("http://", "https://")):
+                self.assertTrue(
+                    "fonts.googleapis.com" in m.group(1)
+                    or "fonts.gstatic.com" in m.group(1),
+                    f"external asset not from Google Fonts: {tag}")
+        self.assertNotIn("//cdn", css)
+        self.assertNotIn("url(http", css)
+        self.assertNotIn("@import", css)
 
 
 @unittest.skipUnless(NODE, "node not available")
@@ -214,6 +225,97 @@ class TestJsSafety(unittest.TestCase):
         console.log("decay-ok");
         """
         self.assertIn("decay-ok", self.run_node(script))
+
+
+@unittest.skipUnless(NODE, "node not available")
+class TestDesign2FrontAndExecutor(unittest.TestCase):
+    """Design2 (Ticker Tape): the front view is brand + story + ONE
+    button; the executor panel and its agent-stance logic live on the
+    detail view and are derived from the real exported data shapes."""
+
+    def test_front_view_has_no_feature_markup(self):
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        start = html.index('id="view-front"')
+        end = html.index('id="view-app"')
+        front = html[start:end]
+        # No feature machinery in the front template: no screener grid,
+        # no freshness line, no stats, no track/autopsy containers,
+        # no filter controls, no prompt/command bar.
+        for marker in ("verdict-grid", "freshness-line", "stat-card",
+                       "track-body", "autopsy-body", "label-filters",
+                       "sort-select", "screener-status", "command"):
+            self.assertNotIn(marker, front, f"feature markup on front: {marker}")
+        # Exactly one action, and it routes to the screener.
+        self.assertIn("Explore verdicts", front)
+        self.assertIn('href="#/verdicts"', front)
+        self.assertEqual(front.count('class="explore-btn"'), 1)
+        # The front footer is only the data credit + repo link.
+        self.assertIn("Data by CoinGecko API", front)
+        self.assertIn("github.com/Rainyy99/TailScope", front)
+        # The tape carries brand lines only — no score-shaped numbers.
+        tape = html[html.index('class="tape"'):start]
+        self.assertIn("THE TAPE NEVER LIES", tape)
+        self.assertIsNone(re.search(r"\d{2}\.\d{2}", tape),
+                          "score-like number found on the front tape")
+
+    def test_executor_panel_wired_in_app_js(self):
+        js = APP_JS.read_text(encoding="utf-8")
+        self.assertIn("Who executes?", js)
+        self.assertIn("I'll execute it myself", js)
+        self.assertIn("Let the agent execute", js)
+        self.assertIn("agentStance", js)
+        # Bands are reachable from the app view nav, not the front.
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        app = html[html.index('id="view-app"'):]
+        for target in ('href="#how"', 'href="#track"',
+                       'href="#autopsy"', 'href="#api"'):
+            self.assertIn(target, app)
+
+    def test_agent_stance_branches_on_real_data(self):
+        # Data-driven over the REAL exports: an open position must read
+        # as "open"; a STRONG/≥70/no-flag verdict with no open position
+        # as "qualifies"; anything failing a gate as "refused" with at
+        # least one named reason; a missing track record as "unknown".
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const agent = require({json.dumps(str(API / "agent.json"))});
+        const index = require({json.dumps(str(API / "index.json"))});
+        const openAddrs = new Set(agent.open_positions.map(p => p.pool_address));
+        let checked = [];
+        if (agent.open_positions.length > 0) {{
+          const pos = agent.open_positions[0];
+          const v = index.verdicts.find(x => x.pool_address === pos.pool_address)
+                    || {{ pool_address: pos.pool_address, label: "STRONG", score: 90, red_flags: [] }};
+          const s = app.agentStance(v, agent);
+          if (s.kind !== "open" || !s.position || s.position.pool_address !== pos.pool_address)
+            throw new Error("open branch failed: " + JSON.stringify(s));
+          checked.push("open");
+        }}
+        const qual = index.verdicts.find(x => x.label === "STRONG" && x.score >= 70 &&
+                                             (x.red_flags || []).length === 0 &&
+                                             !openAddrs.has(x.pool_address));
+        if (qual) {{
+          const s = app.agentStance(qual, agent);
+          if (s.kind !== "qualifies") throw new Error("qualifies branch failed: " + JSON.stringify(s));
+          checked.push("qualifies");
+        }}
+        const bad = index.verdicts.find(x => !(x.label === "STRONG" && x.score >= 70 &&
+                                               (x.red_flags || []).length === 0));
+        if (bad) {{
+          const s = app.agentStance(bad, agent);
+          if (s.kind !== "refused" || !Array.isArray(s.reasons) || s.reasons.length === 0)
+            throw new Error("refused branch failed: " + JSON.stringify(s));
+          checked.push("refused");
+        }}
+        if (app.agentStance(qual || bad || index.verdicts[0], null).kind !== "unknown")
+          throw new Error("unknown branch failed");
+        checked.push("unknown");
+        console.log("stance-ok:" + checked.join(","));
+        """
+        proc = subprocess.run([NODE, "-e", script], capture_output=True,
+                              text=True, timeout=30)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("stance-ok:", proc.stdout)
 
 
 if __name__ == "__main__":

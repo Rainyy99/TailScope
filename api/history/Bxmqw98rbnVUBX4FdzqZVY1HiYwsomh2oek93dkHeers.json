@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T17:49:39.188025+00:00",
-  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
   "empty": false,
   "pool_address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
-  "count": 5,
+  "count": 7,
   "history": [
     {
       "pool_address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
@@ -92,7 +92,7 @@
       "verdict_at": "2026-12-02T17:42:06.504306+00:00",
       "pool_created_at": "2026-09-06T19:13:57+00:00",
       "reserve_in_usd": 58334.2298,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
     },
     {
@@ -121,7 +121,7 @@
       "verdict_at": "2026-12-02T17:47:23.230062+00:00",
       "pool_created_at": "2026-09-06T19:13:57+00:00",
       "reserve_in_usd": 58786.2807,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
     },
     {
@@ -150,8 +150,66 @@
       "verdict_at": "2026-12-02T17:49:38.541195+00:00",
       "pool_created_at": "2026-09-06T19:13:57+00:00",
       "reserve_in_usd": 57419.1604,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
+    },
+    {
+      "pool_address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "base_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "name": "BRK.Bx / SOL",
+      "score": 83.78,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.87,
+        "liquidity": 88.0,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "15,249 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $772 \u2014 inside the organic band",
+        "Liquidity $56,227 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 87.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 12,277 : 10,760 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T18:40:11.536992+00:00",
+      "verdict_at": "2026-12-02T18:40:12.369899+00:00",
+      "pool_created_at": "2026-09-06T19:13:57+00:00",
+      "reserve_in_usd": 56226.7224,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
+    },
+    {
+      "pool_address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "base_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "name": "BRK.Bx / SOL",
+      "score": 85.57,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.91,
+        "liquidity": 88.04,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "15,300 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $770 \u2014 inside the organic band",
+        "Liquidity $56,549 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 87.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 12,290 : 10,807 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T19:03:50.514104+00:00",
+      "verdict_at": "2026-12-02T19:03:51.274566+00:00",
+      "pool_created_at": "2026-09-06T19:13:57+00:00",
+      "reserve_in_usd": 56548.9958,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
     }
   ]
 }

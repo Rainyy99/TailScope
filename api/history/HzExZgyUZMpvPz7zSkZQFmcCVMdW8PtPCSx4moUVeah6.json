@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "empty": false,
+  "pool_address": "HzExZgyUZMpvPz7zSkZQFmcCVMdW8PtPCSx4moUVeah6",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "HzExZgyUZMpvPz7zSkZQFmcCVMdW8PtPCSx4moUVeah6",
+      "base_token_address": "7S5jXQE42dtmBNcu4JSRocJdpPCTbDFDHzCr5f1hTYR9",
+      "name": "TOY / SOL",
+      "score": 70.25,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.36,
+        "liquidity": 77.24,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "260 unique traders in 24h",
+        "Buyers lead sellers 251 : 68 (24h)",
+        "Volume per trader $125 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 3 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-02T19:03:49.500910+00:00",
+      "verdict_at": "2026-12-02T19:03:51.274566+00:00",
+      "pool_created_at": "2026-12-02T19:01:09+00:00",
+      "reserve_in_usd": 14766.7575,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
+    }
+  ]
+}

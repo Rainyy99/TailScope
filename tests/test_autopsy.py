@@ -8,6 +8,7 @@ from birth is not a drain we witnessed, and a profitable agent exit is
 not a death.
 """
 import json
+import re
 import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
@@ -428,7 +429,16 @@ class TestSiteWiring(unittest.TestCase):
         html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
         self.assertIn('id="autopsy"', html)
         self.assertIn("api/autopsy.json", html)
-        self.assertNotIn("https://", html)
+        # Design2 (Ticker Tape): Google Fonts + ordinary anchor links are
+        # allowed in index.html; external ASSETS (link/script/img) may
+        # only ever be Google Fonts — no CDN code, no trackers.
+        for tag in re.findall(r"<(?:link|script|img)\b[^>]*>", html):
+            m = re.search(r'(?:href|src)="([^"]+)"', tag)
+            if m and m.group(1).startswith(("http://", "https://")):
+                self.assertTrue(
+                    "fonts.googleapis.com" in m.group(1)
+                    or "fonts.gstatic.com" in m.group(1),
+                    f"external asset not from Google Fonts: {tag}")
         js = (ROOT / "site" / "assets" / "app.js").read_text(
             encoding="utf-8")
         self.assertIn("api/autopsy.json", js)

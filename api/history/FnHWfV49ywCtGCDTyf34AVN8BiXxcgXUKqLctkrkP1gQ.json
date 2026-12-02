@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T17:49:39.188025+00:00",
-  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
   "empty": false,
   "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
-  "count": 1,
+  "count": 3,
   "history": [
     {
       "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
@@ -34,8 +34,64 @@
       "verdict_at": "2026-12-02T17:49:38.541195+00:00",
       "pool_created_at": "2026-11-23T21:11:11+00:00",
       "reserve_in_usd": 43871.4996,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
+    },
+    {
+      "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "name": "JIMMY / SOL",
+      "score": 78.58,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.84,
+        "liquidity": 85.99,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,896 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $192 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 8.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,448 : 1,186 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T18:40:11.536992+00:00",
+      "verdict_at": "2026-12-02T18:40:12.369899+00:00",
+      "pool_created_at": "2026-11-23T21:11:11+00:00",
+      "reserve_in_usd": 43812.4991,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
+    },
+    {
+      "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "name": "JIMMY / SOL",
+      "score": 81.87,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.93,
+        "liquidity": 86.16,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "1,860 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $190 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 8.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,411 : 1,176 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T19:03:50.514104+00:00",
+      "verdict_at": "2026-12-02T19:03:51.274566+00:00",
+      "pool_created_at": "2026-11-23T21:11:11+00:00",
+      "reserve_in_usd": 44733.0178,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
     }
   ]
 }

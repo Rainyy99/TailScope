@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "DkW9ac46smYKX841gX2Q3GZGC2ej7go5Lw3QAXWA5uRD",
+    "base_token_address": "B7ULPZZKeVUNp4W16TjsQ725cJFtEroqqLWb9zRjpump",
+    "name": "trench / SOL",
+    "score": 49.42,
+    "label": "WEAK",
+    "sub_scores": {
+      "demand_proof": 63.2,
+      "liquidity": 59.39,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 1 : 0 (24h)",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Volume per trader only $1.00 \u2014 dust-sized trades, no real size behind demand",
+      "Liquidity only $1,605 \u2014 any real position moves the price",
+      "Pool is 2 minutes old \u2014 no track record, highest rug window",
+      "RED FLAG: SINGLE_TRADER"
+    ],
+    "red_flags": [
+      "SINGLE_TRADER"
+    ],
+    "data_timestamp": "2026-12-02T19:03:49.500910+00:00",
+    "verdict_at": "2026-12-02T19:03:51.274566+00:00",
+    "pool_created_at": "2026-12-02T19:01:27+00:00",
+    "reserve_in_usd": 1604.5341,
+    "age_status": "fresh"
+  }
+}

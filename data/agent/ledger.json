@@ -8,42 +8,44 @@
     "20261202T173240Z.json",
     "20261202T174206Z.json",
     "20261202T174723Z.json",
-    "20261202T174938Z.json"
+    "20261202T174938Z.json",
+    "20261202T184012Z.json",
+    "20261202T190351Z.json"
   ],
   "last_prices": {
     "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX": {
-      "price": 0.055305233417689434,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.054152158745935305,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz": {
-      "price": 0.05574972133973544,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.05401037114728299,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": {
-      "price": 0.10028697358822636,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.09992685221782864,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8": {
-      "price": 0.004256424099992629,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.003724481220839399,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3": {
-      "price": 0.021172790402912894,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.021253106397523883,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC": {
-      "price": 0.019212199621910314,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.019597248606602724,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": {
-      "price": 0.014530351454222915,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.013996057447545911,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "GDRdRmUXbLmNsgvTpfwCqBcgTyMjP8h3j7hTtqJpeUKt": {
@@ -52,23 +54,23 @@
       "stale": true
     },
     "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD": {
-      "price": 0.01366595334759395,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.013890719234704085,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": {
-      "price": 2.1700718383132077e-06,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 2.15463753863654e-06,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9": {
-      "price": 0.7906518766936408,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.7855369025361139,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": {
-      "price": 2.187151848912261e-06,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 2.161717490771078e-06,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "6Zr2cqjiC3J5kN7j1ZUx3Wxm3on71nABxnZwHma73A4L": {
@@ -77,18 +79,18 @@
       "stale": true
     },
     "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers": {
-      "price": 569.213813763257,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 577.1120906733073,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz": {
-      "price": 0.004795597004703761,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.004828313169283501,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai": {
-      "price": 9.855010755602631e-05,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.00010797842320010846,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "2LKA4mjNAb9G366jestji16tWbt188dXEtHpeMbSGupa": {
@@ -112,8 +114,8 @@
       "stale": true
     },
     "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j": {
-      "price": 4.854778520465806e-05,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 4.469694682613841e-05,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "AfcCb9G8gfYAc4kR6K3fTBtrJUFhC6tZhShp6BURc6zT": {
@@ -122,8 +124,8 @@
       "stale": true
     },
     "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi": {
-      "price": 1.4759944366669505e-05,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 1.4036828946103133e-05,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "5zoxpeTcVYMMqkE3RUtksyGtJzgwMRHvLVey6ayZ4w1b": {
@@ -134,31 +136,61 @@
     "BgKfDKG1FPJzcixwPE13ro2KxrXVdmttp3AZyrzx8z2c": {
       "price": 2.1378390952229773e-06,
       "at": "2026-12-02T17:49:38.541195+00:00",
-      "stale": false
+      "stale": true
     },
     "3cN8LKZoRdqNUqC4STZELrmjGukw6oPJwzHciexbcXDv": {
       "price": 2.3426063833459005e-06,
       "at": "2026-12-02T17:49:38.541195+00:00",
-      "stale": false
+      "stale": true
     },
     "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ": {
-      "price": 0.00020327865895015303,
-      "at": "2026-12-02T17:49:38.541195+00:00",
+      "price": 0.00021035159911878692,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     },
     "xDxoXAiEirLwyWjLh1GHPkU8uXFg3qquvN4ZvQJ9o3w": {
       "price": 2.4726802728219863e-06,
       "at": "2026-12-02T17:49:38.541195+00:00",
-      "stale": false
+      "stale": true
     },
     "EtWXgicJAH3Wk7Hgx4HXq8zD1cmWyByngN1tGMK3sfmg": {
       "price": 2.5922556498951233e-06,
       "at": "2026-12-02T17:49:38.541195+00:00",
-      "stale": false
+      "stale": true
     },
     "G7caaSbBicLccf65ZjPnTouLY7QkRXNZBNc5EJY7YFop": {
       "price": 2.1225941860997158e-06,
       "at": "2026-12-02T17:49:38.541195+00:00",
+      "stale": true
+    },
+    "CST2soWfAMGos9WBCY6apGAtocbH52aBUWFjFCqMGnSC": {
+      "price": 2.8310870499465688e-05,
+      "at": "2026-12-02T18:40:12.369899+00:00",
+      "stale": true
+    },
+    "AtuqyiPTzXckz5pWBtxZVt58KUAmc46BnvdTHKja4EqQ": {
+      "price": 2.111439324228776e-06,
+      "at": "2026-12-02T18:40:12.369899+00:00",
+      "stale": true
+    },
+    "Hxj5uypM1kGkN3itAUMSoxrD9HV1U79pDdxoe5RanZQV": {
+      "price": 1.845604652336608e-05,
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "stale": false
+    },
+    "6QVFTGkMGUyGouz79cJFgHDKQYERDDP2jMs6NF1UfTSV": {
+      "price": 2.1313076365963016e-05,
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "stale": false
+    },
+    "EBSk9d1MEvWfqRBqXwjbvEoL4K5tD6TsrZJd3jV7UPcH": {
+      "price": 8.758317313593043e-06,
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "stale": false
+    },
+    "AbXNdoAMYBcqX7EsMHzfs3fNrwKAmnEwLBGZf8ptEKGL": {
+      "price": 2.177099962448292e-06,
+      "at": "2026-12-02T19:03:51.274566+00:00",
       "stale": false
     }
   },
@@ -580,6 +612,90 @@
       "price": 2.1225941860997158e-06,
       "stake_usd": 100.0,
       "score": 70.42,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 31,
+      "action": "OPEN",
+      "at": "2026-12-02T18:40:12.369899+00:00",
+      "snapshot": "20261202T184012Z.json",
+      "pool_address": "CST2soWfAMGos9WBCY6apGAtocbH52aBUWFjFCqMGnSC",
+      "base_token_address": "KGXbqXW1hvHx1hT5N6hHB4YmWNMdKzzYGES5zF7f7TE",
+      "name": "ishoespeed / SOL",
+      "price": 2.8310870499465688e-05,
+      "stake_usd": 100.0,
+      "score": 87.63,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 32,
+      "action": "OPEN",
+      "at": "2026-12-02T18:40:12.369899+00:00",
+      "snapshot": "20261202T184012Z.json",
+      "pool_address": "AtuqyiPTzXckz5pWBtxZVt58KUAmc46BnvdTHKja4EqQ",
+      "base_token_address": "23w7XTfGMMJcwGtBxF3kCvfbA1WCkFAp8Hs5KFjupump",
+      "name": "SOLucky / SOL",
+      "price": 2.111439324228776e-06,
+      "stake_usd": 100.0,
+      "score": 70.88,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 33,
+      "action": "OPEN",
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "snapshot": "20261202T190351Z.json",
+      "pool_address": "Hxj5uypM1kGkN3itAUMSoxrD9HV1U79pDdxoe5RanZQV",
+      "base_token_address": "Ba8kFAwSCP4EXTKfGELSMjixs1s7qiUhvZS1jfDqArY3",
+      "name": "BUFFETT / SOL",
+      "price": 1.845604652336608e-05,
+      "stake_usd": 100.0,
+      "score": 92.95,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 34,
+      "action": "OPEN",
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "snapshot": "20261202T190351Z.json",
+      "pool_address": "6QVFTGkMGUyGouz79cJFgHDKQYERDDP2jMs6NF1UfTSV",
+      "base_token_address": "HDwS1sDKgPrRX8Uo9EFtpJqjtdH74AsWYqQ7K98M4fWu",
+      "name": "NIO / SOL",
+      "price": 2.1313076365963016e-05,
+      "stake_usd": 100.0,
+      "score": 90.9,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 35,
+      "action": "OPEN",
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "snapshot": "20261202T190351Z.json",
+      "pool_address": "EBSk9d1MEvWfqRBqXwjbvEoL4K5tD6TsrZJd3jV7UPcH",
+      "base_token_address": "GMbm5nM3VjC1NCAM3icmkzqUWtiYL1mm4TU2d9Z3jVwK",
+      "name": "Datacat / SOL",
+      "price": 8.758317313593043e-06,
+      "stake_usd": 100.0,
+      "score": 88.98,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 36,
+      "action": "OPEN",
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "snapshot": "20261202T190351Z.json",
+      "pool_address": "AbXNdoAMYBcqX7EsMHzfs3fNrwKAmnEwLBGZf8ptEKGL",
+      "base_token_address": "B9KuZhLi1EMTYoqJ8VKrKn2wW4ZxLH8Qdcgn71hSVAKm",
+      "name": "TAC / SOL",
+      "price": 2.177099962448292e-06,
+      "stake_usd": 100.0,
+      "score": 73.86,
       "label": "STRONG",
       "reason": "strong_clean_verdict"
     }

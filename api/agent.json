@@ -2,7 +2,7 @@
   "ok": true,
   "kind": "agent_track_record",
   "api_version": "1",
-  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
   "paper": true,
   "custody": "none \u2014 the agent holds no keys and signs nothing; real execution is a user-signed Jupiter deep-link",
   "rules": {
@@ -17,15 +17,15 @@
   },
   "summary": {
     "starting_balance_usd": 10000.0,
-    "cash_usd": 7000.0,
-    "equity_usd": 10007.5,
+    "cash_usd": 6400.0,
+    "equity_usd": 9988.29,
     "realised_pnl_usd": 0.0,
-    "unrealised_pnl_usd": 7.5,
+    "unrealised_pnl_usd": -11.71,
     "trades": 0,
     "wins": 0,
     "losses": 0,
     "win_rate_pct": null,
-    "open_positions": 30
+    "open_positions": 36
   },
   "open_positions": [
     {
@@ -51,10 +51,10 @@
       "stake_usd": 100.0,
       "entry_score": 88.5,
       "entry_label": "STRONG",
-      "last_price": 2.187151848912261e-06,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 2.161717490771078e-06,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 0.78
+      "unrealised_pnl_usd": -0.39
     },
     {
       "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
@@ -65,10 +65,10 @@
       "stake_usd": 100.0,
       "entry_score": 88.79,
       "entry_label": "STRONG",
-      "last_price": 0.7906518766936408,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.7855369025361139,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 0.62
+      "unrealised_pnl_usd": -0.03
     },
     {
       "pool_address": "3cN8LKZoRdqNUqC4STZELrmjGukw6oPJwzHciexbcXDv",
@@ -81,7 +81,7 @@
       "entry_label": "STRONG",
       "last_price": 2.3426063833459005e-06,
       "last_price_at": "2026-12-02T17:49:38.541195+00:00",
-      "price_stale": false,
+      "price_stale": true,
       "unrealised_pnl_usd": 0.0
     },
     {
@@ -93,10 +93,10 @@
       "stake_usd": 100.0,
       "entry_score": 96.66,
       "entry_label": "STRONG",
-      "last_price": 0.05574972133973544,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.05401037114728299,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 5.14
+      "unrealised_pnl_usd": 1.86
     },
     {
       "pool_address": "5zoxpeTcVYMMqkE3RUtksyGtJzgwMRHvLVey6ayZ4w1b",
@@ -121,10 +121,24 @@
       "stake_usd": 100.0,
       "entry_score": 89.58,
       "entry_label": "STRONG",
-      "last_price": 2.1700718383132077e-06,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 2.15463753863654e-06,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": -0.01
+      "unrealised_pnl_usd": -0.72
+    },
+    {
+      "pool_address": "6QVFTGkMGUyGouz79cJFgHDKQYERDDP2jMs6NF1UfTSV",
+      "base_token_address": "HDwS1sDKgPrRX8Uo9EFtpJqjtdH74AsWYqQ7K98M4fWu",
+      "name": "NIO / SOL",
+      "entry_price": 2.1313076365963016e-05,
+      "entry_at": "2026-12-02T19:03:51.274566+00:00",
+      "stake_usd": 100.0,
+      "entry_score": 90.9,
+      "entry_label": "STRONG",
+      "last_price": 2.1313076365963016e-05,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
+      "price_stale": false,
+      "unrealised_pnl_usd": 0.0
     },
     {
       "pool_address": "6Zr2cqjiC3J5kN7j1ZUx3Wxm3on71nABxnZwHma73A4L",
@@ -163,10 +177,24 @@
       "stake_usd": 100.0,
       "entry_score": 82.36,
       "entry_label": "STRONG",
-      "last_price": 9.855010755602631e-05,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.00010797842320010846,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": -12.06
+      "unrealised_pnl_usd": -3.64
+    },
+    {
+      "pool_address": "AbXNdoAMYBcqX7EsMHzfs3fNrwKAmnEwLBGZf8ptEKGL",
+      "base_token_address": "B9KuZhLi1EMTYoqJ8VKrKn2wW4ZxLH8Qdcgn71hSVAKm",
+      "name": "TAC / SOL",
+      "entry_price": 2.177099962448292e-06,
+      "entry_at": "2026-12-02T19:03:51.274566+00:00",
+      "stake_usd": 100.0,
+      "entry_score": 73.86,
+      "entry_label": "STRONG",
+      "last_price": 2.177099962448292e-06,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
+      "price_stale": false,
+      "unrealised_pnl_usd": 0.0
     },
     {
       "pool_address": "AfcCb9G8gfYAc4kR6K3fTBtrJUFhC6tZhShp6BURc6zT",
@@ -183,6 +211,20 @@
       "unrealised_pnl_usd": 0.0
     },
     {
+      "pool_address": "AtuqyiPTzXckz5pWBtxZVt58KUAmc46BnvdTHKja4EqQ",
+      "base_token_address": "23w7XTfGMMJcwGtBxF3kCvfbA1WCkFAp8Hs5KFjupump",
+      "name": "SOLucky / SOL",
+      "entry_price": 2.111439324228776e-06,
+      "entry_at": "2026-12-02T18:40:12.369899+00:00",
+      "stake_usd": 100.0,
+      "entry_score": 70.88,
+      "entry_label": "STRONG",
+      "last_price": 2.111439324228776e-06,
+      "last_price_at": "2026-12-02T18:40:12.369899+00:00",
+      "price_stale": true,
+      "unrealised_pnl_usd": 0.0
+    },
+    {
       "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
       "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
       "name": "SI / NVDAx",
@@ -191,10 +233,10 @@
       "stake_usd": 100.0,
       "entry_score": 90.39,
       "entry_label": "STRONG",
-      "last_price": 0.01366595334759395,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.013890719234704085,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 1.94
+      "unrealised_pnl_usd": 3.62
     },
     {
       "pool_address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
@@ -205,10 +247,10 @@
       "stake_usd": 100.0,
       "entry_score": 73.45,
       "entry_label": "STRONG",
-      "last_price": 1.4759944366669505e-05,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 1.4036828946103133e-05,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 0.62
+      "unrealised_pnl_usd": -4.31
     },
     {
       "pool_address": "BgKfDKG1FPJzcixwPE13ro2KxrXVdmttp3AZyrzx8z2c",
@@ -221,7 +263,7 @@
       "entry_label": "STRONG",
       "last_price": 2.1378390952229773e-06,
       "last_price_at": "2026-12-02T17:49:38.541195+00:00",
-      "price_stale": false,
+      "price_stale": true,
       "unrealised_pnl_usd": 0.0
     },
     {
@@ -233,10 +275,24 @@
       "stake_usd": 100.0,
       "entry_score": 85.63,
       "entry_label": "STRONG",
-      "last_price": 569.213813763257,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 577.1120906733073,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": -0.91
+      "unrealised_pnl_usd": 0.46
+    },
+    {
+      "pool_address": "CST2soWfAMGos9WBCY6apGAtocbH52aBUWFjFCqMGnSC",
+      "base_token_address": "KGXbqXW1hvHx1hT5N6hHB4YmWNMdKzzYGES5zF7f7TE",
+      "name": "ishoespeed / SOL",
+      "entry_price": 2.8310870499465688e-05,
+      "entry_at": "2026-12-02T18:40:12.369899+00:00",
+      "stake_usd": 100.0,
+      "entry_score": 87.63,
+      "entry_label": "STRONG",
+      "last_price": 2.8310870499465688e-05,
+      "last_price_at": "2026-12-02T18:40:12.369899+00:00",
+      "price_stale": true,
+      "unrealised_pnl_usd": 0.0
     },
     {
       "pool_address": "CkZuhrZP5PiP11wv2ddy4DyU493BE254UNvdMPK5ypYP",
@@ -267,6 +323,20 @@
       "unrealised_pnl_usd": 2.59
     },
     {
+      "pool_address": "EBSk9d1MEvWfqRBqXwjbvEoL4K5tD6TsrZJd3jV7UPcH",
+      "base_token_address": "GMbm5nM3VjC1NCAM3icmkzqUWtiYL1mm4TU2d9Z3jVwK",
+      "name": "Datacat / SOL",
+      "entry_price": 8.758317313593043e-06,
+      "entry_at": "2026-12-02T19:03:51.274566+00:00",
+      "stake_usd": 100.0,
+      "entry_score": 88.98,
+      "entry_label": "STRONG",
+      "last_price": 8.758317313593043e-06,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
+      "price_stale": false,
+      "unrealised_pnl_usd": 0.0
+    },
+    {
       "pool_address": "EtWXgicJAH3Wk7Hgx4HXq8zD1cmWyByngN1tGMK3sfmg",
       "base_token_address": "Cheg7FjDqfb4AQ1CKpDjyLwLBvnikiUU4BD1G3HRDBGR",
       "name": "Tom / SOL",
@@ -277,7 +347,7 @@
       "entry_label": "STRONG",
       "last_price": 2.5922556498951233e-06,
       "last_price_at": "2026-12-02T17:49:38.541195+00:00",
-      "price_stale": false,
+      "price_stale": true,
       "unrealised_pnl_usd": 0.0
     },
     {
@@ -289,10 +359,10 @@
       "stake_usd": 100.0,
       "entry_score": 91.77,
       "entry_label": "STRONG",
-      "last_price": 0.014530351454222915,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.013996057447545911,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": -0.95
+      "unrealised_pnl_usd": -4.59
     },
     {
       "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
@@ -303,10 +373,10 @@
       "stake_usd": 100.0,
       "entry_score": 75.48,
       "entry_label": "STRONG",
-      "last_price": 0.00020327865895015303,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.00021035159911878692,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 0.0
+      "unrealised_pnl_usd": 3.48
     },
     {
       "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
@@ -317,10 +387,10 @@
       "stake_usd": 100.0,
       "entry_score": 92.75,
       "entry_label": "STRONG",
-      "last_price": 0.019212199621910314,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.019597248606602724,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": -0.46
+      "unrealised_pnl_usd": 1.54
     },
     {
       "pool_address": "G7caaSbBicLccf65ZjPnTouLY7QkRXNZBNc5EJY7YFop",
@@ -333,7 +403,7 @@
       "entry_label": "STRONG",
       "last_price": 2.1225941860997158e-06,
       "last_price_at": "2026-12-02T17:49:38.541195+00:00",
-      "price_stale": false,
+      "price_stale": true,
       "unrealised_pnl_usd": 0.0
     },
     {
@@ -359,10 +429,10 @@
       "stake_usd": 100.0,
       "entry_score": 94.83,
       "entry_label": "STRONG",
-      "last_price": 0.004256424099992629,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.003724481220839399,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": -3.78
+      "unrealised_pnl_usd": -15.81
     },
     {
       "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
@@ -373,10 +443,10 @@
       "stake_usd": 100.0,
       "entry_score": 93.72,
       "entry_label": "STRONG",
-      "last_price": 0.021172790402912894,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.021253106397523883,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 0.25
+      "unrealised_pnl_usd": 0.63
     },
     {
       "pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
@@ -387,10 +457,10 @@
       "stake_usd": 100.0,
       "entry_score": 75.54,
       "entry_label": "STRONG",
-      "last_price": 4.854778520465806e-05,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 4.469694682613841e-05,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 4.81
+      "unrealised_pnl_usd": -3.5
     },
     {
       "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
@@ -401,10 +471,24 @@
       "stake_usd": 100.0,
       "entry_score": 84.95,
       "entry_label": "STRONG",
-      "last_price": 0.004795597004703761,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.004828313169283501,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 4.52
+      "unrealised_pnl_usd": 5.23
+    },
+    {
+      "pool_address": "Hxj5uypM1kGkN3itAUMSoxrD9HV1U79pDdxoe5RanZQV",
+      "base_token_address": "Ba8kFAwSCP4EXTKfGELSMjixs1s7qiUhvZS1jfDqArY3",
+      "name": "BUFFETT / SOL",
+      "entry_price": 1.845604652336608e-05,
+      "entry_at": "2026-12-02T19:03:51.274566+00:00",
+      "stake_usd": 100.0,
+      "entry_score": 92.95,
+      "entry_label": "STRONG",
+      "last_price": 1.845604652336608e-05,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
+      "price_stale": false,
+      "unrealised_pnl_usd": 0.0
     },
     {
       "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
@@ -415,10 +499,10 @@
       "stake_usd": 100.0,
       "entry_score": 95.91,
       "entry_label": "STRONG",
-      "last_price": 0.10028697358822636,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.09992685221782864,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 0.31
+      "unrealised_pnl_usd": -0.05
     },
     {
       "pool_address": "xDxoXAiEirLwyWjLh1GHPkU8uXFg3qquvN4ZvQJ9o3w",
@@ -431,7 +515,7 @@
       "entry_label": "STRONG",
       "last_price": 2.4726802728219863e-06,
       "last_price_at": "2026-12-02T17:49:38.541195+00:00",
-      "price_stale": false,
+      "price_stale": true,
       "unrealised_pnl_usd": 0.0
     },
     {
@@ -443,10 +527,10 @@
       "stake_usd": 100.0,
       "entry_score": 96.92,
       "entry_label": "STRONG",
-      "last_price": 0.055305233417689434,
-      "last_price_at": "2026-12-02T17:49:38.541195+00:00",
+      "last_price": 0.054152158745935305,
+      "last_price_at": "2026-12-02T19:03:51.274566+00:00",
       "price_stale": false,
-      "unrealised_pnl_usd": 4.09
+      "unrealised_pnl_usd": 1.92
     }
   ],
   "closed_positions": [],
@@ -868,6 +952,90 @@
       "price": 2.1225941860997158e-06,
       "stake_usd": 100.0,
       "score": 70.42,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 31,
+      "action": "OPEN",
+      "at": "2026-12-02T18:40:12.369899+00:00",
+      "snapshot": "20261202T184012Z.json",
+      "pool_address": "CST2soWfAMGos9WBCY6apGAtocbH52aBUWFjFCqMGnSC",
+      "base_token_address": "KGXbqXW1hvHx1hT5N6hHB4YmWNMdKzzYGES5zF7f7TE",
+      "name": "ishoespeed / SOL",
+      "price": 2.8310870499465688e-05,
+      "stake_usd": 100.0,
+      "score": 87.63,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 32,
+      "action": "OPEN",
+      "at": "2026-12-02T18:40:12.369899+00:00",
+      "snapshot": "20261202T184012Z.json",
+      "pool_address": "AtuqyiPTzXckz5pWBtxZVt58KUAmc46BnvdTHKja4EqQ",
+      "base_token_address": "23w7XTfGMMJcwGtBxF3kCvfbA1WCkFAp8Hs5KFjupump",
+      "name": "SOLucky / SOL",
+      "price": 2.111439324228776e-06,
+      "stake_usd": 100.0,
+      "score": 70.88,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 33,
+      "action": "OPEN",
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "snapshot": "20261202T190351Z.json",
+      "pool_address": "Hxj5uypM1kGkN3itAUMSoxrD9HV1U79pDdxoe5RanZQV",
+      "base_token_address": "Ba8kFAwSCP4EXTKfGELSMjixs1s7qiUhvZS1jfDqArY3",
+      "name": "BUFFETT / SOL",
+      "price": 1.845604652336608e-05,
+      "stake_usd": 100.0,
+      "score": 92.95,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 34,
+      "action": "OPEN",
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "snapshot": "20261202T190351Z.json",
+      "pool_address": "6QVFTGkMGUyGouz79cJFgHDKQYERDDP2jMs6NF1UfTSV",
+      "base_token_address": "HDwS1sDKgPrRX8Uo9EFtpJqjtdH74AsWYqQ7K98M4fWu",
+      "name": "NIO / SOL",
+      "price": 2.1313076365963016e-05,
+      "stake_usd": 100.0,
+      "score": 90.9,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 35,
+      "action": "OPEN",
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "snapshot": "20261202T190351Z.json",
+      "pool_address": "EBSk9d1MEvWfqRBqXwjbvEoL4K5tD6TsrZJd3jV7UPcH",
+      "base_token_address": "GMbm5nM3VjC1NCAM3icmkzqUWtiYL1mm4TU2d9Z3jVwK",
+      "name": "Datacat / SOL",
+      "price": 8.758317313593043e-06,
+      "stake_usd": 100.0,
+      "score": 88.98,
+      "label": "STRONG",
+      "reason": "strong_clean_verdict"
+    },
+    {
+      "seq": 36,
+      "action": "OPEN",
+      "at": "2026-12-02T19:03:51.274566+00:00",
+      "snapshot": "20261202T190351Z.json",
+      "pool_address": "AbXNdoAMYBcqX7EsMHzfs3fNrwKAmnEwLBGZf8ptEKGL",
+      "base_token_address": "B9KuZhLi1EMTYoqJ8VKrKn2wW4ZxLH8Qdcgn71hSVAKm",
+      "name": "TAC / SOL",
+      "price": 2.177099962448292e-06,
+      "stake_usd": 100.0,
+      "score": 73.86,
       "label": "STRONG",
       "reason": "strong_clean_verdict"
     }

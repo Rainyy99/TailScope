@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "empty": false,
+  "pool_address": "CST2soWfAMGos9WBCY6apGAtocbH52aBUWFjFCqMGnSC",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "CST2soWfAMGos9WBCY6apGAtocbH52aBUWFjFCqMGnSC",
+      "base_token_address": "KGXbqXW1hvHx1hT5N6hHB4YmWNMdKzzYGES5zF7f7TE",
+      "name": "ishoespeed / SOL",
+      "score": 87.63,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.8,
+        "liquidity": 82.43,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 6 : 0 (24h)",
+        "Volume per trader $156 \u2014 inside the organic band",
+        "Price +16.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T18:40:10.113411+00:00",
+      "verdict_at": "2026-12-02T18:40:12.369899+00:00",
+      "pool_created_at": "2026-12-02T18:38:30+00:00",
+      "reserve_in_usd": 28157.2667,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
+    }
+  ]
+}

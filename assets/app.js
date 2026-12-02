@@ -1,6 +1,7 @@
 "use strict";
 /*
- * TailScope — two-sided verdict display (unit 3).
+ * TailScope — Ticker Tape front end (design2: clean front, wire
+ * screener, two-sided detail with the WHO EXECUTES? panel).
  *
  * Security contract: every string that comes from the API (pool names,
  * reasons, flags) is attacker-controlled. This file NEVER assigns API
@@ -142,6 +143,61 @@ function jupiterUrl(baseTokenAddress) {
   return "https://jup.ag/swap/SOL-" + baseTokenAddress;
 }
 
+/* Ticker-tape direction arrow for a verdict, by label. */
+function scoreArrow(verdict) {
+  if (!verdict) return "";
+  if (verdict.label === "STRONG" || verdict.label === "WATCH") return "▲";
+  if (verdict.label === "WEAK" || verdict.label === "AVOID") return "▼";
+  return "·";
+}
+
+/* The agent's locked open rules (tailscope/agent.py): label STRONG,
+ * score >= 70, zero red flags, and a valid price at cycle time. The
+ * exported verdict JSON carries no price, so the stance derived here
+ * covers label/score/flags exactly and treats price honestly: a
+ * qualifying verdict is one the agent opens on at the next cycle
+ * PROVIDED a valid live price is available then. Nothing here ever
+ * claims a paper execution happened — positions are read verbatim
+ * from api/agent.json, never invented.
+ *
+ * Returns one of:
+ *   {kind:"open", position}   — an open paper position exists for the pool
+ *   {kind:"qualifies"}        — passes label/score/flags gates
+ *   {kind:"refused", reasons} — names every failed gate
+ *   {kind:"unknown"}          — verdict or track record unavailable
+ */
+var AGENT_OPEN_MIN_SCORE = 70;
+function agentStance(verdict, agentPayload) {
+  if (!verdict || typeof verdict !== "object") return { kind: "unknown" };
+  if (!agentPayload || agentPayload.ok !== true ||
+      !Array.isArray(agentPayload.open_positions)) {
+    return { kind: "unknown" };
+  }
+  for (var i = 0; i < agentPayload.open_positions.length; i++) {
+    var pos = agentPayload.open_positions[i];
+    if (pos && pos.pool_address === verdict.pool_address) {
+      return { kind: "open", position: pos };
+    }
+  }
+  var reasons = [];
+  if (verdict.label !== "STRONG") {
+    reasons.push("label is " + String(verdict.label || "unknown").replace(/_/g, " ") +
+      ", not STRONG");
+  }
+  if (typeof verdict.score !== "number" || !isFinite(verdict.score) ||
+      verdict.score < AGENT_OPEN_MIN_SCORE) {
+    reasons.push("score " + fmtScore(verdict.score) + " is below the agent's " +
+      AGENT_OPEN_MIN_SCORE + " minimum");
+  }
+  var flags = Array.isArray(verdict.red_flags) ? verdict.red_flags : [];
+  if (flags.length > 0) {
+    reasons.push(flags.length + " red flag" + (flags.length > 1 ? "s" : "") +
+      " present: " + flags.map(flagText).join("; "));
+  }
+  if (reasons.length > 0) return { kind: "refused", reasons: reasons };
+  return { kind: "qualifies" };
+}
+
 function filterVerdicts(verdicts, label) {
   if (!label || label === "ALL") return verdicts.slice();
   return verdicts.filter(function (v) { return v.label === label; });
@@ -178,6 +234,8 @@ function initApp() {
   };
 
   var els = {
+    front: document.getElementById("view-front"),
+    app: document.getElementById("view-app"),
     screener: document.getElementById("view-screener"),
     detail: document.getElementById("view-detail"),
     freshness: document.getElementById("freshness-line"),
@@ -246,7 +304,7 @@ function initApp() {
     var now = Date.now();
     var snapAge = now - (parseTime(p.snapshot_at) || now);
     els.freshness.textContent =
-      "Data as of " + fmtUtc(p.snapshot_at) + " (" + fmtAge(p.snapshot_at, now) + ") · " +
+      "OFF THE WIRE · Data as of " + fmtUtc(p.snapshot_at) + " (" + fmtAge(p.snapshot_at, now) + ") · " +
       (p.count || 0) + " verdicts in this snapshot";
     if (snapAge > DECAY_STALE_MS) {
       els.freshness.classList.add("stale-data");
@@ -297,7 +355,11 @@ function initApp() {
     var top = el("div", "card-top");
     top.appendChild(el("div", "pool-name", v.name || "Unnamed pool"));
     var scoreBlock = el("div", "score-block");
-    var num = el("div", "score-num", fmtScore(v.score));
+    var num = el("div", "score-num");
+    num.appendChild(document.createTextNode(fmtScore(v.score)));
+    var arrow = el("span", "score-arrow", scoreArrow(v));
+    arrow.style.color = scoreColor(v.score);
+    num.appendChild(arrow);
     num.style.color = scoreColor(v.score);
     scoreBlock.appendChild(num);
     scoreBlock.appendChild(el("div", "score-cap", "demand score"));
@@ -358,6 +420,10 @@ function initApp() {
       function (h) { return h; },
       function () { return null; } // history is an enhancement; verdict still renders
     );
+    var agentReq = fetchJson("api/agent.json").then(
+      function (a) { return a; },
+      function () { return null; } // stance degrades to "unknown"; verdict still renders
+    );
 
     verdictReq.then(function (payload) {
       if (!payload || payload.ok !== true || !payload.verdict) {
@@ -367,7 +433,9 @@ function initApp() {
       }
       hideStatus(els.detailStatus);
       historyReq.then(function (historyPayload) {
-        buildDetail(payload.verdict, historyPayload);
+        agentReq.then(function (agentPayload) {
+          buildDetail(payload.verdict, historyPayload, agentPayload);
+        });
       });
     }).catch(function (err) {
       if (err && err.status === 404) {
@@ -380,7 +448,7 @@ function initApp() {
     });
   }
 
-  function buildDetail(v, historyPayload) {
+  function buildDetail(v, historyPayload, agentPayload) {
     var body = els.detailBody;
     body.replaceChildren();
     var now = Date.now();
@@ -406,25 +474,13 @@ function initApp() {
     scoreRow.appendChild(decayPill(v));
     head.appendChild(scoreRow);
     head.appendChild(decayTrack(status));
-
-    /* Execute-on-Jupiter: a plain outbound link. The user opens it and
-     * signs in their OWN wallet — the agent never holds keys. Shown
-     * only when the verdict carries a valid base token address. */
-    var jup = jupiterUrl(v.base_token_address);
-    if (jup) {
-      var execBox = el("div", "exec-box");
-      var link = el("a", "jupiter-link", "Execute on Jupiter ↗");
-      link.href = jup;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      execBox.appendChild(link);
-      execBox.appendChild(el("p", "detail-sub",
-        "TailScope's verdicts and paper trades never touch your wallet. " +
-        "To trade this token for real, open Jupiter and sign the swap " +
-        "yourself — you keep custody at every step."));
-      head.appendChild(execBox);
-    }
     body.appendChild(head);
+
+    /* WHO EXECUTES? — the visitor picks who acts on this verdict:
+     * themselves (a Jupiter deep-link they sign in their own wallet)
+     * or the paper agent (whose real stance is read from the public
+     * track record — never fabricated). */
+    body.appendChild(executorPanel(v, agentPayload));
 
     /* two-sided panel — the signature view */
     var two = el("div", "two-sided");
@@ -450,6 +506,114 @@ function initApp() {
 
     body.appendChild(subScores(v.sub_scores));
     body.appendChild(timeline(historyPayload, v));
+  }
+
+  /* ---------- executor panel ---------- */
+
+  function executorPanel(v, agentPayload) {
+    var panel = el("div", "exec-panel");
+    panel.appendChild(el("h2", null, "Who executes?"));
+    panel.appendChild(el("p", "detail-sub",
+      "Two ways to act on this verdict — pick one. Either way, TailScope " +
+      "never holds your keys and signs nothing for you."));
+
+    var choices = el("div", "exec-choices");
+    var selfBtn = el("button", "exec-btn self", "I'll execute it myself");
+    selfBtn.type = "button";
+    var agentBtn = el("button", "exec-btn agent", "Let the agent execute");
+    agentBtn.type = "button";
+    choices.appendChild(selfBtn);
+    choices.appendChild(agentBtn);
+    panel.appendChild(choices);
+
+    var reveal = el("div", "exec-reveal");
+    panel.appendChild(reveal);
+
+    selfBtn.addEventListener("click", function () {
+      reveal.replaceChildren();
+      reveal.appendChild(el("h3", null, "Your execution — you sign, you keep custody"));
+      var jup = jupiterUrl(v.base_token_address);
+      if (jup) {
+        var link = el("a", "jupiter-link", "Open this pool on Jupiter ↗");
+        link.href = jup;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        reveal.appendChild(link);
+        reveal.appendChild(el("p", "detail-sub",
+          "The link pre-fills a SOL → this token swap on Jupiter. Review the " +
+          "route, the price impact and the amount yourself, then sign in your " +
+          "own wallet — TailScope never touches your keys at any step."));
+      } else {
+        var gt = el("a", "jupiter-link", "Open this pool on GeckoTerminal ↗");
+        gt.href = "https://www.geckoterminal.com/solana/pools/" + v.pool_address;
+        gt.target = "_blank";
+        gt.rel = "noopener noreferrer";
+        reveal.appendChild(gt);
+        reveal.appendChild(el("p", "detail-sub",
+          "This verdict carries no verified token mint, so there is no safe " +
+          "deep-link to pre-fill. GeckoTerminal is the trading venue for this " +
+          "pool — open it, verify the pool address yourself, and sign any swap " +
+          "in your own wallet. TailScope never touches your keys."));
+      }
+    });
+
+    agentBtn.addEventListener("click", function () {
+      reveal.replaceChildren();
+      var stance = agentStance(v, agentPayload);
+      if (stance.kind === "open") {
+        var pos = stance.position;
+        reveal.appendChild(el("h3", null, "The agent is already on it — paper position open"));
+        var ul = document.createElement("ul");
+        [
+          "Stake: " + fmtMoney(pos.stake_usd) + " paper",
+          "Entry price: " + fmtPrice(pos.entry_price) +
+            " · opened " + fmtUtc(pos.entry_at) +
+            " on a " + fmtScore(pos.entry_score) + " " + String(pos.entry_label || "") + " verdict",
+          "Unrealised P&L: " + fmtSignedMoney(pos.unrealised_pnl_usd) +
+            " at last price " + fmtPrice(pos.last_price) +
+            (pos.price_stale ? " (stale — pool not in the latest snapshot)" : "")
+        ].forEach(function (line) {
+          var li = document.createElement("li");
+          li.textContent = line;
+          ul.appendChild(li);
+        });
+        reveal.appendChild(ul);
+        reveal.appendChild(el("p", "detail-sub",
+          "Read from the agent's public track record (api/agent.json) — the full " +
+          "ledger is in the Track record section below. Paper only: no real funds move."));
+      } else if (stance.kind === "qualifies") {
+        reveal.appendChild(el("h3", null, "This verdict qualifies — the agent acts on it in the cycle"));
+        reveal.appendChild(el("p", "detail-sub",
+          "It passes every locked gate: label STRONG, score " + fmtScore(v.score) +
+          " ≥ " + AGENT_OPEN_MIN_SCORE + ", zero red flags. The agent opens paper " +
+          "positions on qualifying verdicts when a scoring cycle runs, provided a " +
+          "valid live price is available at that moment. No position is open for this " +
+          "pool yet — watch the public track record below; when the agent acts, it " +
+          "appears there first, on the record."));
+      } else if (stance.kind === "refused") {
+        reveal.appendChild(el("h3", null, "The agent will not touch this one"));
+        reveal.appendChild(el("p", "detail-sub",
+          "It fails the agent's locked open rules:"));
+        var rul = document.createElement("ul");
+        stance.reasons.forEach(function (reason) {
+          var li = document.createElement("li");
+          li.textContent = reason;
+          rul.appendChild(li);
+        });
+        reveal.appendChild(rul);
+        reveal.appendChild(el("p", "detail-sub",
+          "The rules do not bend per-pool — that refusal is the product. If fresh " +
+          "data re-earns a qualifying verdict, the agent reconsiders it next cycle."));
+      } else {
+        reveal.appendChild(el("h3", null, "Agent stance unknown right now"));
+        reveal.appendChild(el("p", "detail-sub",
+          "The agent's public track record (api/agent.json) could not be loaded, " +
+          "so its stance on this pool cannot be shown honestly. The verdict above " +
+          "is unaffected — reload to try again."));
+      }
+    });
+
+    return panel;
   }
 
   function decayTrack(current) {
@@ -769,6 +933,20 @@ function initApp() {
   function route() {
     var hash = window.location.hash || "#/";
     var m = hash.match(/^#\/pool\/(.+)$/);
+    var isBand = hash === "#how" || hash === "#api" || hash === "#track" || hash === "#autopsy";
+    var isApp = !!m || hash === "#/verdicts" || isBand;
+
+    if (!isApp) {
+      /* Front view (#/ and anything unknown): brand + story + the one
+       * Explore button. No feature content lives here. */
+      els.app.hidden = true;
+      els.front.hidden = false;
+      window.scrollTo(0, 0);
+      return;
+    }
+    els.front.hidden = true;
+    els.app.hidden = false;
+
     if (m) {
       els.screener.hidden = true;
       els.detail.hidden = false;
@@ -778,7 +956,7 @@ function initApp() {
     }
     els.detail.hidden = true;
     els.screener.hidden = false;
-    if (hash === "#how" || hash === "#api" || hash === "#track" || hash === "#autopsy") {
+    if (isBand) {
       var target = document.getElementById(hash.slice(1));
       if (target) target.scrollIntoView();
     }
@@ -829,6 +1007,9 @@ if (typeof module !== "undefined" && module.exports) {
     fmtPrice: fmtPrice,
     fmtPct: fmtPct,
     jupiterUrl: jupiterUrl,
+    scoreArrow: scoreArrow,
+    agentStance: agentStance,
+    AGENT_OPEN_MIN_SCORE: AGENT_OPEN_MIN_SCORE,
     isValidPoolAddress: isValidPoolAddress,
     filterVerdicts: filterVerdicts,
     sortVerdicts: sortVerdicts,

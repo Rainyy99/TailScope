@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T17:49:39.188025+00:00",
-  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
   "empty": false,
   "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-  "count": 5,
+  "count": 7,
   "history": [
     {
       "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
@@ -93,7 +93,7 @@
       "verdict_at": "2026-12-02T17:42:06.504306+00:00",
       "pool_created_at": "2026-10-25T16:43:15+00:00",
       "reserve_in_usd": 282902.9372,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
     },
     {
@@ -123,7 +123,7 @@
       "verdict_at": "2026-12-02T17:47:23.230062+00:00",
       "pool_created_at": "2026-10-25T16:43:15+00:00",
       "reserve_in_usd": 282147.6277,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
     },
     {
@@ -153,8 +153,68 @@
       "verdict_at": "2026-12-02T17:49:38.541195+00:00",
       "pool_created_at": "2026-10-25T16:43:15+00:00",
       "reserve_in_usd": 282536.2724,
-      "age_status": "fresh",
+      "age_status": "aging",
       "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
+    },
+    {
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "base_token_address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "name": "mihao / SOL",
+      "score": 86.45,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.3,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "2,548 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,770 : 1,482 (24h)",
+        "Volume per trader $335 \u2014 inside the organic band",
+        "Liquidity $279,496 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 38.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T18:40:11.536992+00:00",
+      "verdict_at": "2026-12-02T18:40:12.369899+00:00",
+      "pool_created_at": "2026-10-25T16:43:15+00:00",
+      "reserve_in_usd": 279496.2017,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
+    },
+    {
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "base_token_address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "name": "mihao / SOL",
+      "score": 87.37,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.22,
+        "liquidity": 100.0,
+        "momentum_sanity": 48.8
+      },
+      "bull_reasons": [
+        "2,513 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,741 : 1,468 (24h)",
+        "Volume per trader $331 \u2014 inside the organic band",
+        "Liquidity $282,714 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 38.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T19:03:50.514104+00:00",
+      "verdict_at": "2026-12-02T19:03:51.274566+00:00",
+      "pool_created_at": "2026-10-25T16:43:15+00:00",
+      "reserve_in_usd": 282714.1579,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
     }
   ]
 }

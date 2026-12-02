@@ -3,20 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TailScope — Living verdicts for the Solana long tail</title>
-<meta name="description" content="TailScope scores real vs fake demand on Solana long-tail pools, argues every verdict from both sides, and publishes the verdicts as a free API.">
+<title>TailScope — Ticker Bureau · Living verdicts for the Solana long tail</title>
+<meta name="description" content="TailScope scores real vs fake demand on Solana long-tail pools, argues every verdict from both sides, trades its own verdicts on paper in public, and publishes the verdicts as a free API.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,600&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
+<!-- ============ TAPE (brand lines only — never scores) ============ -->
+<div class="tape" aria-hidden="true">
+  <div class="tape-track">
+    <span class="tape-chunk">THE TAPE NEVER LIES ···· READING THE LONG TAIL ···· EVERY VERDICT ARGUED FROM BOTH SIDES ···· PAPER TRADES, PUBLIC LEDGER ···· WHEN A VERDICT DIES, WE PUBLISH THE AUTOPSY ····&nbsp;</span>
+    <span class="tape-chunk">THE TAPE NEVER LIES ···· READING THE LONG TAIL ···· EVERY VERDICT ARGUED FROM BOTH SIDES ···· PAPER TRADES, PUBLIC LEDGER ···· WHEN A VERDICT DIES, WE PUBLISH THE AUTOPSY ····&nbsp;</span>
+  </div>
+</div>
+
+<!-- ============ FRONT VIEW (#/) — clean: brand + story + one button ============ -->
+<div id="view-front">
+  <main class="front-main">
+    <p class="front-mast">Tail<span>Scope</span> Ticker Bureau</p>
+    <p class="front-est">EST. 2026 · SOLANA LONG TAIL</p>
+    <h1 class="front-h">The tape never lies.<br><em>Plenty of tickers do.</em></h1>
+    <p class="front-story">A century ago, fortunes were made reading paper tape. The long tail
+    prints a faster tape now &mdash; thousands of new pools a day, most of them fiction.
+    We read every line, argue every verdict from both sides, trade our own verdicts on
+    paper in public, and file the autopsy when one dies.</p>
+    <a class="explore-btn" href="#/verdicts">Explore verdicts &rarr;</a>
+  </main>
+  <footer class="front-footer">
+    <p>Data by CoinGecko API &middot; <a href="https://github.com/Rainyy99/TailScope">github.com/Rainyy99/TailScope</a></p>
+  </footer>
+</div>
+
+<!-- ============ APP VIEW (#/verdicts, #/pool/…, bands) ============ -->
+<div id="view-app" hidden>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#/">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-name">TailScope</span>
+      <span class="brand-name">Tail<span>Scope</span> Ticker Bureau</span>
     </a>
     <nav class="header-nav" aria-label="Sections">
-      <a href="#/">Verdicts</a>
+      <a href="#/verdicts">Verdicts</a>
       <a href="#how">How it works</a>
       <a href="#track">Track record</a>
       <a href="#autopsy">Autopsy</a>
@@ -27,15 +57,11 @@
 
 <main class="wrap">
 
-  <!-- ============ SCREENER VIEW ============ -->
+  <!-- ============ SCREENER VIEW (#/verdicts) ============ -->
   <section id="view-screener">
-    <div class="hero">
-      <h1>Verdicts are alive.</h1>
-      <p class="pitch">TailScope doesn&rsquo;t just score the long tail &mdash; it trades its own
-      verdicts, in the open, and sells the verdicts to other agents.</p>
-      <p class="hero-sub">Every verdict below is born argued from both sides, decays as reality
-      changes, and when it dies we publish the autopsy. Scores are computed from live
-      CoinGecko&nbsp;/&nbsp;GeckoTerminal data on Solana pools &mdash; demand proof, not hype.</p>
+    <div class="wire-head">
+      <p class="back-line"><a href="#/">&larr; Front page</a></p>
+      <h1>Today&rsquo;s verdicts</h1>
       <p class="freshness" id="freshness-line">Loading the latest snapshot&hellip;</p>
     </div>
 
@@ -55,9 +81,9 @@
     <div id="verdict-grid" class="verdict-grid" aria-live="polite"></div>
   </section>
 
-  <!-- ============ DETAIL VIEW ============ -->
+  <!-- ============ DETAIL VIEW (#/pool/<address>) ============ -->
   <section id="view-detail" hidden>
-    <p class="back-line"><a href="#/">&larr; All verdicts</a></p>
+    <p class="back-line"><a href="#/verdicts">&larr; All verdicts</a></p>
     <div id="detail-status" class="status-box" hidden></div>
     <div id="detail-body"></div>
   </section>
@@ -165,6 +191,8 @@
     GeckoTerminal public API. Paper trading only; nothing here is financial advice.</p>
   </div>
 </footer>
+
+</div><!-- /#view-app -->
 
 <script src="assets/app.js"></script>
 </body>

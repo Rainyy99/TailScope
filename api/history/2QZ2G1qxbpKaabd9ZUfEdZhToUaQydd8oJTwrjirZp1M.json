@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
+  "empty": false,
+  "pool_address": "2QZ2G1qxbpKaabd9ZUfEdZhToUaQydd8oJTwrjirZp1M",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "2QZ2G1qxbpKaabd9ZUfEdZhToUaQydd8oJTwrjirZp1M",
+      "base_token_address": "J7YD7PokET5AUBLgdK9Rsj3CY5RsUeV473r8TFoFpump",
+      "name": "kittylick / SOL",
+      "score": 49.08,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 54.98,
+        "liquidity": 50.63,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 4 : 3 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $540 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T18:40:10.113411+00:00",
+      "verdict_at": "2026-12-02T18:40:12.369899+00:00",
+      "pool_created_at": "2026-12-02T18:38:34+00:00",
+      "reserve_in_usd": 539.5939,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
+    }
+  ]
+}

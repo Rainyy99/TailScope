@@ -2,35 +2,34 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-02T17:49:39.188025+00:00",
-  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "generated_at": "2026-12-02T19:03:51.717580+00:00",
+  "snapshot_at": "2026-12-02T19:03:51.274566+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
     "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
     "name": "JIMMY / SOL",
-    "score": 75.48,
+    "score": 81.87,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 91.05,
-      "liquidity": 86.0,
-      "momentum_sanity": 20.8
+      "demand_proof": 90.93,
+      "liquidity": 86.16,
+      "momentum_sanity": 52.8
     },
     "bull_reasons": [
-      "1,940 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $200 \u2014 inside the organic band",
+      "1,860 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $190 \u2014 inside the organic band",
       "Activity present in 6/6 windows \u2014 not a single burst",
       "Pool has survived 8.9 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 1,476 : 1,219 (24h) \u2014 exit pressure",
-      "Price -56% in 24h \u2014 demand is not holding the price"
+      "Sellers lead buyers 1,411 : 1,176 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-02T17:49:27.068200+00:00",
-    "verdict_at": "2026-12-02T17:49:38.541195+00:00",
+    "data_timestamp": "2026-12-02T19:03:50.514104+00:00",
+    "verdict_at": "2026-12-02T19:03:51.274566+00:00",
     "pool_created_at": "2026-11-23T21:11:11+00:00",
-    "reserve_in_usd": 43871.4996,
+    "reserve_in_usd": 44733.0178,
     "age_status": "fresh"
   }
 }
