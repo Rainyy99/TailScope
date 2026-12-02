@@ -1,0 +1,838 @@
+"use strict";
+/*
+ * TailScope — two-sided verdict display (unit 3).
+ *
+ * Security contract: every string that comes from the API (pool names,
+ * reasons, flags) is attacker-controlled. This file NEVER assigns API
+ * data to innerHTML and never builds HTML strings from API data. All
+ * rendering goes through createElement + textContent, which the DOM
+ * guarantees cannot create elements. escapeHtml below is defence in
+ * depth for any future string-template use, and is covered by tests.
+ *
+ * Decay contract: age_status is recomputed in the browser from
+ * verdict_at, using the exact thresholds of the scoring engine
+ * (tailscope/scoring.py: DECAY_FRESH_S=15m, DECAY_AGING_S=2h,
+ * DECAY_STALE_S=12h). The age_status stored in the export is a
+ * snapshot-time value and is NOT trusted for display.
+ */
+
+/* ---------------- pure helpers (unit-testable) ---------------- */
+
+var DECAY_FRESH_MS = 15 * 60 * 1000;
+var DECAY_AGING_MS = 2 * 3600 * 1000;
+var DECAY_STALE_MS = 12 * 3600 * 1000;
+var DECAY_STAGES = ["fresh", "aging", "stale", "dead"];
+
+var LABELS = ["STRONG", "WATCH", "WEAK", "AVOID", "INSUFFICIENT_DATA"];
+
+var FLAG_TEXT = {
+  WASH_SIGNATURE: "Wash-trading signature — volume is large but unique traders are few, so demand may be manufactured",
+  SINGLE_TRADER: "Single-trader pool — activity traces back to one wallet",
+  SELL_PRESSURE: "Sell pressure — sellers dominate buyers",
+  NO_LIQUIDITY: "No liquidity — reserve is zero, exits are impossible",
+  UNKNOWN_LIQUIDITY: "Liquidity unknown — reserve not reported for this pool yet",
+  THIN_LIQUIDITY_CHURN: "Thin liquidity with heavy churn — slippage risk is high",
+  EXTREME_PRICE_MOVE: "Extreme price move — price action is parabolic or collapsing",
+  INFANT_PUMP: "Infant pump — brand-new pool with an outsized price spike"
+};
+
+function escapeHtml(value) {
+  return String(value == null ? "" : value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function parseTime(iso) {
+  if (!iso) return null;
+  var t = Date.parse(iso);
+  return isNaN(t) ? null : t;
+}
+
+/* Mirrors tailscope.scoring.decay_status exactly. */
+function decayStatus(verdictAtIso, nowMs) {
+  var t = parseTime(verdictAtIso);
+  if (t === null) return "dead";
+  var age = nowMs - t;
+  if (age < DECAY_FRESH_MS) return "fresh";
+  if (age < DECAY_AGING_MS) return "aging";
+  if (age < DECAY_STALE_MS) return "stale";
+  return "dead";
+}
+
+function flagText(code) {
+  if (Object.prototype.hasOwnProperty.call(FLAG_TEXT, code)) return FLAG_TEXT[code];
+  return String(code).toLowerCase().replace(/_/g, " ");
+}
+
+function fmtScore(score) {
+  if (typeof score !== "number" || !isFinite(score)) return "—";
+  return (Math.round(score * 100) / 100).toString();
+}
+
+function fmtUsd(value) {
+  if (value === null || value === undefined || typeof value !== "number" || !isFinite(value)) {
+    return "unknown";
+  }
+  if (value >= 1e6) return "$" + (value / 1e6).toFixed(2) + "M";
+  if (value >= 1e3) return "$" + (value / 1e3).toFixed(1) + "K";
+  return "$" + value.toFixed(2);
+}
+
+function fmtUtc(iso) {
+  var t = parseTime(iso);
+  if (t === null) return "unknown time";
+  return new Date(t).toISOString().replace("T", " ").slice(0, 16) + " UTC";
+}
+
+function fmtAge(iso, nowMs) {
+  var t = parseTime(iso);
+  if (t === null) return "";
+  var s = Math.max(0, Math.floor((nowMs - t) / 1000));
+  if (s < 60) return s + "s ago";
+  if (s < 3600) return Math.floor(s / 60) + "m ago";
+  if (s < 86400) return Math.floor(s / 3600) + "h ago";
+  return Math.floor(s / 86400) + "d ago";
+}
+
+function isValidPoolAddress(addr) {
+  return typeof addr === "string" && /^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(addr);
+}
+
+/* Exact money for the track record (fmtUsd is the compact display form;
+ * P&L and equity must reconcile to the cent, so no K/M rounding here). */
+function fmtMoney(value) {
+  if (value === null || value === undefined || typeof value !== "number" || !isFinite(value)) {
+    return "unknown";
+  }
+  var sign = value < 0 ? "-$" : "$";
+  var parts = Math.abs(value).toFixed(2).split(".");
+  parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  return sign + parts.join(".");
+}
+
+function fmtSignedMoney(value) {
+  if (typeof value !== "number" || !isFinite(value)) return "—";
+  return (value > 0 ? "+" : "") + fmtMoney(value);
+}
+
+/* Pool prices can be far below a cent; keep significant digits instead
+ * of rounding a real price to $0.00. */
+function fmtPrice(value) {
+  if (value === null || value === undefined || typeof value !== "number" || !isFinite(value) || value <= 0) {
+    return "unknown";
+  }
+  if (value >= 0.01) return fmtMoney(value);
+  return "$" + value.toPrecision(3);
+}
+
+function fmtPct(value) {
+  if (value === null || value === undefined || typeof value !== "number" || !isFinite(value)) {
+    return "—";
+  }
+  return (value > 0 ? "+" : "") + (Math.round(value * 100) / 100).toString() + "%";
+}
+
+/* The ONLY outbound execution path: a plain Jupiter swap link the user
+ * opens and signs in their own wallet. TailScope never holds keys. */
+function jupiterUrl(baseTokenAddress) {
+  if (!isValidPoolAddress(baseTokenAddress)) return null;
+  return "https://jup.ag/swap/SOL-" + baseTokenAddress;
+}
+
+function filterVerdicts(verdicts, label) {
+  if (!label || label === "ALL") return verdicts.slice();
+  return verdicts.filter(function (v) { return v.label === label; });
+}
+
+function sortVerdicts(verdicts, mode) {
+  var out = verdicts.slice();
+  if (mode === "score-asc") {
+    out.sort(function (a, b) { return a.score - b.score; });
+  } else if (mode === "name-asc") {
+    out.sort(function (a, b) { return String(a.name).localeCompare(String(b.name)); });
+  } else if (mode === "newest") {
+    out.sort(function (a, b) {
+      return (parseTime(b.pool_created_at) || 0) - (parseTime(a.pool_created_at) || 0);
+    });
+  } else {
+    out.sort(function (a, b) { return b.score - a.score; });
+  }
+  return out;
+}
+
+/* ---------------- browser app ---------------- */
+
+if (typeof document !== "undefined") {
+  initApp();
+}
+
+function initApp() {
+  var state = {
+    index: null,        // parsed index.json payload
+    loadError: null,    // Error if index fetch/parse failed
+    label: "ALL",
+    sort: "score-desc"
+  };
+
+  var els = {
+    screener: document.getElementById("view-screener"),
+    detail: document.getElementById("view-detail"),
+    freshness: document.getElementById("freshness-line"),
+    filters: document.getElementById("label-filters"),
+    sort: document.getElementById("sort-select"),
+    grid: document.getElementById("verdict-grid"),
+    screenerStatus: document.getElementById("screener-status"),
+    detailStatus: document.getElementById("detail-status"),
+    detailBody: document.getElementById("detail-body"),
+    trackStatus: document.getElementById("track-status"),
+    trackBody: document.getElementById("track-body"),
+    autopsyStatus: document.getElementById("autopsy-status"),
+    autopsyBody: document.getElementById("autopsy-body")
+  };
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined && text !== null) node.textContent = String(text);
+    return node;
+  }
+
+  function showStatus(box, title, message, isError) {
+    box.replaceChildren();
+    box.className = "status-box" + (isError ? " error" : "");
+    if (title) box.appendChild(el("h3", null, title));
+    if (message) box.appendChild(el("p", null, message));
+    box.hidden = false;
+  }
+
+  function hideStatus(box) {
+    box.hidden = true;
+    box.replaceChildren();
+  }
+
+  function pill(text, className) {
+    return el("span", "pill " + className, text);
+  }
+
+  function labelPill(label) {
+    var known = LABELS.indexOf(label) >= 0 ? label : "INSUFFICIENT_DATA";
+    return pill(String(label).replace(/_/g, " "), "label-" + known);
+  }
+
+  function decayPill(verdict) {
+    var status = decayStatus(verdict.verdict_at, Date.now());
+    return pill("● " + status, "decay decay-" + status);
+  }
+
+  function scoreColor(score) {
+    if (typeof score !== "number" || !isFinite(score)) return "var(--insufficient)";
+    if (score >= 75) return "var(--strong)";
+    if (score >= 55) return "var(--watch)";
+    if (score >= 35) return "var(--weak)";
+    return "var(--avoid)";
+  }
+
+  /* ---------- screener ---------- */
+
+  function renderFreshness() {
+    var p = state.index;
+    if (!p || !p.snapshot_at) {
+      els.freshness.textContent = "No snapshot has been published yet.";
+      return;
+    }
+    var now = Date.now();
+    var snapAge = now - (parseTime(p.snapshot_at) || now);
+    els.freshness.textContent =
+      "Data as of " + fmtUtc(p.snapshot_at) + " (" + fmtAge(p.snapshot_at, now) + ") · " +
+      (p.count || 0) + " verdicts in this snapshot";
+    if (snapAge > DECAY_STALE_MS) {
+      els.freshness.classList.add("stale-data");
+      els.freshness.textContent +=
+        " · this snapshot is stale — its verdicts have decayed and must be re-earned from fresh data";
+    } else {
+      els.freshness.classList.remove("stale-data");
+    }
+  }
+
+  function renderFilters() {
+    els.filters.replaceChildren();
+    var verdicts = state.index ? state.index.verdicts : [];
+    var counts = { ALL: verdicts.length };
+    verdicts.forEach(function (v) { counts[v.label] = (counts[v.label] || 0) + 1; });
+    var options = ["ALL"].concat(LABELS.filter(function (l) { return counts[l]; }));
+    options.forEach(function (label) {
+      var btn = el("button", "chip" + (state.label === label ? " active" : ""));
+      btn.type = "button";
+      btn.appendChild(document.createTextNode(label === "ALL" ? "All" : label.replace(/_/g, " ")));
+      btn.appendChild(el("span", "chip-count", counts[label] || 0));
+      btn.addEventListener("click", function () {
+        state.label = label;
+        renderFilters();
+        renderGrid();
+      });
+      els.filters.appendChild(btn);
+    });
+  }
+
+  function renderGrid() {
+    els.grid.replaceChildren();
+    if (!state.index) return;
+    var verdicts = sortVerdicts(filterVerdicts(state.index.verdicts, state.label), state.sort);
+    if (verdicts.length === 0) {
+      showStatus(els.screenerStatus, "No verdicts match this filter",
+        "The snapshot has no pools with this label right now. Try another label.", false);
+      return;
+    }
+    hideStatus(els.screenerStatus);
+    verdicts.forEach(function (v) { els.grid.appendChild(verdictCard(v)); });
+  }
+
+  function verdictCard(v) {
+    var card = el("a", "card");
+    card.href = "#/pool/" + v.pool_address;
+
+    var top = el("div", "card-top");
+    top.appendChild(el("div", "pool-name", v.name || "Unnamed pool"));
+    var scoreBlock = el("div", "score-block");
+    var num = el("div", "score-num", fmtScore(v.score));
+    num.style.color = scoreColor(v.score);
+    scoreBlock.appendChild(num);
+    scoreBlock.appendChild(el("div", "score-cap", "demand score"));
+    top.appendChild(scoreBlock);
+    card.appendChild(top);
+
+    var bar = el("div", "score-bar");
+    var fill = el("div", "score-fill");
+    var pct = typeof v.score === "number" && isFinite(v.score) ? Math.max(0, Math.min(100, v.score)) : 0;
+    fill.style.width = pct + "%";
+    fill.style.background = scoreColor(v.score);
+    bar.appendChild(fill);
+    card.appendChild(bar);
+
+    var meta = el("div", "card-meta");
+    meta.appendChild(labelPill(v.label));
+    meta.appendChild(decayPill(v));
+    card.appendChild(meta);
+
+    if (Array.isArray(v.red_flags) && v.red_flags.length > 0) {
+      var flagLine = el("div", "card-flag", "⚑ " + flagText(v.red_flags[0]));
+      card.appendChild(flagLine);
+      if (v.red_flags.length > 1) {
+        card.appendChild(el("div", "card-flag more", "+ " + (v.red_flags.length - 1) + " more red flag" + (v.red_flags.length > 2 ? "s" : "")));
+      }
+    }
+
+    card.appendChild(el("div", "card-foot", v.pool_address));
+    return card;
+  }
+
+  /* ---------- detail ---------- */
+
+  function fetchJson(url) {
+    return fetch(url).then(function (res) {
+      if (!res.ok) {
+        var err = new Error("HTTP " + res.status + " for " + url);
+        err.status = res.status;
+        throw err;
+      }
+      return res.json();
+    });
+  }
+
+  function renderDetail(address) {
+    els.detailBody.replaceChildren();
+    hideStatus(els.detailStatus);
+
+    if (!isValidPoolAddress(address)) {
+      showStatus(els.detailStatus, "Pool not found",
+        "That address is not a valid Solana pool address, so no verdict can exist for it.", true);
+      return;
+    }
+    showStatus(els.detailStatus, "Loading verdict…", "Fetching the two-sided verdict for this pool.", false);
+
+    var verdictReq = fetchJson("api/verdicts/" + address + ".json");
+    var historyReq = fetchJson("api/history/" + address + ".json").then(
+      function (h) { return h; },
+      function () { return null; } // history is an enhancement; verdict still renders
+    );
+
+    verdictReq.then(function (payload) {
+      if (!payload || payload.ok !== true || !payload.verdict) {
+        showStatus(els.detailStatus, "Pool not found",
+          "No verdict has been issued for this pool in the current snapshot.", true);
+        return;
+      }
+      hideStatus(els.detailStatus);
+      historyReq.then(function (historyPayload) {
+        buildDetail(payload.verdict, historyPayload);
+      });
+    }).catch(function (err) {
+      if (err && err.status === 404) {
+        showStatus(els.detailStatus, "Pool not found",
+          "No verdict file exists for this pool — it is not in the current snapshot.", true);
+      } else {
+        showStatus(els.detailStatus, "Could not load this verdict",
+          "The verdict file could not be fetched or parsed. Check your connection and reload.", true);
+      }
+    });
+  }
+
+  function buildDetail(v, historyPayload) {
+    var body = els.detailBody;
+    body.replaceChildren();
+    var now = Date.now();
+    var status = decayStatus(v.verdict_at, now);
+
+    var head = el("div", "detail-head");
+    head.appendChild(el("h1", null, v.name || "Unnamed pool"));
+    var sub = el("p", "detail-sub");
+    sub.appendChild(document.createTextNode("Pool "));
+    var addrSpan = el("span", "mono", v.pool_address);
+    sub.appendChild(addrSpan);
+    head.appendChild(sub);
+    head.appendChild(el("p", "detail-sub",
+      "Liquidity (reserve): " + fmtUsd(v.reserve_in_usd) +
+      " · Pool created: " + (v.pool_created_at ? fmtUtc(v.pool_created_at) : "unknown") +
+      " · Verdict issued: " + fmtUtc(v.verdict_at) + " (" + fmtAge(v.verdict_at, now) + ")"));
+
+    var scoreRow = el("div", "detail-score-row");
+    var big = el("span", "detail-score", fmtScore(v.score));
+    big.style.color = scoreColor(v.score);
+    scoreRow.appendChild(big);
+    scoreRow.appendChild(labelPill(v.label));
+    scoreRow.appendChild(decayPill(v));
+    head.appendChild(scoreRow);
+    head.appendChild(decayTrack(status));
+
+    /* Execute-on-Jupiter: a plain outbound link. The user opens it and
+     * signs in their OWN wallet — the agent never holds keys. Shown
+     * only when the verdict carries a valid base token address. */
+    var jup = jupiterUrl(v.base_token_address);
+    if (jup) {
+      var execBox = el("div", "exec-box");
+      var link = el("a", "jupiter-link", "Execute on Jupiter ↗");
+      link.href = jup;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      execBox.appendChild(link);
+      execBox.appendChild(el("p", "detail-sub",
+        "TailScope's verdicts and paper trades never touch your wallet. " +
+        "To trade this token for real, open Jupiter and sign the swap " +
+        "yourself — you keep custody at every step."));
+      head.appendChild(execBox);
+    }
+    body.appendChild(head);
+
+    /* two-sided panel — the signature view */
+    var two = el("div", "two-sided");
+    two.appendChild(sidePanel("bull", "Bull case — evidence for real demand", v.bull_reasons,
+      "No supporting evidence recorded in this snapshot."));
+    two.appendChild(sidePanel("bear", "Bear case — the strongest counter-arguments", v.bear_points,
+      "No counter-arguments recorded in this snapshot."));
+    body.appendChild(two);
+
+    if (Array.isArray(v.red_flags) && v.red_flags.length > 0) {
+      var flagsBox = el("div", "flags-box");
+      flagsBox.appendChild(el("h2", null, "Red flags"));
+      var ful = document.createElement("ul");
+      v.red_flags.forEach(function (code) {
+        var li = document.createElement("li");
+        li.appendChild(document.createTextNode(flagText(code) + " "));
+        li.appendChild(el("span", "flag-code", "(" + code + ")"));
+        ful.appendChild(li);
+      });
+      flagsBox.appendChild(ful);
+      body.appendChild(flagsBox);
+    }
+
+    body.appendChild(subScores(v.sub_scores));
+    body.appendChild(timeline(historyPayload, v));
+  }
+
+  function decayTrack(current) {
+    var wrap = el("div", "card-meta");
+    wrap.appendChild(el("span", "detail-sub", "Verdict decay: "));
+    DECAY_STAGES.forEach(function (stage, i) {
+      var p = pill(stage, "decay decay-" + stage);
+      if (stage !== current) p.style.opacity = "0.38";
+      wrap.appendChild(p);
+      if (i < DECAY_STAGES.length - 1) wrap.appendChild(el("span", "detail-sub", " → "));
+    });
+    return wrap;
+  }
+
+  function sidePanel(kind, title, items, emptyNote) {
+    var panel = el("div", "side " + kind);
+    panel.appendChild(el("h2", null, title));
+    if (!Array.isArray(items) || items.length === 0) {
+      panel.appendChild(el("p", "empty-note", emptyNote));
+      return panel;
+    }
+    var ul = document.createElement("ul");
+    items.forEach(function (item) {
+      var li = document.createElement("li");
+      li.textContent = String(item);
+      ul.appendChild(li);
+    });
+    panel.appendChild(ul);
+    return panel;
+  }
+
+  function subScores(sub) {
+    var wrap = el("div", "subscores");
+    wrap.appendChild(el("h2", null, "Sub-scores"));
+    var names = [
+      ["demand_proof", "Demand proof"],
+      ["liquidity", "Liquidity"],
+      ["momentum_sanity", "Momentum sanity"]
+    ];
+    names.forEach(function (pair) {
+      var value = sub && typeof sub[pair[0]] === "number" ? sub[pair[0]] : null;
+      var row = el("div", "subscore-row");
+      row.appendChild(el("div", "subscore-name", pair[1]));
+      var bar = el("div", "bar");
+      var fill = el("div", "bar-fill");
+      fill.style.width = (value === null ? 0 : Math.max(0, Math.min(100, value))) + "%";
+      bar.appendChild(fill);
+      row.appendChild(bar);
+      row.appendChild(el("div", "subscore-val", value === null ? "—" : fmtScore(value)));
+      wrap.appendChild(row);
+    });
+    return wrap;
+  }
+
+  function timeline(historyPayload, currentVerdict) {
+    var wrap = el("div", "timeline");
+    wrap.appendChild(el("h2", null, "Verdict history — the living timeline"));
+    var entries = historyPayload && Array.isArray(historyPayload.history)
+      ? historyPayload.history.slice() : [];
+    if (entries.length === 0) {
+      wrap.appendChild(el("p", "detail-sub",
+        "No history file could be loaded for this pool yet — the timeline grows with each new snapshot."));
+      return wrap;
+    }
+    var list = el("ul", "timeline-list");
+    var newestFirst = entries.slice().reverse();
+    newestFirst.forEach(function (entry, idx) {
+      var li = el("li", "timeline-item" + (idx === 0 ? " latest" : ""));
+      li.appendChild(el("div", "timeline-when",
+        fmtUtc(entry.verdict_at) + " (" + fmtAge(entry.verdict_at, Date.now()) + ")"));
+      var main = el("div", "timeline-main");
+      main.appendChild(el("span", "timeline-score", fmtScore(entry.score)));
+      main.appendChild(labelPill(entry.label));
+      var older = newestFirst[idx + 1];
+      if (older && typeof entry.score === "number" && typeof older.score === "number") {
+        var delta = Math.round((entry.score - older.score) * 100) / 100;
+        main.appendChild(el("span", "timeline-delta",
+          (delta > 0 ? "+" : "") + delta + " vs previous verdict"));
+      }
+      if (Array.isArray(entry.red_flags) && entry.red_flags.length > 0) {
+        main.appendChild(el("span", "timeline-delta",
+          "⚑ " + entry.red_flags.length + " red flag" + (entry.red_flags.length > 1 ? "s" : "")));
+      }
+      li.appendChild(main);
+      list.appendChild(li);
+    });
+    wrap.appendChild(list);
+    wrap.appendChild(el("p", "detail-sub",
+      entries.length + " verdict" + (entries.length > 1 ? "s" : "") +
+      " issued for this pool so far. The current verdict is " +
+      decayStatus(currentVerdict.verdict_at, Date.now()) +
+      " — verdicts decay and must be re-earned from fresh data."));
+    return wrap;
+  }
+
+  /* ---------- track record ---------- */
+
+  var EXIT_REASON_TEXT = {
+    verdict_decay: "verdict decayed",
+    red_flags: "red flag appeared",
+    take_profit: "take-profit (+50%)",
+    stop_loss: "stop-loss (−30%)"
+  };
+
+  function pnlSpan(value) {
+    var cls = value > 0 ? "pnl-pos" : value < 0 ? "pnl-neg" : "";
+    return el("span", cls, fmtSignedMoney(value));
+  }
+
+  function statCard(label, valueText, subText) {
+    var card = el("div", "stat-card");
+    card.appendChild(el("div", "stat-value", valueText));
+    card.appendChild(el("div", "stat-label", label));
+    if (subText) card.appendChild(el("div", "stat-sub", subText));
+    return card;
+  }
+
+  function poolLink(pos) {
+    var link = el("a", null, pos.name || "Unnamed pool");
+    link.href = "#/pool/" + pos.pool_address;
+    return link;
+  }
+
+  function renderTrackRecord(payload) {
+    var body = els.trackBody;
+    body.replaceChildren();
+    hideStatus(els.trackStatus);
+    if (!payload || payload.ok !== true || !payload.summary) {
+      showStatus(els.trackStatus, "Track record unavailable",
+        "The agent's track record file could not be loaded. The verdicts above are unaffected.", true);
+      return;
+    }
+    var s = payload.summary;
+    if (!Array.isArray(payload.entries) || payload.entries.length === 0) {
+      showStatus(els.trackStatus, "No paper trades yet",
+        "The agent opens its first position when a STRONG verdict with zero red flags appears in a snapshot. Nothing has qualified yet.", false);
+      return;
+    }
+
+    var grid = el("div", "stat-grid");
+    grid.appendChild(statCard("Paper equity", fmtMoney(s.equity_usd),
+      "started at " + fmtMoney(s.starting_balance_usd)));
+    grid.appendChild(statCard("Realised P&L", fmtSignedMoney(s.realised_pnl_usd),
+      s.trades + " closed trade" + (s.trades === 1 ? "" : "s")));
+    grid.appendChild(statCard("Unrealised P&L", fmtSignedMoney(s.unrealised_pnl_usd),
+      (s.open_positions || 0) + " open position" + (s.open_positions === 1 ? "" : "s")));
+    grid.appendChild(statCard("Win rate",
+      s.win_rate_pct === null || s.win_rate_pct === undefined ? "—" : fmtPct(s.win_rate_pct).replace("+", ""),
+      (s.wins || 0) + "W / " + (s.losses || 0) + "L"));
+    grid.appendChild(statCard("Cash", fmtMoney(s.cash_usd), "uninvested paper balance"));
+    body.appendChild(grid);
+
+    var open = Array.isArray(payload.open_positions) ? payload.open_positions : [];
+    body.appendChild(el("h3", "track-h", "Open positions (" + open.length + ")"));
+    if (open.length === 0) {
+      body.appendChild(el("p", "detail-sub", "No open positions right now."));
+    } else {
+      var openList = el("ul", "track-list");
+      open.forEach(function (pos) {
+        var li = el("li", "track-item");
+        var main = el("div", "track-main");
+        main.appendChild(poolLink(pos));
+        main.appendChild(pnlSpan(pos.unrealised_pnl_usd));
+        li.appendChild(main);
+        li.appendChild(el("div", "detail-sub",
+          "Opened " + fmtUtc(pos.entry_at) + " at " + fmtPrice(pos.entry_price) +
+          " · verdict " + fmtScore(pos.entry_score) + " " + String(pos.entry_label || "") +
+          " · last price " + fmtPrice(pos.last_price) +
+          (pos.price_stale ? " (stale — pool not in the latest snapshot)" : "")));
+        openList.appendChild(li);
+      });
+      body.appendChild(openList);
+    }
+
+    var closed = Array.isArray(payload.closed_positions) ? payload.closed_positions : [];
+    body.appendChild(el("h3", "track-h", "Closed positions (" + closed.length + ")"));
+    if (closed.length === 0) {
+      body.appendChild(el("p", "detail-sub", "No closed trades yet — the record fills as positions exit."));
+    } else {
+      var closedList = el("ul", "track-list");
+      closed.slice().reverse().forEach(function (pos) {
+        var li = el("li", "track-item");
+        var main = el("div", "track-main");
+        main.appendChild(poolLink(pos));
+        main.appendChild(pnlSpan(pos.pnl_usd));
+        li.appendChild(main);
+        li.appendChild(el("div", "detail-sub",
+          fmtPrice(pos.entry_price) + " → " + fmtPrice(pos.exit_price) +
+          " (" + fmtPct(pos.return_pct) + ") · " +
+          "in " + fmtUtc(pos.entry_at) + ", out " + fmtUtc(pos.exit_at) +
+          " · exit: " + (EXIT_REASON_TEXT[pos.exit_reason] || String(pos.exit_reason || "unknown")) +
+          " · verdict at exit " + fmtScore(pos.exit_score) + " " + String(pos.exit_label || "")));
+        closedList.appendChild(li);
+      });
+      body.appendChild(closedList);
+    }
+
+    body.appendChild(el("p", "band-note",
+      "Every number above is derived from the agent's append-only ledger — " +
+      "the full record, including every action and its reason, is published " +
+      "as api/agent.json so anyone can re-derive the totals by hand."));
+  }
+
+  function loadTrackRecord() {
+    fetchJson("api/agent.json").then(function (payload) {
+      renderTrackRecord(payload);
+    }).catch(function () {
+      renderTrackRecord(null);
+    });
+  }
+
+  /* ---------- autopsy feed ---------- */
+
+  var TRIGGER_TEXT = {
+    agent_loss: "the agent exited at a loss",
+    liquidity_drained: "liquidity drained to zero",
+    label_collapse: "verdict collapsed to AVOID",
+    score_collapse: "score collapsed from its peak",
+    reserve_collapse: "liquidity drained away",
+    sell_pressure_collapse: "sellers took over"
+  };
+
+  function triggerText(code) {
+    if (Object.prototype.hasOwnProperty.call(TRIGGER_TEXT, code)) return TRIGGER_TEXT[code];
+    return String(code || "unknown").toLowerCase().replace(/_/g, " ");
+  }
+
+  function autopsyAgentLine(agent) {
+    if (!agent || agent.status === "unknown") {
+      return "Agent outcome unknown — the ledger was unavailable when this feed was derived.";
+    }
+    if (agent.status === "closed") {
+      var parts = (agent.trades || []).map(function (t) {
+        return fmtPrice(t.entry_price) + " → " + fmtPrice(t.exit_price) +
+          " (" + fmtPct(t.return_pct) + ", " + fmtSignedMoney(t.pnl_usd) +
+          ", exit: " + (EXIT_REASON_TEXT[t.exit_reason] || String(t.exit_reason || "unknown")) + ")";
+      });
+      return "Agent traded it: " + parts.join("; ") +
+        " · total P&L " + fmtSignedMoney(agent.total_pnl_usd);
+    }
+    if (agent.status === "open") {
+      return "Agent still holds a paper position: opened " + fmtUtc(agent.entry_at) +
+        " at " + fmtPrice(agent.entry_price) + " · unrealised " +
+        fmtSignedMoney(agent.unrealised_pnl_usd) +
+        (agent.price_stale ? " (last price stale)" : "");
+    }
+    if (agent.save) {
+      return "Agent never traded it — the score said STRONG, but red flags vetoed " +
+        "the open every time. The flags were right: a save.";
+    }
+    return "Agent never traded it — " + String(agent.note || "it never qualified for an open.");
+  }
+
+  function renderAutopsy(payload) {
+    var body = els.autopsyBody;
+    body.replaceChildren();
+    hideStatus(els.autopsyStatus);
+    if (!payload || payload.ok !== true || !Array.isArray(payload.autopsies)) {
+      showStatus(els.autopsyStatus, "Autopsy feed unavailable",
+        "The autopsy file could not be loaded. The verdicts and track record above are unaffected.", true);
+      return;
+    }
+    if (payload.autopsies.length === 0) {
+      showStatus(els.autopsyStatus, "No autopsies yet",
+        payload.note || "No verdict in the stored history has collapsed on evidence yet. " +
+        "Pools that merely rotated out of the feeds are unknown, not dead, and are never listed here.", false);
+      return;
+    }
+    body.appendChild(el("p", "detail-sub",
+      payload.count + " dead verdict" + (payload.count === 1 ? "" : "s") +
+      " out of " + (payload.pools_tracked || 0) + " pools tracked — most recent death first."));
+    var list = el("ul", "track-list");
+    payload.autopsies.forEach(function (rec) {
+      var li = el("li", "track-item autopsy-item");
+      var main = el("div", "track-main");
+      main.appendChild(poolLink(rec));
+      var drop = el("span", null,
+        "peak " + fmtScore(rec.peak_score) + " → final " + fmtScore(rec.final_score));
+      main.appendChild(drop);
+      li.appendChild(main);
+      li.appendChild(el("div", "detail-sub",
+        "Born " + fmtUtc(rec.born && rec.born.verdict_at) +
+        " at " + fmtScore(rec.born && rec.born.score) + " " + String((rec.born && rec.born.label) || "") +
+        " · died " + fmtUtc(rec.died && rec.died.at) + " — " + triggerText(rec.died && rec.died.trigger)));
+      if (rec.died && rec.died.detail) {
+        li.appendChild(el("div", "detail-sub", String(rec.died.detail)));
+      }
+      if (rec.died && Array.isArray(rec.died.also_triggered) && rec.died.also_triggered.length > 0) {
+        li.appendChild(el("div", "detail-sub",
+          "Also fired: " + rec.died.also_triggered.map(triggerText).join(", ") + "."));
+      }
+      var two = el("div", "two-sided");
+      two.appendChild(sidePanel("bull", "What we saw at its peak", rec.peak && rec.peak.bull_reasons,
+        "No bull evidence was recorded at the peak verdict."));
+      two.appendChild(sidePanel("bear", "What the bear case warned", rec.peak && rec.peak.bear_points,
+        "No bear points were recorded at the peak verdict."));
+      li.appendChild(two);
+      li.appendChild(el("div", "detail-sub", autopsyAgentLine(rec.agent)));
+      list.appendChild(li);
+    });
+    body.appendChild(list);
+    body.appendChild(el("p", "band-note",
+      "Every autopsy is derived only from stored verdict history and the agent ledger — " +
+      "the full record, including the death rules and thresholds, is published as api/autopsy.json."));
+  }
+
+  function loadAutopsy() {
+    fetchJson("api/autopsy.json").then(function (payload) {
+      renderAutopsy(payload);
+    }).catch(function () {
+      renderAutopsy(null);
+    });
+  }
+
+  /* ---------- routing / boot ---------- */
+
+  function route() {
+    var hash = window.location.hash || "#/";
+    var m = hash.match(/^#\/pool\/(.+)$/);
+    if (m) {
+      els.screener.hidden = true;
+      els.detail.hidden = false;
+      renderDetail(decodeURIComponent(m[1]));
+      window.scrollTo(0, 0);
+      return;
+    }
+    els.detail.hidden = true;
+    els.screener.hidden = false;
+    if (hash === "#how" || hash === "#api" || hash === "#track" || hash === "#autopsy") {
+      var target = document.getElementById(hash.slice(1));
+      if (target) target.scrollIntoView();
+    }
+  }
+
+  els.sort.addEventListener("change", function () {
+    state.sort = els.sort.value;
+    renderGrid();
+  });
+  window.addEventListener("hashchange", route);
+
+  loadTrackRecord();
+  loadAutopsy();
+
+  fetchJson("api/index.json").then(function (payload) {
+    if (!payload || !Array.isArray(payload.verdicts)) {
+      throw new Error("index payload malformed");
+    }
+    state.index = payload;
+    renderFreshness();
+    renderFilters();
+    if (payload.empty || payload.verdicts.length === 0) {
+      showStatus(els.screenerStatus, "No verdicts published yet",
+        "The verdict store is empty right now. When the next snapshot is scored, verdicts will appear here.", false);
+    } else {
+      renderGrid();
+    }
+    route();
+  }).catch(function () {
+    state.loadError = true;
+    els.freshness.textContent = "The verdict snapshot could not be loaded.";
+    showStatus(els.screenerStatus, "Could not load verdicts",
+      "The snapshot file (api/index.json) could not be fetched or parsed. If you opened this page from a local file, serve the site/ folder over HTTP instead — see the preview instructions in AUDIT-unit3.md.", true);
+    route();
+  });
+}
+
+/* ---------------- exports for tests ---------------- */
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = {
+    escapeHtml: escapeHtml,
+    decayStatus: decayStatus,
+    flagText: flagText,
+    fmtScore: fmtScore,
+    fmtUsd: fmtUsd,
+    fmtMoney: fmtMoney,
+    fmtSignedMoney: fmtSignedMoney,
+    fmtPrice: fmtPrice,
+    fmtPct: fmtPct,
+    jupiterUrl: jupiterUrl,
+    isValidPoolAddress: isValidPoolAddress,
+    filterVerdicts: filterVerdicts,
+    sortVerdicts: sortVerdicts,
+    DECAY_STAGES: DECAY_STAGES,
+    LABELS: LABELS
+  };
+}

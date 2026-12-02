@@ -1,0 +1,17 @@
+{
+  "name": "TailScope Verdict API",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "verdict_count": 40,
+  "data_source": "CoinGecko / GeckoTerminal public API (Solana)",
+  "pricing": "Free during judging. x402/USDC paid tier is roadmap only and is not implemented.",
+  "endpoints": {
+    "index": "index.json",
+    "verdict": "verdicts/<pool_address>.json",
+    "history": "history/<pool_address>.json",
+    "agent": "agent.json",
+    "autopsy": "autopsy.json"
+  }
+}

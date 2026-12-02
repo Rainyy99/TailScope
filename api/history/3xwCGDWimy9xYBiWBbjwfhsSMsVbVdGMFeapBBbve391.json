@@ -1,0 +1,172 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+  "count": 5,
+  "history": [
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 76.67,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.55,
+        "liquidity": 93.65,
+        "momentum_sanity": 54.0
+      },
+      "bull_reasons": [
+        "18,194 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,726 : 12,875 (24h)",
+        "Volume per trader $437 \u2014 inside the organic band",
+        "Liquidity $113,563 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +3,864% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T17:31:57.567713+00:00",
+      "verdict_at": "2026-12-02T17:31:58.631847+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 113563.4581,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 76.76,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.55,
+        "liquidity": 93.94,
+        "momentum_sanity": 54.0
+      },
+      "bull_reasons": [
+        "18,198 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,729 : 12,878 (24h)",
+        "Volume per trader $437 \u2014 inside the organic band",
+        "Liquidity $117,664 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +3,910% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 117663.8612,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 75.17,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.53,
+        "liquidity": 94.27,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "18,244 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,759 : 12,928 (24h)",
+        "Volume per trader $437 \u2014 inside the organic band",
+        "Liquidity $122,644 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +4,193% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T17:42:05.860084+00:00",
+      "verdict_at": "2026-12-02T17:42:06.504306+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 122644.4154,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 75.18,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.51,
+        "liquidity": 94.35,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "18,272 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,773 : 12,959 (24h)",
+        "Volume per trader $437 \u2014 inside the organic band",
+        "Liquidity $123,893 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +4,427% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T17:47:22.681079+00:00",
+      "verdict_at": "2026-12-02T17:47:23.230062+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 123892.8597,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 75.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.5,
+        "liquidity": 94.55,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "18,286 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,782 : 12,978 (24h)",
+        "Volume per trader $438 \u2014 inside the organic band",
+        "Liquidity $126,926 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +4,680% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T17:49:27.068200+00:00",
+      "verdict_at": "2026-12-02T17:49:38.541195+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 126925.668,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
+    }
+  ]
+}

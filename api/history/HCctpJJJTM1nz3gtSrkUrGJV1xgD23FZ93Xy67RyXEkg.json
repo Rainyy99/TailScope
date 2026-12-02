@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "pool_address": "HCctpJJJTM1nz3gtSrkUrGJV1xgD23FZ93Xy67RyXEkg",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "HCctpJJJTM1nz3gtSrkUrGJV1xgD23FZ93Xy67RyXEkg",
+      "base_token_address": "BxL2Qhq41cxa6UApmXCvT1LkGbvcbqycM2SDzqXDpump",
+      "name": "fg / SOL",
+      "score": 58.91,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 50.63,
+        "liquidity": 63.98,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,841 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:42:04.602437+00:00",
+      "verdict_at": "2026-12-02T17:42:06.504306+00:00",
+      "pool_created_at": "2026-12-02T17:41:12+00:00",
+      "reserve_in_usd": 2841.4403,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
+    }
+  ]
+}

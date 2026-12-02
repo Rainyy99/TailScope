@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+    "base_token_address": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+    "name": "Jellykit / SOL",
+    "score": 71.1,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 94.89,
+      "liquidity": 89.77,
+      "momentum_sanity": 33.6
+    },
+    "bull_reasons": [
+      "11,345 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 9,559 : 8,311 (24h)",
+      "Volume per trader $393 \u2014 inside the organic band",
+      "Liquidity $70,098 \u2014 exits are feasible",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Price already +2,280% in 24h \u2014 late entries chase the top",
+      "RED FLAG: EXTREME_PRICE_MOVE"
+    ],
+    "red_flags": [
+      "EXTREME_PRICE_MOVE"
+    ],
+    "data_timestamp": "2026-12-02T17:49:27.068200+00:00",
+    "verdict_at": "2026-12-02T17:49:38.541195+00:00",
+    "pool_created_at": "2026-12-02T07:46:35+00:00",
+    "reserve_in_usd": 70097.9314,
+    "age_status": "fresh"
+  }
+}

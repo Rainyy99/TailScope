@@ -1,0 +1,135 @@
+"""GeckoTerminal public API fetch layer (stdlib urllib only, no API key).
+
+Failure doctrine:
+- HTTP 429 (rate limit) and transient 5xx / network errors: exponential
+  backoff, honouring Retry-After when present.  After the retry budget is
+  exhausted a clear FetchError is raised — never a silent empty result.
+- Malformed JSON or a payload without a ``data`` list raises FetchError.
+- An empty ``data`` list is a *valid* answer and returns [].
+- Every successful raw response is cached to data/raw/<timestamp>-<name>.json
+  so runs are reproducible and later units can re-score history.
+"""
+
+from __future__ import annotations
+
+import json
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Optional
+
+from .models import PoolSnapshot
+
+BASE_URL = "https://api.geckoterminal.com/api/v2"
+NETWORK = "solana"
+ENDPOINTS = {
+    "new_pools": f"/networks/{NETWORK}/new_pools",
+    "trending_pools": f"/networks/{NETWORK}/trending_pools",
+}
+USER_AGENT = "TailScope/0.1 (+https://github.com/Rainyy99)"
+DEFAULT_TIMEOUT = 30.0
+MAX_RETRIES = 4          # total attempts = 1 + MAX_RETRIES
+BASE_BACKOFF_S = 2.0     # 2, 4, 8, 16 ... capped
+MAX_BACKOFF_S = 60.0
+
+
+class FetchError(RuntimeError):
+    """Raised when data cannot be fetched after all retries."""
+
+
+def _backoff_seconds(attempt: int, retry_after: Optional[str]) -> float:
+    if retry_after:
+        try:
+            return min(float(retry_after), MAX_BACKOFF_S)
+        except ValueError:
+            pass
+    return min(BASE_BACKOFF_S * (2 ** attempt), MAX_BACKOFF_S)
+
+
+def fetch_json(url: str, timeout: float = DEFAULT_TIMEOUT,
+               max_retries: int = MAX_RETRIES,
+               sleep=time.sleep) -> dict:
+    """GET a JSON document with backoff on 429 / 5xx / network errors."""
+    last_error = None
+    for attempt in range(max_retries + 1):
+        req = urllib.request.Request(
+            url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                body = resp.read().decode("utf-8", errors="replace")
+            try:
+                return json.loads(body)
+            except json.JSONDecodeError as exc:
+                raise FetchError(f"Malformed JSON from {url}: {exc}") from exc
+        except urllib.error.HTTPError as exc:
+            last_error = exc
+            if exc.code == 429 or 500 <= exc.code < 600:
+                if attempt < max_retries:
+                    sleep(_backoff_seconds(attempt, exc.headers.get("Retry-After")))
+                    continue
+            raise FetchError(
+                f"HTTP {exc.code} from {url} after {attempt + 1} attempt(s)") from exc
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_error = exc
+            if attempt < max_retries:
+                sleep(_backoff_seconds(attempt, None))
+                continue
+            raise FetchError(
+                f"Network error fetching {url} after {attempt + 1} attempt(s): "
+                f"{exc}") from exc
+    raise FetchError(f"Failed to fetch {url}: {last_error}")
+
+
+def cache_raw(payload: dict, name: str, raw_dir: Path,
+              fetched_at: datetime) -> Path:
+    """Persist a raw API payload to data/raw/<timestamp>-<name>.json."""
+    raw_dir.mkdir(parents=True, exist_ok=True)
+    stamp = fetched_at.strftime("%Y%m%dT%H%M%SZ")
+    path = raw_dir / f"{stamp}-{name}.json"
+    counter = 1
+    while path.exists():  # two fetches in the same second must not overwrite
+        path = raw_dir / f"{stamp}-{name}-{counter}.json"
+        counter += 1
+    path.write_text(json.dumps(payload), encoding="utf-8")
+    return path
+
+
+def pools_from_payload(payload: dict, fetched_at: datetime,
+                       source: str) -> list:
+    """Normalise a GeckoTerminal list payload into PoolSnapshots."""
+    data = payload.get("data")
+    if data is None:
+        raise FetchError("Payload has no 'data' field")
+    if not isinstance(data, list):
+        raise FetchError("Payload 'data' is not a list")
+    snapshots = []
+    for pool in data:
+        if not isinstance(pool, dict):
+            continue
+        snapshots.append(PoolSnapshot.from_api_pool(pool, fetched_at, source))
+    return snapshots
+
+
+def fetch_pools(endpoint: str = "new_pools", raw_dir: Optional[Path] = None,
+                timeout: float = DEFAULT_TIMEOUT) -> list:
+    """Fetch one endpoint, cache the raw payload, return PoolSnapshots."""
+    if endpoint not in ENDPOINTS:
+        raise ValueError(f"Unknown endpoint {endpoint!r}; choose from {sorted(ENDPOINTS)}")
+    url = BASE_URL + ENDPOINTS[endpoint]
+    fetched_at = datetime.now(timezone.utc)
+    payload = fetch_json(url, timeout=timeout)
+    if raw_dir is not None:
+        cache_raw(payload, endpoint, Path(raw_dir), fetched_at)
+    return pools_from_payload(payload, fetched_at, source=f"geckoterminal:{endpoint}")
+
+
+def fetch_all(raw_dir: Optional[Path] = None) -> list:
+    """Fetch new + trending pools, de-duplicated by pool address
+    (first occurrence wins, so new_pools data takes precedence)."""
+    seen = {}
+    for endpoint in ("new_pools", "trending_pools"):
+        for snap in fetch_pools(endpoint, raw_dir=raw_dir):
+            seen.setdefault(snap.pool_address, snap)
+    return list(seen.values())

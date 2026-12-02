@@ -1,0 +1,160 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+  "count": 5,
+  "history": [
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "name": "CLAUDIA / SOL",
+      "score": 91.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.41,
+        "liquidity": 100.0,
+        "momentum_sanity": 72.8
+      },
+      "bull_reasons": [
+        "14,116 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 11,056 : 10,036 (24h)",
+        "Volume per trader $818 \u2014 inside the organic band",
+        "Liquidity $594,689 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.7 days"
+      ],
+      "bear_points": [],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:31:57.567713+00:00",
+      "verdict_at": "2026-12-02T17:31:58.631847+00:00",
+      "pool_created_at": "2026-10-07T01:44:30+00:00",
+      "reserve_in_usd": 594688.7436,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
+    },
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "name": "CLAUDIA / SOL",
+      "score": 91.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.41,
+        "liquidity": 100.0,
+        "momentum_sanity": 72.8
+      },
+      "bull_reasons": [
+        "14,122 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 11,061 : 10,038 (24h)",
+        "Volume per trader $817 \u2014 inside the organic band",
+        "Liquidity $595,570 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-10-07T01:44:30+00:00",
+      "reserve_in_usd": 595570.21,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
+    },
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "name": "CLAUDIA / SOL",
+      "score": 91.76,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.4,
+        "liquidity": 100.0,
+        "momentum_sanity": 72.8
+      },
+      "bull_reasons": [
+        "14,135 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 11,065 : 10,052 (24h)",
+        "Volume per trader $817 \u2014 inside the organic band",
+        "Liquidity $591,443 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:42:05.860084+00:00",
+      "verdict_at": "2026-12-02T17:42:06.504306+00:00",
+      "pool_created_at": "2026-10-07T01:44:30+00:00",
+      "reserve_in_usd": 591443.0969,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
+    },
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "name": "CLAUDIA / SOL",
+      "score": 91.76,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.4,
+        "liquidity": 100.0,
+        "momentum_sanity": 72.8
+      },
+      "bull_reasons": [
+        "14,137 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 11,067 : 10,054 (24h)",
+        "Volume per trader $817 \u2014 inside the organic band",
+        "Liquidity $590,358 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:47:22.681079+00:00",
+      "verdict_at": "2026-12-02T17:47:23.230062+00:00",
+      "pool_created_at": "2026-10-07T01:44:30+00:00",
+      "reserve_in_usd": 590358.4195,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
+    },
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "name": "CLAUDIA / SOL",
+      "score": 90.0,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.4,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.0
+      },
+      "bull_reasons": [
+        "14,144 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 11,073 : 10,059 (24h)",
+        "Volume per trader $816 \u2014 inside the organic band",
+        "Liquidity $590,961 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:49:27.068200+00:00",
+      "verdict_at": "2026-12-02T17:49:38.541195+00:00",
+      "pool_created_at": "2026-10-07T01:44:30+00:00",
+      "reserve_in_usd": 590961.4672,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
+    }
+  ]
+}

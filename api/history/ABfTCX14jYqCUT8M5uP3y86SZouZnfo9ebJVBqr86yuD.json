@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "pool_address": "ABfTCX14jYqCUT8M5uP3y86SZouZnfo9ebJVBqr86yuD",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "ABfTCX14jYqCUT8M5uP3y86SZouZnfo9ebJVBqr86yuD",
+      "base_token_address": "HHugyCLW7aC2e6juwvyaZrZEsdPwJ42cf1Z5abhgpump",
+      "name": "MCH / SOL",
+      "score": 42.48,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 61.8,
+        "liquidity": 67.26,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $210 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $4,269 \u2014 any real position moves the price",
+        "Price already +190% in 24h \u2014 late entries chase the top",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-02T17:42:04.602437+00:00",
+      "verdict_at": "2026-12-02T17:42:06.504306+00:00",
+      "pool_created_at": "2026-12-02T17:41:01+00:00",
+      "reserve_in_usd": 4269.1067,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
+    }
+  ]
+}

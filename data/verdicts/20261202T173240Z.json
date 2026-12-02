@@ -1,0 +1,1188 @@
+{
+  "run_at": "2026-12-02T17:32:40.132958+00:00",
+  "count": 40,
+  "verdicts": [
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 96.92,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.85,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "11,097 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 8,936 : 8,528 (24h)",
+        "Volume per trader $562 \u2014 inside the organic band",
+        "Liquidity $473,043 \u2014 exits are feasible",
+        "Price +33.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 112.3 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 473042.8757,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 96.68,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.15,
+        "liquidity": 98.67,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "12,914 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,389 : 8,727 (24h)",
+        "Volume per trader $342 \u2014 inside the organic band",
+        "Liquidity $212,006 \u2014 exits are feasible",
+        "Price +33.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 59.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 212005.8829,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "base_token_address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "name": "USELESS / SOL",
+      "score": 95.92,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.84,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,997 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $755 \u2014 inside the organic band",
+        "Liquidity $2,774,008 \u2014 exits are feasible",
+        "Price +5.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 215.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,676 : 1,466 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-05-01T00:03:14+00:00",
+      "reserve_in_usd": 2774007.655,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "base_token_address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "name": "JOB / SOL",
+      "score": 94.83,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.82,
+        "liquidity": 99.75,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "997 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 776 : 766 (24h)",
+        "Volume per trader $2,090 \u2014 inside the organic band",
+        "Liquidity $242,445 \u2014 exits are feasible",
+        "Price +34.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 35.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-10-27T19:13:28+00:00",
+      "reserve_in_usd": 242445.0916,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "base_token_address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "name": "CATE / SOL",
+      "score": 93.72,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 96.24,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "3,457 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,525 : 1,941 (24h)",
+        "Volume per trader $536 \u2014 inside the organic band",
+        "Liquidity $1,439,357 \u2014 exits are feasible",
+        "Price +12.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 129.0 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-07-26T16:32:43+00:00",
+      "reserve_in_usd": 1439356.9968,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "base_token_address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "name": "ANSEM / SOL",
+      "score": 92.74,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.0,
+        "liquidity": 100.0,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "1,240 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $657 \u2014 inside the organic band",
+        "Liquidity $783,136 \u2014 exits are feasible",
+        "Price +12.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 168.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 865 : 734 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-06-16T21:05:48+00:00",
+      "reserve_in_usd": 783136.2546,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "name": "CLAUDIA / SOL",
+      "score": 91.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.41,
+        "liquidity": 100.0,
+        "momentum_sanity": 72.8
+      },
+      "bull_reasons": [
+        "14,122 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 11,061 : 10,038 (24h)",
+        "Volume per trader $817 \u2014 inside the organic band",
+        "Liquidity $595,570 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-10-07T01:44:30+00:00",
+      "reserve_in_usd": 595570.21,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "GDRdRmUXbLmNsgvTpfwCqBcgTyMjP8h3j7hTtqJpeUKt",
+      "base_token_address": "AS9xhck8Ezd5Hg6jAS6zQtqXoHgSGEEXGXtSnKk6vr8f",
+      "name": "IDOLS / SOL",
+      "score": 91.67,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.37,
+        "liquidity": 81.61,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "237 unique traders in 24h",
+        "Buyers lead sellers 228 : 66 (24h)",
+        "Volume per trader $54 \u2014 inside the organic band",
+        "Price +48.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:31:03+00:00",
+      "reserve_in_usd": 25409.4151,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "name": "SI / NVDAx",
+      "score": 90.39,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.38,
+        "liquidity": 100.0,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "1,572 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 988 : 802 (24h)",
+        "Volume per trader $791 \u2014 inside the organic band",
+        "Liquidity $463,481 \u2014 exits are feasible",
+        "Price +4.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 72.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-09-21T15:45:01+00:00",
+      "reserve_in_usd": 463480.7504,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk / SOL",
+      "score": 89.58,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.92,
+        "liquidity": 98.86,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "8,663 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,882 : 6,530 (24h)",
+        "Volume per trader $236 \u2014 inside the organic band",
+        "Liquidity $217,106 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 215.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-05-01T00:00:04+00:00",
+      "reserve_in_usd": 217106.3221,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "name": "TRUMP / USDC",
+      "score": 88.8,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.19,
+        "liquidity": 100.0,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "1,227 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 935 : 900 (24h)",
+        "Volume per trader $3,197 \u2014 inside the organic band",
+        "Liquidity $3,565,932 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 683.4 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2025-01-18T06:53:58+00:00",
+      "reserve_in_usd": 3565932.3014,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk / USDC",
+      "score": 88.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.09,
+        "liquidity": 98.32,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "5,568 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,660 : 4,352 (24h)",
+        "Volume per trader $489 \u2014 inside the organic band",
+        "Liquidity $202,846 \u2014 exits are feasible",
+        "Activity present in 5/6 windows \u2014 not a single burst",
+        "Pool has survived 215.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-05-01T01:08:20+00:00",
+      "reserve_in_usd": 202845.5495,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "6Zr2cqjiC3J5kN7j1ZUx3Wxm3on71nABxnZwHma73A4L",
+      "base_token_address": "C1yvcU7RiZKXocmF6m27rNfADrVhxajrJYkhbumnpump",
+      "name": "IDOLS / SOL",
+      "score": 86.64,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.52,
+        "liquidity": 76.27,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "275 unique traders in 24h",
+        "Buyers lead sellers 192 : 126 (24h)",
+        "Volume per trader $81 \u2014 inside the organic band",
+        "Price +27.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:55+00:00",
+      "reserve_in_usd": 13096.1772,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "base_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "name": "BRK.Bx / SOL",
+      "score": 85.63,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.86,
+        "liquidity": 88.34,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "15,184 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $774 \u2014 inside the organic band",
+        "Liquidity $58,721 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 86.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 12,236 : 10,716 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-09-06T19:13:57+00:00",
+      "reserve_in_usd": 58720.8811,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "base_token_address": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+      "name": "DELIA / SOL",
+      "score": 85.06,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.62,
+        "liquidity": 81.83,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "2,098 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,778 : 1,584 (24h)",
+        "Volume per trader $300 \u2014 inside the organic band",
+        "Price +45.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-11-30T16:08:00+00:00",
+      "reserve_in_usd": 26127.0662,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "base_token_address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "name": "mihao / SOL",
+      "score": 84.99,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.27,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "2,594 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,802 : 1,513 (24h)",
+        "Volume per trader $330 \u2014 inside the organic band",
+        "Liquidity $277,473 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 38.0 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-10-25T16:43:15+00:00",
+      "reserve_in_usd": 277473.162,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "base_token_address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "name": "INFINITE / SOL",
+      "score": 80.63,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.81,
+        "liquidity": 84.09,
+        "momentum_sanity": 50.0
+      },
+      "bull_reasons": [
+        "4,391 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $161 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,263 : 2,598 (24h) \u2014 exit pressure",
+        "Price -64% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-11-30T14:04:26+00:00",
+      "reserve_in_usd": 34591.8676,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "2LKA4mjNAb9G366jestji16tWbt188dXEtHpeMbSGupa",
+      "base_token_address": "FUhDxF7CCmByeH2SBMPbCJ37Pmx9hB4XYd8CUc1xBLTB",
+      "name": "TEST / SOL",
+      "score": 79.6,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.85,
+        "liquidity": 60.58,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 3 : 0 (24h)",
+        "Volume per trader $71 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,860 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:49+00:00",
+      "reserve_in_usd": 1860.2494,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "7Rk1rW7MrP7B4gJYj49CWe2vdJfiVXFzc3cV8jDky9in",
+      "base_token_address": "HU4bHU1szxfX6V5D43kV3XGfTCA826MxdPdUxyRBpump",
+      "name": "MM / SOL",
+      "score": 79.0,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 79.45,
+        "liquidity": 64.26,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 6 : 1 (24h)",
+        "Volume per trader $163 \u2014 inside the organic band",
+        "Price +48.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,941 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:50+00:00",
+      "reserve_in_usd": 2940.6681,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "base_token_address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+      "name": "BUFFETT / BRK.Bx",
+      "score": 77.16,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.47,
+        "liquidity": 80.02,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "11,590 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,102 : 9,122 (24h)",
+        "Volume per trader $520 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price -51% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-01T23:06:18+00:00",
+      "reserve_in_usd": 20852.8253,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 76.76,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.55,
+        "liquidity": 93.94,
+        "momentum_sanity": 54.0
+      },
+      "bull_reasons": [
+        "18,198 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,729 : 12,878 (24h)",
+        "Volume per trader $437 \u2014 inside the organic band",
+        "Liquidity $117,664 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +3,910% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 117663.8612,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "CkZuhrZP5PiP11wv2ddy4DyU493BE254UNvdMPK5ypYP",
+      "base_token_address": "HwgxL1dkvxMAMtcFumjETZsPhF8NsPhsMtPkzGxzpump",
+      "name": "VeilPad / SOL",
+      "score": 76.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 76.43,
+        "liquidity": 61.35,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 29 : 18 (24h)",
+        "Volume per trader $70 \u2014 inside the organic band",
+        "Price +8.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 29 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,048 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:52+00:00",
+      "reserve_in_usd": 2048.3709,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "base_token_address": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "name": "CatBoy / SOL",
+      "score": 76.16,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 93.35,
+        "momentum_sanity": 40.8
+      },
+      "bull_reasons": [
+        "12,438 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 12,402 : 5,556 (24h)",
+        "Volume per trader $152 \u2014 inside the organic band",
+        "Liquidity $109,394 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +2,185% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T00:18:02+00:00",
+      "reserve_in_usd": 109393.9962,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "AfcCb9G8gfYAc4kR6K3fTBtrJUFhC6tZhShp6BURc6zT",
+      "base_token_address": "5stbXaPsiNqC3wKFKfn5V7iPBnnuvCFAYYQM34GJAhdw",
+      "name": "GEMINI / SOL",
+      "score": 75.41,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 69.82,
+        "liquidity": 68.33,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "92 unique traders in 24h",
+        "Buyers lead sellers 84 : 37 (24h)",
+        "Price +25.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Volume per trader only $3.49 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $4,880 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:50+00:00",
+      "reserve_in_usd": 4880.2425,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "base_token_address": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+      "name": "BUFFETTCOIN / SOL",
+      "score": 73.49,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.34,
+        "liquidity": 73.86,
+        "momentum_sanity": 20.8
+      },
+      "bull_reasons": [
+        "9,116 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 8,470 : 7,734 (24h)",
+        "Volume per trader $502 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price -50% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-01T23:02:30+00:00",
+      "reserve_in_usd": 9704.6488,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "3kY1hvj4Ya3DEjAx3pTZAtSRb9y6hjEsT1qjWAAtNmWA",
+      "base_token_address": "EBRTkhnoi1exDSNy8zDXijvwEw9D6UEhYViFX7tFpump",
+      "name": "GROKLET / SPCX",
+      "score": 68.94,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 75.81,
+        "liquidity": 66.11,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 11 (24h)",
+        "Volume per trader $162 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $3,703 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:31:06+00:00",
+      "reserve_in_usd": 3702.8402,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "base_token_address": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "name": "Jellykit / SOL",
+      "score": 68.66,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 94.88,
+        "liquidity": 88.07,
+        "momentum_sanity": 24.0
+      },
+      "bull_reasons": [
+        "11,151 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,393 : 8,170 (24h)",
+        "Volume per trader $387 \u2014 inside the organic band",
+        "Liquidity $56,752 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +1,488% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T07:46:35+00:00",
+      "reserve_in_usd": 56752.1954,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "8MKwDmTbUpK16a1h6rjLSqQzeK2CJWUXooULrpPZ2oPz",
+      "base_token_address": "HsPUZmjr1VydjSd9yY53CKzNwvbVXHTgPS8tmmF6pump",
+      "name": "Maker / SPCX",
+      "score": 60.36,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 60.63,
+        "liquidity": 62.8,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $74 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,453 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:50+00:00",
+      "reserve_in_usd": 2453.0723,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "2CNaP8wmAnwe7NmJ2B34TnmGeppJrQEX3LgzsBWm6ZFa",
+      "base_token_address": "BMjjuwsihHnF9zZ2tmGSVNtJAJXnMqo5dzonSPpapump",
+      "name": "$LITTER / SOL",
+      "score": 57.49,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 79.2,
+        "liquidity": 59.62,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 1 : 0 (24h)",
+        "Volume per trader $65 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,651 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:54+00:00",
+      "reserve_in_usd": 1651.4947,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "BMgsbJUgpUHZbasWYBFhgxRLc1MkovmCyzcu81YmoBsM",
+      "base_token_address": "G3npHZt1prcK4PdYSJJx76TGyx9hxXwtLPKA9S2SpkHw",
+      "name": "FRED / SOL",
+      "score": 57.37,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 65.45,
+        "liquidity": 60.83,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $104 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,920 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:50+00:00",
+      "reserve_in_usd": 1920.0806,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "D2CWQ81kQRsHqQ7tfYwPC2YuS8krBZLkvMCdVfypKDQp",
+      "base_token_address": "4gfmaQxGARx3zESqd8y9gXC9fR5omWBBLT4nEBLD9bnx",
+      "name": "ishoespeed / SOL",
+      "score": 55.34,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 64.55,
+        "liquidity": 10.22,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 9 : 2 (24h)",
+        "Price +7.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 11 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.15 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $3 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:31:00+00:00",
+      "reserve_in_usd": 2.5602,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "GtK18EM48NrcUJYcUYoMaccgRj2jasSexJf6S6B2EkAd",
+      "base_token_address": "6egS2cmkpEJERhRy77Kttm1hgZHg2sNTpXNHbbokpump",
+      "name": "Ncoin / SOL",
+      "score": 53.52,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 71.34,
+        "liquidity": 59.51,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 2 : 0 (24h)",
+        "Price +1.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,630 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:31:04+00:00",
+      "reserve_in_usd": 1629.9971,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "DHzTbXjNspjM15mHj8XtxyncbwxxUbLh31moPbGh4U2x",
+      "base_token_address": "5ts8eZkgz77LX5GQ5KBvNESRZJgh9RPvWcsCnwTDpump",
+      "name": "ISHOESPEED / SOL",
+      "score": 48.68,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 69.35,
+        "liquidity": 46.67,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $46 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $329 \u2014 any real position moves the price",
+        "Price -80% in 24h \u2014 demand is not holding the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:31:05+00:00",
+      "reserve_in_usd": 329.4575,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "7mbCQ1zYRULQP7x2BnsjxDVec9WoKPv3VpoTnRzXSf7Q",
+      "base_token_address": "fT47KWwyhTggsu75d6Y9ZiUgEPiCoFR1DW9qKhVpump",
+      "name": "ch / SOL",
+      "score": 48.24,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 59.11,
+        "liquidity": 62.27,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $79 \u2014 inside the organic band",
+        "Price +39.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,297 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:56+00:00",
+      "reserve_in_usd": 2297.393,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "32Bs2pkFJWhSiKFEhNYHQqvs9ZSNKenHwq3YSaxWQULQ",
+      "base_token_address": "7DMJ6YWSs4Snyx2roAxH72zaPaEeoDg9nTfo8aA4pump",
+      "name": "PUMP / SOL",
+      "score": 46.74,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 66.52,
+        "liquidity": 63.59,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 2 : 1 (24h)",
+        "Volume per trader $121 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,705 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:56+00:00",
+      "reserve_in_usd": 2705.3244,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "Daj3ZaJX8wQvsJXnNb5ay5QR1P52GxYcyFr9txFvXwgS",
+      "base_token_address": "CjX5mvua6BFxKq1Pmuvt7W6UtAX5xLZ1YXkvNQLHpump",
+      "name": "CAINE / SOL",
+      "score": 46.6,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 59.21,
+        "liquidity": 56.65,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 4 : 2 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,142 \u2014 any real position moves the price",
+        "Price -84% in 24h \u2014 demand is not holding the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:54+00:00",
+      "reserve_in_usd": 1141.7176,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "GgVXhPn3DVTagiekZVQQ4LAQVWG7fyL1DbBidXJq4nTd",
+      "base_token_address": "Ckar11eqsY3coYR6aLeFzZubktFE68WLpfxerCGpump",
+      "name": "pdf / SOL",
+      "score": 41.95,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 60.63,
+        "liquidity": 67.44,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $297 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $4,366 \u2014 any real position moves the price",
+        "Price already +189% in 24h \u2014 late entries chase the top",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:51+00:00",
+      "reserve_in_usd": 4365.942,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "EowFL2BJNMghwor21LnP5LabMs82QLC1qbfJB9mLJByf",
+      "base_token_address": "7c4WBiFHV3B3gRqYNRL8pGCE9VnPcjX9ujczqGpr3fNC",
+      "name": "IDOLS / SOL",
+      "score": 6.6,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 63.2,
+        "liquidity": 0.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 1 : 0 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.01 \u2014 dust-sized trades, no real size behind demand",
+        "Reserve is $0 \u2014 no exit liquidity",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: NO_LIQUIDITY",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "NO_LIQUIDITY",
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:31:28+00:00",
+      "reserve_in_usd": 0.0,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "7GUZ3v3t2LShRah7E73Vobjf6p4NxY72mXvqUgsJbpv2",
+      "base_token_address": "4gfmaQxGARx3zESqd8y9gXC9fR5omWBBLT4nEBLD9bnx",
+      "name": "ishoespeed / SOL",
+      "score": 6.6,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 63.2,
+        "liquidity": 0.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 1 : 0 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.04 \u2014 dust-sized trades, no real size behind demand",
+        "Reserve is $0 \u2014 no exit liquidity",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: NO_LIQUIDITY",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "NO_LIQUIDITY",
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:31:00+00:00",
+      "reserve_in_usd": 0.0,
+      "age_status": "fresh"
+    },
+    {
+      "pool_address": "DRuVeJj1LnPx5DHZfu7Zje6joiE6jPL6VmkfZ8JBf2B1",
+      "base_token_address": "AS9xhck8Ezd5Hg6jAS6zQtqXoHgSGEEXGXtSnKk6vr8f",
+      "name": "IDOLS / SOL",
+      "score": 6.6,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 63.2,
+        "liquidity": 0.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 1 : 0 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.04 \u2014 dust-sized trades, no real size behind demand",
+        "Reserve is $0 \u2014 no exit liquidity",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: NO_LIQUIDITY",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "NO_LIQUIDITY",
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:45+00:00",
+      "reserve_in_usd": 0.0,
+      "age_status": "fresh"
+    }
+  ]
+}

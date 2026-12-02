@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+    "base_token_address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+    "name": "BUFFETT / BRK.Bx",
+    "score": 80.34,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 94.46,
+      "liquidity": 79.98,
+      "momentum_sanity": 45.6
+    },
+    "bull_reasons": [
+      "11,598 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 10,110 : 9,131 (24h)",
+      "Volume per trader $519 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-02T17:49:27.068200+00:00",
+    "verdict_at": "2026-12-02T17:49:38.541195+00:00",
+    "pool_created_at": "2026-12-01T23:06:18+00:00",
+    "reserve_in_usd": 20754.6188,
+    "age_status": "fresh"
+  }
+}

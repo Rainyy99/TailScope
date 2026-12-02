@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailScope — Living verdicts for the Solana long tail</title>
+<meta name="description" content="TailScope scores real vs fake demand on Solana long-tail pools, argues every verdict from both sides, and publishes the verdicts as a free API.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">TailScope</span>
+    </a>
+    <nav class="header-nav" aria-label="Sections">
+      <a href="#/">Verdicts</a>
+      <a href="#how">How it works</a>
+      <a href="#track">Track record</a>
+      <a href="#autopsy">Autopsy</a>
+      <a href="#api">Verdict API</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ SCREENER VIEW ============ -->
+  <section id="view-screener">
+    <div class="hero">
+      <h1>Verdicts are alive.</h1>
+      <p class="pitch">TailScope doesn&rsquo;t just score the long tail &mdash; it trades its own
+      verdicts, in the open, and sells the verdicts to other agents.</p>
+      <p class="hero-sub">Every verdict below is born argued from both sides, decays as reality
+      changes, and when it dies we publish the autopsy. Scores are computed from live
+      CoinGecko&nbsp;/&nbsp;GeckoTerminal data on Solana pools &mdash; demand proof, not hype.</p>
+      <p class="freshness" id="freshness-line">Loading the latest snapshot&hellip;</p>
+    </div>
+
+    <div class="controls" role="group" aria-label="Verdict filters">
+      <div class="filter-group" id="label-filters" role="group" aria-label="Filter by label"></div>
+      <label class="sort-label" for="sort-select">Sort
+        <select id="sort-select">
+          <option value="score-desc" selected>Score, high to low</option>
+          <option value="score-asc">Score, low to high</option>
+          <option value="name-asc">Name, A to Z</option>
+          <option value="newest">Newest pool first</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="screener-status" class="status-box" hidden></div>
+    <div id="verdict-grid" class="verdict-grid" aria-live="polite"></div>
+  </section>
+
+  <!-- ============ DETAIL VIEW ============ -->
+  <section id="view-detail" hidden>
+    <p class="back-line"><a href="#/">&larr; All verdicts</a></p>
+    <div id="detail-status" class="status-box" hidden></div>
+    <div id="detail-body"></div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section id="how" class="band">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>
+        <span class="step-num">1</span>
+        <h3>Pipeline</h3>
+        <p>New and trending Solana pools are pulled from the CoinGecko / GeckoTerminal
+        public API &mdash; unique traders, buyers vs sellers, volume per window, liquidity,
+        price action.</p>
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <h3>Verdict</h3>
+        <p>A scoring engine weighs demand proof against the strongest bear case from the
+        same inputs. The verdict is two-sided from birth, then decays &mdash; fresh, aging,
+        stale, dead &mdash; until fresh data re-earns it.</p>
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <h3>Agent</h3>
+        <p>An execution agent trades the verdicts on paper at live pool prices and
+        publishes its full track record below &mdash; every open, every close, every
+        outcome &mdash; so verdicts are proven by outcomes. It never holds user keys
+        and signs nothing: real execution is a Jupiter deep-link the user signs in
+        their own wallet.</p>
+      </li>
+      <li>
+        <span class="step-num">4</span>
+        <h3>API</h3>
+        <p>Every verdict is published as open JSON that other agents can consume &mdash;
+        judgment-as-a-service for the agent economy. Free during judging; a paid tier is
+        roadmap only.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ TRACK RECORD ============ -->
+  <section id="track" class="band">
+    <h2>Agent track record</h2>
+    <p class="band-lede">The agent trades its own verdicts <strong>on paper</strong> at live
+    pool prices: it opens a $100 paper position when a verdict is STRONG with zero red
+    flags, and closes when the verdict decays, a red flag appears, or price hits
+    +50% / &minus;30%. Every action is recorded in an append-only ledger and published
+    in full &mdash; the numbers below are derived from that ledger, so anyone can
+    re-check them. Paper only: the agent holds no keys and signs nothing. Real
+    execution is a Jupiter deep-link on each pool&rsquo;s page, signed by the user in
+    their own wallet.</p>
+    <div id="track-status" class="status-box" hidden></div>
+    <div id="track-body"></div>
+  </section>
+
+  <!-- ============ AUTOPSY ============ -->
+  <section id="autopsy" class="band">
+    <h2>Autopsy feed</h2>
+    <p class="band-lede">When a pool behind a verdict rugs, drains or collapses, the verdict
+    does not quietly disappear &mdash; it moves here, with what the signals said at the time:
+    the bull evidence <em>and</em> the bear case from its strongest verdict, how it died, and
+    what the agent did with it. A pool is listed only when its own stored history shows the
+    collapse &mdash; a pool that merely rotated out of the new/trending feeds is unknown, not
+    dead, and is never listed here. A verdict vetoed by red flags that later proved right is
+    recorded as a <strong>save</strong>.</p>
+    <div id="autopsy-status" class="status-box" hidden></div>
+    <div id="autopsy-body"></div>
+  </section>
+
+  <!-- ============ API ============ -->
+  <section id="api" class="band">
+    <h2>The Verdict API</h2>
+    <p class="band-lede">The screener is one window. The product is the verdict itself &mdash;
+    a two-sided demand judgment (bull evidence <em>and</em> the strongest bear case) that
+    machines can buy. All endpoints below are live static JSON on this site, free and open
+    during judging. No API key, no wallet, no payment. A paid tier via x402/USDC
+    micropayments is roadmap only and is <strong>not</strong> implemented.</p>
+    <div class="endpoint-table-wrap">
+      <table class="endpoint-table">
+        <thead><tr><th>Endpoint</th><th>Contents</th></tr></thead>
+        <tbody>
+          <tr><td><code>api/index.json</code></td><td>All current verdicts from the latest snapshot, best score first</td></tr>
+          <tr><td><code>api/verdicts/&lt;pool_address&gt;.json</code></td><td>The current verdict for one pool, as an <code>{ok, kind, verdict}</code> envelope</td></tr>
+          <tr><td><code>api/history/&lt;pool_address&gt;.json</code></td><td>Every verdict ever issued for that pool, oldest first &mdash; the living-verdict timeline</td></tr>
+          <tr><td><code>api/agent.json</code></td><td>The paper-trading agent&rsquo;s public track record: summary stats, open/closed positions with P&amp;L, and the full action ledger</td></tr>
+          <tr><td><code>api/autopsy.json</code></td><td>The autopsy feed: verdicts whose pools collapsed on evidence, with the peak verdict&rsquo;s bull/bear record, the death trigger, and the agent&rsquo;s outcome</td></tr>
+          <tr><td><code>api/api.json</code></td><td>API metadata, generation time, endpoint map</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="band-note">Each verdict carries a Demand Score (0&ndash;100), a label
+    (STRONG / WATCH / WEAK / AVOID / INSUFFICIENT_DATA), sub-scores for demand proof,
+    liquidity and momentum sanity, bull reasons, bear points, explicit red flags, and an
+    <code>age_status</code> &mdash; check it before acting, because verdicts decay and must be
+    re-earned from fresh data. Full field reference:
+    <a href="api/README.md">api/README.md</a>.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>TailScope &mdash; living verdicts for the Solana long tail. Data: CoinGecko /
+    GeckoTerminal public API. Paper trading only; nothing here is financial advice.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

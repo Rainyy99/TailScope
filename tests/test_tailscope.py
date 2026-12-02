@@ -1,0 +1,252 @@
+"""Unit 1 tests: fetch parsing, failure paths, scoring, decay.
+
+Fixtures are REAL GeckoTerminal responses captured live on 2026-12-02
+(tests/fixtures/).  Run: python3 -m unittest discover -s tests -v
+"""
+
+import io
+import json
+import sys
+import unittest
+import urllib.error
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from tailscope import fetch as fetch_mod
+from tailscope.models import PoolSnapshot
+from tailscope.scoring import decay_status, refresh_decay, score_pool, score_pools
+
+FIXTURES = Path(__file__).resolve().parent / "fixtures"
+NOW = datetime(2026, 12, 2, 18, 0, 0, tzinfo=timezone.utc)
+
+
+def load_fixture(name):
+    return json.loads((FIXTURES / name).read_text(encoding="utf-8"))
+
+
+def make_pool(**overrides):
+    """A synthetic raw API pool; override any attribute/window field."""
+    attrs = {
+        "address": "PoolAddr1111111111111111111111111111111111",
+        "name": "TEST / SOL",
+        "pool_created_at": "2026-12-01T18:00:00Z",
+        "reserve_in_usd": "20000.0",
+        "fdv_usd": "100000.0",
+        "base_token_price_usd": "0.001",
+        "price_change_percentage": {"m5": "0.5", "m15": "1", "m30": "2",
+                                    "h1": "3", "h6": "8", "h24": "20"},
+        "transactions": {},
+        "volume_usd": {},
+    }
+    win = {"buys": 10, "sells": 8, "buyers": 9, "sellers": 7, "unique_traders": 15}
+    for w in ("m5", "m15", "m30", "h1", "h6", "h24"):
+        attrs["transactions"][w] = dict(win)
+        attrs["volume_usd"][w] = "3000.0"
+    attrs["transactions"]["h24"] = {"buys": 900, "sells": 700, "buyers": 500,
+                                    "sellers": 420, "unique_traders": 800}
+    attrs["volume_usd"]["h24"] = "240000.0"
+    attrs.update(overrides)
+    return {"id": "solana_x", "type": "pool", "attributes": attrs,
+            "relationships": {
+                "base_token": {"data": {"id": "solana_TokenAddr", "type": "token"}},
+                "quote_token": {"data": {"id": "solana_So11111111111111111111111111111111111111112", "type": "token"}},
+                "dex": {"data": {"id": "pumpswap", "type": "dex"}}}}
+
+
+def snap_of(pool, fetched_at=NOW):
+    return PoolSnapshot.from_api_pool(pool, fetched_at)
+
+
+class TestFixtureParsing(unittest.TestCase):
+    def test_trending_fixture_parses(self):
+        snaps = fetch_mod.pools_from_payload(load_fixture("trending_pools.json"), NOW, "test")
+        self.assertEqual(len(snaps), 20)
+        for s in snaps:
+            self.assertTrue(s.pool_address)
+            self.assertIn("h24", s.windows)
+            self.assertGreaterEqual(s.windows["h24"].unique_traders, 0)
+
+    def test_new_pools_fixture_parses(self):
+        snaps = fetch_mod.pools_from_payload(load_fixture("new_pools.json"), NOW, "test")
+        self.assertEqual(len(snaps), 20)
+
+    def test_empty_pool_list_is_valid(self):
+        self.assertEqual(fetch_mod.pools_from_payload({"data": []}, NOW, "test"), [])
+
+    def test_missing_data_field_raises(self):
+        with self.assertRaises(fetch_mod.FetchError):
+            fetch_mod.pools_from_payload({"nope": 1}, NOW, "test")
+
+    def test_garbage_numbers_do_not_crash(self):
+        pool = make_pool(reserve_in_usd="not-a-number", fdv_usd=None)
+        s = snap_of(pool)
+        self.assertIsNone(s.reserve_in_usd)
+        v = score_pool(s, now=NOW)
+        self.assertIn("UNKNOWN_LIQUIDITY", v.red_flags)
+
+
+class TestEdgeCases(unittest.TestCase):
+    def test_none_reserve(self):
+        pool = make_pool(reserve_in_usd=None)
+        v = score_pool(snap_of(pool), now=NOW)
+        self.assertEqual(v.sub_scores["liquidity"], 30.0)  # unknown, not zero
+        self.assertIn("UNKNOWN_LIQUIDITY", v.red_flags)
+        self.assertIsNone(v.reserve_in_usd)
+
+    def test_zero_reserve_flagged(self):
+        pool = make_pool(reserve_in_usd="0.0")
+        v = score_pool(snap_of(pool), now=NOW)
+        self.assertEqual(v.sub_scores["liquidity"], 0.0)
+        self.assertIn("NO_LIQUIDITY", v.red_flags)
+
+    def test_zero_unique_traders_no_div_zero(self):
+        pool = make_pool()
+        pool["attributes"]["transactions"]["h24"] = {
+            "buys": 0, "sells": 0, "buyers": 0, "sellers": 0, "unique_traders": 0}
+        pool["attributes"]["volume_usd"]["h24"] = "0"
+        v = score_pool(snap_of(pool), now=NOW)
+        self.assertEqual(v.label, "INSUFFICIENT_DATA")
+        self.assertEqual(v.score, 0.0)
+
+    def test_volume_with_zero_traders_no_div_zero(self):
+        pool = make_pool()
+        pool["attributes"]["transactions"]["h24"] = {
+            "buys": 5, "sells": 5, "buyers": 0, "sellers": 0, "unique_traders": 0}
+        pool["attributes"]["volume_usd"]["h24"] = "100000"
+        v = score_pool(snap_of(pool), now=NOW)  # must not raise
+        self.assertTrue(0.0 <= v.score <= 100.0)
+
+    def test_wash_signature_flag(self):
+        pool = make_pool()
+        pool["attributes"]["transactions"]["h24"] = {
+            "buys": 40, "sells": 30, "buyers": 20, "sellers": 15, "unique_traders": 30}
+        pool["attributes"]["volume_usd"]["h24"] = "900000"
+        v = score_pool(snap_of(pool), now=NOW)
+        self.assertIn("WASH_SIGNATURE", v.red_flags)
+
+    def test_sell_pressure_flag(self):
+        pool = make_pool()
+        pool["attributes"]["transactions"]["h24"] = {
+            "buys": 50, "sells": 300, "buyers": 40, "sellers": 120, "unique_traders": 150}
+        v = score_pool(snap_of(pool), now=NOW)
+        self.assertIn("SELL_PRESSURE", v.red_flags)
+
+    def test_every_verdict_is_two_sided(self):
+        for name in ("trending_pools.json", "new_pools.json"):
+            snaps = fetch_mod.pools_from_payload(load_fixture(name), NOW, "test")
+            for v in score_pools(snaps, now=NOW):
+                self.assertTrue(v.bull_reasons, v)
+                self.assertTrue(v.bear_points, v)
+
+    def test_missing_transactions_block(self):
+        pool = make_pool()
+        pool["attributes"]["transactions"] = None
+        pool["attributes"]["volume_usd"] = None
+        v = score_pool(snap_of(pool), now=NOW)  # must not raise
+        self.assertEqual(v.label, "INSUFFICIENT_DATA")
+
+
+class TestDeterminism(unittest.TestCase):
+    def test_fixture_scoring_deterministic(self):
+        payload = load_fixture("trending_pools.json")
+        snaps = fetch_mod.pools_from_payload(payload, NOW, "test")
+        first = [(v.pool_address, v.score, v.label, v.sub_scores)
+                 for v in score_pools(snaps, now=NOW)]
+        second = [(v.pool_address, v.score, v.label, v.sub_scores)
+                  for v in score_pools(snaps, now=NOW)]
+        self.assertEqual(first, second)
+
+    def test_scores_within_bounds(self):
+        for name in ("trending_pools.json", "new_pools.json"):
+            snaps = fetch_mod.pools_from_payload(load_fixture(name), NOW, "test")
+            for v in score_pools(snaps, now=NOW):
+                self.assertTrue(0.0 <= v.score <= 100.0, v)
+                for sub in v.sub_scores.values():
+                    self.assertTrue(0.0 <= sub <= 100.0, v)
+
+
+class TestDecay(unittest.TestCase):
+    def test_transitions(self):
+        t0 = NOW
+        self.assertEqual(decay_status(t0, t0 + timedelta(minutes=5)), "fresh")
+        self.assertEqual(decay_status(t0, t0 + timedelta(minutes=15)), "aging")
+        self.assertEqual(decay_status(t0, t0 + timedelta(hours=1, minutes=59)), "aging")
+        self.assertEqual(decay_status(t0, t0 + timedelta(hours=2)), "stale")
+        self.assertEqual(decay_status(t0, t0 + timedelta(hours=11, minutes=59)), "stale")
+        self.assertEqual(decay_status(t0, t0 + timedelta(hours=12)), "dead")
+        self.assertEqual(decay_status(t0, t0 + timedelta(days=3)), "dead")
+
+    def test_refresh_decay_on_verdict(self):
+        v = score_pool(snap_of(make_pool()), now=NOW)
+        self.assertEqual(v.age_status, "fresh")
+        later = refresh_decay(v, NOW + timedelta(hours=13))
+        self.assertEqual(later.age_status, "dead")
+        self.assertEqual(v.age_status, "fresh")  # original not mutated
+
+
+class FakeResponse:
+    def __init__(self, body):
+        self._body = body.encode()
+    def read(self):
+        return self._body
+    def __enter__(self):
+        return self
+    def __exit__(self, *a):
+        return False
+
+
+class TestFetchFailures(unittest.TestCase):
+    def test_429_retries_then_succeeds(self):
+        err = urllib.error.HTTPError("u", 429, "rate", {"Retry-After": "0"}, None)
+        calls = {"n": 0}
+        def opener(req, timeout=None):
+            calls["n"] += 1
+            if calls["n"] == 1:
+                raise err
+            return FakeResponse('{"data": []}')
+        with mock.patch("urllib.request.urlopen", side_effect=opener):
+            out = fetch_mod.fetch_json("https://example.invalid/x",
+                                       sleep=lambda s: None)
+        self.assertEqual(out, {"data": []})
+        self.assertEqual(calls["n"], 2)
+
+    def test_429_exhaustion_raises_clear_error(self):
+        err = urllib.error.HTTPError("u", 429, "rate", {}, None)
+        with mock.patch("urllib.request.urlopen", side_effect=err):
+            with self.assertRaises(fetch_mod.FetchError) as ctx:
+                fetch_mod.fetch_json("https://example.invalid/x", max_retries=2,
+                                     sleep=lambda s: None)
+        self.assertIn("429", str(ctx.exception))
+
+    def test_network_error_raises_fetch_error(self):
+        with mock.patch("urllib.request.urlopen",
+                        side_effect=urllib.error.URLError("boom")):
+            with self.assertRaises(fetch_mod.FetchError):
+                fetch_mod.fetch_json("https://example.invalid/x", max_retries=1,
+                                     sleep=lambda s: None)
+
+    def test_404_not_retried(self):
+        err = urllib.error.HTTPError("u", 404, "nf", {}, None)
+        calls = {"n": 0}
+        def opener(req, timeout=None):
+            calls["n"] += 1
+            raise err
+        with mock.patch("urllib.request.urlopen", side_effect=opener):
+            with self.assertRaises(fetch_mod.FetchError):
+                fetch_mod.fetch_json("https://example.invalid/x",
+                                     sleep=lambda s: None)
+        self.assertEqual(calls["n"], 1)
+
+    def test_malformed_json_raises(self):
+        with mock.patch("urllib.request.urlopen",
+                        return_value=FakeResponse("not json{")):
+            with self.assertRaises(fetch_mod.FetchError):
+                fetch_mod.fetch_json("https://example.invalid/x",
+                                     sleep=lambda s: None)
+
+
+if __name__ == "__main__":
+    unittest.main()

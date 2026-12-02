@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "pool_address": "CkZuhrZP5PiP11wv2ddy4DyU493BE254UNvdMPK5ypYP",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "CkZuhrZP5PiP11wv2ddy4DyU493BE254UNvdMPK5ypYP",
+      "base_token_address": "HwgxL1dkvxMAMtcFumjETZsPhF8NsPhsMtPkzGxzpump",
+      "name": "VeilPad / SOL",
+      "score": 76.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 76.43,
+        "liquidity": 61.35,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 29 : 18 (24h)",
+        "Volume per trader $70 \u2014 inside the organic band",
+        "Price +8.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 29 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,048 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:31:35.506582+00:00",
+      "verdict_at": "2026-12-02T17:31:58.631847+00:00",
+      "pool_created_at": "2026-12-02T17:30:52+00:00",
+      "reserve_in_usd": 2048.3709,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
+    },
+    {
+      "pool_address": "CkZuhrZP5PiP11wv2ddy4DyU493BE254UNvdMPK5ypYP",
+      "base_token_address": "HwgxL1dkvxMAMtcFumjETZsPhF8NsPhsMtPkzGxzpump",
+      "name": "VeilPad / SOL",
+      "score": 76.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 76.43,
+        "liquidity": 61.35,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 29 : 18 (24h)",
+        "Volume per trader $70 \u2014 inside the organic band",
+        "Price +8.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 29 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,048 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:20.649114+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-12-02T17:30:52+00:00",
+      "reserve_in_usd": 2048.3709,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "FHz6x75iMDC45CSuau6MY18wmyUvi7qwsbiFCKFD6Gsk",
+    "base_token_address": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
+    "name": "HEYCLAUDIA / SOL",
+    "score": 57.85,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 78.34,
+      "liquidity": 64.27,
+      "momentum_sanity": 72.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 16 : 6 (24h)",
+      "Volume per trader $255 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 16 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $2,945 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window",
+      "RED FLAG: INFANT_PUMP"
+    ],
+    "red_flags": [
+      "INFANT_PUMP"
+    ],
+    "data_timestamp": "2026-12-02T17:49:20.019810+00:00",
+    "verdict_at": "2026-12-02T17:49:38.541195+00:00",
+    "pool_created_at": "2026-12-02T17:48:44+00:00",
+    "reserve_in_usd": 2945.2744,
+    "age_status": "fresh"
+  }
+}

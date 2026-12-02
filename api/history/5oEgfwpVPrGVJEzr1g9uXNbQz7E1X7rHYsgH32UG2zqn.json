@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "pool_address": "5oEgfwpVPrGVJEzr1g9uXNbQz7E1X7rHYsgH32UG2zqn",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "5oEgfwpVPrGVJEzr1g9uXNbQz7E1X7rHYsgH32UG2zqn",
+      "base_token_address": "84A8KRzQ6FJTgX1J3KDh5wbRDErZF8fXxpztYSNrYria",
+      "name": "KORI / SOL",
+      "score": 58.58,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 70.67,
+        "liquidity": 79.49,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "56 unique traders in 24h",
+        "Buyers lead sellers 42 : 24 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-02T17:42:04.602437+00:00",
+      "verdict_at": "2026-12-02T17:42:06.504306+00:00",
+      "pool_created_at": "2026-12-02T17:41:11+00:00",
+      "reserve_in_usd": 19537.9335,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
+    }
+  ]
+}

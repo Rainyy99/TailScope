@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "pool_address": "45LGfpgRr4S9j2g1f2hUmmvjhu8VMRRqnHpk2si9DRqf",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "45LGfpgRr4S9j2g1f2hUmmvjhu8VMRRqnHpk2si9DRqf",
+      "base_token_address": "22JjCBoVor47TnGuNGgPS3v9Sq4A7wrXQDh3gt9Ypump",
+      "name": "pse / SOL",
+      "score": 43.09,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 50.52,
+        "liquidity": 59.44,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 2 : 1 (24h)",
+        "Price +0.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $4.00 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $1,616 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T17:49:20.019810+00:00",
+      "verdict_at": "2026-12-02T17:49:38.541195+00:00",
+      "pool_created_at": "2026-12-02T17:48:55+00:00",
+      "reserve_in_usd": 1615.92179285145,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
+    }
+  ]
+}

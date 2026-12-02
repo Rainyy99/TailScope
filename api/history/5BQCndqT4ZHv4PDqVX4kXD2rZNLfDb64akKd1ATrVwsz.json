@@ -1,0 +1,165 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T17:49:39.188025+00:00",
+  "snapshot_at": "2026-12-02T17:49:38.541195+00:00",
+  "empty": false,
+  "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+  "count": 5,
+  "history": [
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 96.66,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.15,
+        "liquidity": 98.61,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "12,902 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,378 : 8,717 (24h)",
+        "Volume per trader $341 \u2014 inside the organic band",
+        "Liquidity $210,263 \u2014 exits are feasible",
+        "Price +33.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 59.5 days"
+      ],
+      "bear_points": [],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:31:57.567713+00:00",
+      "verdict_at": "2026-12-02T17:31:58.631847+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 210263.1555,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 96.68,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.15,
+        "liquidity": 98.67,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "12,914 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,389 : 8,727 (24h)",
+        "Volume per trader $342 \u2014 inside the organic band",
+        "Liquidity $212,006 \u2014 exits are feasible",
+        "Price +33.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 59.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:32:21.479539+00:00",
+      "verdict_at": "2026-12-02T17:32:40.132958+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 212005.8829,
+      "age_status": "aging",
+      "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 96.64,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.19,
+        "liquidity": 98.47,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "12,933 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,425 : 8,724 (24h)",
+        "Volume per trader $341 \u2014 inside the organic band",
+        "Liquidity $206,772 \u2014 exits are feasible",
+        "Price +30.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 59.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:42:05.860084+00:00",
+      "verdict_at": "2026-12-02T17:42:06.504306+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 206771.6628,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 96.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.16,
+        "liquidity": 98.71,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "12,958 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,432 : 8,753 (24h)",
+        "Volume per trader $343 \u2014 inside the organic band",
+        "Liquidity $212,920 \u2014 exits are feasible",
+        "Price +36.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 59.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:47:22.681079+00:00",
+      "verdict_at": "2026-12-02T17:47:23.230062+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 212919.8133,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 96.74,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.17,
+        "liquidity": 98.84,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "13,012 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,470 : 8,785 (24h)",
+        "Volume per trader $346 \u2014 inside the organic band",
+        "Liquidity $216,506 \u2014 exits are feasible",
+        "Price +39.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 59.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T17:49:27.068200+00:00",
+      "verdict_at": "2026-12-02T17:49:38.541195+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 216505.6995,
+      "age_status": "fresh",
+      "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
+    }
+  ]
+}
