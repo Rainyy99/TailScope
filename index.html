@@ -20,20 +20,35 @@
   </div>
 </div>
 
-<!-- ============ FRONT VIEW (#/) — clean: brand + story + one button ============ -->
+<!-- ============ FRONT VIEW (#/) — clean: brand + story + one button
+     (+ the approved specimen slip, rendered by JS from real data) ============ -->
 <div id="view-front">
   <main class="front-main">
-    <p class="front-mast">Tail<span>Scope</span> Ticker Bureau</p>
-    <p class="front-est">EST. 2026 · SOLANA LONG TAIL</p>
-    <h1 class="front-h">The tape never lies.<br><em>Plenty of tickers do.</em></h1>
-    <p class="front-story">A century ago, fortunes were made reading paper tape. The long tail
-    prints a faster tape now &mdash; thousands of new pools a day, most of them fiction.
-    We read every line, argue every verdict from both sides, trade our own verdicts on
-    paper in public, and file the autopsy when one dies.</p>
-    <a class="explore-btn" id="explore-btn" href="#/verdicts">Explore verdicts &rarr;</a>
+    <div class="nameplate">
+      <div class="plate-rule plate-rule-top" aria-hidden="true"></div>
+      <p class="front-mast">Tail<span>Scope</span> Ticker Bureau</p>
+      <p class="front-tagline">Living verdicts for the Solana long tail &mdash; printed fresh every cycle</p>
+      <div class="plate-rule plate-rule-bottom" aria-hidden="true"></div>
+      <p class="dateline">
+        <span class="dateline-left"><span class="wire-dot" aria-hidden="true"></span><span id="dateline-cycle">WIRE OPEN</span></span>
+        <span>SOLANA CITY EDITION</span>
+        <span>PRICE: FREE</span>
+      </p>
+    </div>
+    <div class="hero">
+      <div class="late-stamp" aria-hidden="true">LATE EDITION</div>
+      <h1 class="front-h"><span class="h-line">The tape never lies.</span> <span class="h-line h-line-2"><em>Plenty of tickers do.</em></span></h1>
+      <p class="front-story">A century ago, fortunes were made reading paper tape. The long tail
+      prints a faster tape now &mdash; thousands of new pools a day, most of them fiction.
+      We read every line, argue every verdict from both sides, trade our own verdicts on
+      paper in public, and file the autopsy when one dies.</p>
+      <a class="explore-btn" id="explore-btn" href="#/verdicts">Explore verdicts &rarr;</a>
+      <a class="specimen" id="specimen-slip" href="#/verdicts" hidden></a>
+    </div>
   </main>
   <footer class="front-footer">
-    <p>Data by CoinGecko API &middot; <a href="https://github.com/Rainyy99/TailScope">github.com/Rainyy99/TailScope</a></p>
+    <p class="directory"><span>THE WIRE DESK</span><span>THE PAPER DESK &mdash; PUBLIC LEDGER</span><span>THE MORGUE</span><span>DATA BY COINGECKO API</span></p>
+    <p class="front-credit">Data by CoinGecko API &middot; <a href="https://github.com/Rainyy99/TailScope">github.com/Rainyy99/TailScope</a></p>
   </footer>
 </div>
 

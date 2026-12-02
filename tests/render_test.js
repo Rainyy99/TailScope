@@ -101,11 +101,55 @@ function notFound() {
   return Promise.resolve({ ok: false, status: 404, json: () => Promise.reject(new Error("no body")) });
 }
 
+/* Front-mode payloads: the top verdict is deliberately NOT first in
+ * the index (the specimen pick must be by score), and its history
+ * holds 4 entries across only 3 distinct snapshot timestamps (the
+ * dateline cycle number must count distinct snapshots). */
+const TOP_ADDR = "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp";
+const LOW_ADDR = "B".repeat(40);
+function frontVerdict(addr, name, score, label) {
+  return {
+    pool_address: addr, name: name, score: score, label: label,
+    verdict_at: new Date().toISOString(),
+    pool_created_at: new Date(Date.now() - 86400000).toISOString(),
+    reserve_in_usd: 123456, base_token_address: addr,
+    red_flags: [], bull_reasons: ["real bull evidence"],
+    bear_points: ["real bear point"],
+    sub_scores: { demand_proof: 90, liquidity: 80, momentum_sanity: 70 },
+  };
+}
+const frontTop = frontVerdict(TOP_ADDR, "TopCoin / SOL", 96.13, "STRONG");
+const frontLow = frontVerdict(LOW_ADDR, "LowCoin / SOL", 41.5, "WEAK");
+const frontIndex = {
+  ok: true, kind: "verdict_list", api_version: "1",
+  generated_at: new Date().toISOString(), snapshot_at: new Date().toISOString(),
+  empty: false, count: 2, verdicts: [frontLow, frontTop],
+};
+const frontHistory = {
+  ok: true, kind: "verdict_history", api_version: "1",
+  generated_at: new Date().toISOString(), snapshot_at: frontIndex.snapshot_at,
+  empty: false, pool_address: TOP_ADDR, count: 4,
+  history: [0, 0, 1, 2].map((i) => {
+    const v = frontVerdict(TOP_ADDR, "TopCoin / SOL", 90 + i, "STRONG");
+    v.snapshot_at = "2026-12-02T1" + (7 + i) + ":00:00+00:00";
+    return v;
+  }),
+};
+
 if (mode === "badindex") {
   global.fetch = () => Promise.resolve({
     ok: true, status: 200,
     json: () => Promise.reject(new SyntaxError("Unexpected token < in JSON")),
   });
+} else if (mode === "front") {
+  global.fetch = (url) => {
+    if (url === "api/index.json") return okJson(frontIndex);
+    if (url === "api/history/" + TOP_ADDR + ".json") return okJson(frontHistory);
+    if (url === "api/verdicts/" + TOP_ADDR + ".json") {
+      return okJson({ ok: true, kind: "verdict", verdict: frontTop });
+    }
+    return notFound();
+  };
 } else if (mode === "empty") {
   global.fetch = (url) => {
     if (url === "api/index.json") {
@@ -168,6 +212,11 @@ function findAll(node, pred, out) {
     if (!allText(screenerStatus).includes("Could not load verdicts")) {
       fail("badindex: unexpected status text: " + allText(screenerStatus));
     }
+    /* No data -> no specimen, and no invented cycle number. */
+    if (!elementFor("specimen-slip").hidden) fail("badindex: specimen must stay hidden without data");
+    if (allText(elementFor("dateline-cycle")).includes("CYCLE")) {
+      fail("badindex: dateline must not invent a cycle number");
+    }
     console.log("render-badindex-ok");
     return;
   }
@@ -181,7 +230,48 @@ function findAll(node, pred, out) {
     if (!allText(elementFor("freshness-line")).includes("No snapshot")) {
       fail("empty: freshness line should say no snapshot");
     }
+    /* Empty store -> specimen hidden entirely, dateline numberless.
+     * (The stub does not seed element text from the HTML, so the
+     * invariant checked here is that app.js never ADDS a cycle
+     * number — the static "WIRE OPEN" is template text.) */
+    if (!elementFor("specimen-slip").hidden) fail("empty: specimen must stay hidden with no verdicts");
+    if (allText(elementFor("dateline-cycle")).includes("CYCLE")) {
+      fail("empty: dateline must not invent a cycle number, got: " + allText(elementFor("dateline-cycle")));
+    }
     console.log("render-empty-ok");
+    return;
+  }
+
+  if (mode === "front") {
+    /* Fix round 4: the specimen slip renders the REAL top verdict
+     * (picked by score, not by position), the dateline cycle number
+     * is derived from distinct snapshots in that pool's history, and
+     * tapping the slip lands on the pool's detail view. */
+    const slip = elementFor("specimen-slip");
+    if (slip.hidden) fail("front: specimen slip should be visible with data");
+    const slipText = allText(slip);
+    if (!slipText.includes("SPECIMEN")) fail("front: specimen kicker missing: " + slipText);
+    if (!slipText.includes("TopCoin / SOL")) fail("front: specimen should name the top verdict: " + slipText);
+    if (!slipText.includes("96.13")) fail("front: specimen should show the top score: " + slipText);
+    if (!slipText.includes("STRONG")) fail("front: specimen should show the top label: " + slipText);
+    if (!slipText.includes("decay: fresh")) fail("front: specimen decay not recomputed: " + slipText);
+    if (slipText.includes("LowCoin")) fail("front: specimen picked the wrong verdict");
+    if (slip.href !== "#/pool/" + TOP_ADDR) fail("front: specimen href wrong: " + slip.href);
+    const dateline = allText(elementFor("dateline-cycle"));
+    if (!dateline.includes("CYCLE 03")) {
+      fail("front: dateline should derive CYCLE 03 from distinct snapshots, got: " + dateline);
+    }
+    if (createdTags.includes("SCRIPT") || createdTags.includes("IMG")) {
+      fail("front: a SCRIPT/IMG element was created from API data");
+    }
+    /* Tap-through: the slip's hash opens that pool's detail view. */
+    currentHash = slip.href;
+    hashListeners.forEach((fn) => fn());
+    await flushAll();
+    if (!allText(detailBody).includes("Bull case")) {
+      fail("front: specimen tap-through did not render the detail view");
+    }
+    console.log("render-front-ok");
     return;
   }
 

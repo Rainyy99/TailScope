@@ -69,46 +69,147 @@ h1, h2, .front-mast { font-family: var(--display); }
 .tape-chunk { display: inline-block; }
 @keyframes tape-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-/* ---------- front view ---------- */
+/* ---------- front view (fix round 4: approved newspaper revision) ---------- */
 /* The front fills the viewport: body is a 100svh flex column, the tape
- * takes its natural height, #view-front grows into the rest, the hero
- * block is vertically centred in that space and the footer is pinned
- * to the bottom — no dead cream void at phone or desktop heights. */
+ * takes its natural height, #view-front grows into the rest. Inside it,
+ * the nameplate sits at the top like a newspaper's, the hero block is
+ * vertically centred in the remaining space and the footer is pinned
+ * to the bottom — no dead cream void at phone or desktop heights.
+ * Everything is LEFT-aligned editorial; nothing is centred. */
 #view-front { flex: 1 0 auto; display: flex; flex-direction: column; }
 .front-main {
   flex: 1; display: flex; flex-direction: column;
-  justify-content: center; align-items: center;
-  text-align: center; padding: 48px 22px 40px;
-  width: 100%; max-width: 760px; margin: 0 auto;
+  padding: 24px 22px 28px;
+  width: 100%; max-width: 840px; margin: 0 auto;
 }
-.front-mast { font-weight: 900; font-size: 1.7rem; margin: 0 0 4px; }
+
+/* Newspaper nameplate: thick double rules (5px + 1.5px pairs) above
+ * and below the masthead, a mono tagline, then the dateline strip. */
+.plate-rule { height: 8px; }
+.plate-rule-top { border-top: 5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
+.plate-rule-bottom { border-top: 1.5px solid var(--ink); border-bottom: 5px solid var(--ink); }
+.front-mast { font-weight: 900; font-size: clamp(1.85rem, 7.2vw, 2.9rem); line-height: 1.05; margin: 13px 0 5px; }
 .front-mast span { color: var(--red); }
-.front-est {
-  font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.22em;
-  color: var(--faint); margin: 0 0 34px;
+.front-tagline {
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--muted); margin: 0 0 13px;
 }
-.front-h { font-weight: 900; font-size: 2.6rem; line-height: 1.06; margin: 0 0 16px; }
+.dateline {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 18px;
+  font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em;
+  color: var(--muted); margin: 9px 0 0;
+}
+.wire-dot {
+  display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--red); margin-right: 7px; vertical-align: 1px;
+  animation: wire-blink 1.6s steps(1) infinite;
+}
+@keyframes wire-blink { 50% { opacity: 0.15; } }
+
+/* Hero: left-aligned, drop-cap story, the LATE EDITION stamp slammed
+ * into the top-right corner. */
+.hero {
+  flex: 1; display: flex; flex-direction: column;
+  justify-content: center; align-items: flex-start;
+  position: relative; padding: 46px 0 12px;
+}
+.late-stamp {
+  position: absolute; top: 4px; right: 2px;
+  font-family: var(--mono); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.1em;
+  color: var(--red); border: 3px solid var(--red); border-radius: 4px;
+  padding: 5px 10px; background: rgba(239, 231, 210, 0.82);
+  transform: rotate(-9deg); opacity: 0; pointer-events: none;
+}
+.front-h { font-weight: 900; font-size: clamp(2.35rem, 9vw, 3.4rem); line-height: 1.05; margin: 0 0 18px; max-width: 10em; }
+.h-line { display: block; }
 .front-h em { font-style: italic; font-weight: 600; color: var(--red); }
-.front-story { font-size: 1.02rem; line-height: 1.65; color: var(--ink-soft); margin: 0 auto 32px; max-width: 32em; }
+.front-story { font-size: 1.02rem; line-height: 1.65; color: var(--ink-soft); margin: 0 0 30px; max-width: 31em; }
+.front-story::first-letter {
+  font-family: var(--display); font-weight: 900; font-size: 3.1em;
+  float: left; line-height: 0.82; padding: 5px 9px 0 0; color: var(--ink);
+}
+
+/* The Explore button as a red wire ticket: perforation inset down its
+ * left edge, hard ink shadow, press-down on :active. */
 .explore-btn {
-  display: inline-block; background: var(--ink); color: var(--paper);
-  font-weight: 700; font-size: 1.05rem; padding: 15px 30px; border-radius: 6px;
-  box-shadow: 5px 5px 0 rgba(140, 29, 24, 0.85);
-  transition: background 0.12s ease;
+  position: relative;
+  display: inline-block; background: var(--red); color: #FFF3E6;
+  font-weight: 700; font-size: 1.02rem; padding: 15px 26px 15px 36px; border-radius: 6px;
+  box-shadow: 5px 5px 0 rgba(29, 26, 18, 0.9);
+  transition: background 0.12s ease, box-shadow 0.12s ease;
   /* Mobile tap hygiene: no grey tap flash, no double-tap zoom delay. */
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
 }
+.explore-btn::before {
+  content: ""; position: absolute; left: 11px; top: 6px; bottom: 6px;
+  border-left: 2px dashed rgba(255, 243, 230, 0.65);
+}
 /* Colour ONLY on hover. A transform here (translate on :hover) is the
  * classic mobile trap: the first tap applies the hover state and the
- * click is eaten, leaving the button stuck red and unresponsive. */
-.explore-btn:hover { background: var(--red); text-decoration: none; }
-.front-footer { text-align: center; padding: 14px 20px 22px; }
-.front-footer p {
-  font-family: var(--mono); font-size: 0.78rem; color: var(--faint); margin: 0;
-  border-top: 1px solid var(--hairline); padding-top: 14px;
-  max-width: 760px; margin-left: auto; margin-right: auto;
+ * click is eaten, leaving the button stuck and unresponsive. The
+ * press-down lives on :active, which cannot eat a click. */
+.explore-btn:hover { background: #7A1712; text-decoration: none; }
+.explore-btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 rgba(29, 26, 18, 0.9); }
+
+/* Specimen slip: one real verdict, torn off the wire and taped under
+ * the button. Rendered by app.js from the loaded snapshot ONLY — the
+ * element starts hidden and stays hidden when there is no data. */
+.specimen {
+  position: relative; display: block; margin-top: 32px; max-width: 350px;
+  background: var(--paper-raise); border: 1px solid var(--hairline);
+  border-left: 3px dashed var(--faint);
+  padding: 12px 14px; color: var(--ink);
+  box-shadow: 3px 4px 0 rgba(29, 26, 18, 0.18);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
+.specimen::before {
+  content: ""; position: absolute; top: -8px; left: 26px; width: 64px; height: 16px;
+  background: rgba(232, 213, 160, 0.85); transform: rotate(-2deg);
+  border: 1px solid rgba(120, 90, 40, 0.25);
+}
+a.specimen:hover { text-decoration: none; box-shadow: 4px 5px 0 rgba(29, 26, 18, 0.3); }
+.specimen-kicker {
+  font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em;
+  color: var(--faint); margin-bottom: 4px;
+}
+.specimen-line { font-family: var(--mono); font-size: 0.86rem; font-weight: 700; }
+.specimen-sub { font-family: var(--mono); font-size: 0.68rem; color: var(--faint); margin-top: 3px; }
+
+/* Directory footer: a double-rule strip naming the bureau's desks
+ * (text furniture, not navigation), then the data credit line. */
+.front-footer { padding: 12px 22px 20px; width: 100%; max-width: 840px; margin: 0 auto; }
+.directory {
+  border-top: 4px double var(--ink); padding-top: 10px; margin: 0 0 9px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 14px;
+  font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.1em; color: var(--muted);
+}
+.front-credit { font-family: var(--mono); font-size: 0.78rem; color: var(--faint); margin: 0; }
+
+/* Load choreography — ONE orchestrated entrance, one-shot: nameplate
+ * rules, masthead, tagline, dateline, headline lines staggered, the
+ * stamp slamming in at ~0.7s, story, ticket, specimen, footer. Every
+ * animation is killed under prefers-reduced-motion below, where the
+ * content simply stands fully visible. */
+@keyframes front-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes stamp-slam {
+  0% { opacity: 0; transform: rotate(-16deg) scale(2.4); }
+  60% { opacity: 1; transform: rotate(-8deg) scale(0.92); }
+  100% { opacity: 1; transform: rotate(-9deg) scale(1); }
+}
+.plate-rule-top { animation: front-in 0.5s ease both; }
+.front-mast { animation: front-in 0.5s 0.08s ease both; }
+.front-tagline { animation: front-in 0.5s 0.16s ease both; }
+.plate-rule-bottom { animation: front-in 0.5s 0.2s ease both; }
+.dateline { animation: front-in 0.5s 0.26s ease both; }
+.h-line { animation: front-in 0.55s 0.36s ease both; }
+.h-line-2 { animation-delay: 0.48s; }
+.front-story { animation: front-in 0.55s 0.56s ease both; }
+.explore-btn { animation: front-in 0.55s 0.64s ease both; }
+.specimen { animation: front-in 0.55s 0.8s ease both; }
+.front-footer { animation: front-in 0.5s 0.9s ease both; }
+.late-stamp { animation: stamp-slam 0.45s 0.72s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
 
 /* ---------- header (app view) ---------- */
 .site-header { border-bottom: 2px solid var(--ink); background: var(--paper-raise); }
@@ -463,4 +564,11 @@ a.card:hover { text-decoration: none; border-color: var(--ink); box-shadow: 4px 
   html { scroll-behavior: auto; }
   .tape-track { animation: none; }
   .card, .explore-btn, .exec-btn { transition: none; }
+  /* The whole front choreography (round 4) is disabled: no entrance
+   * stagger, no stamp slam, no blinking wire dot — every element
+   * stands at its natural, fully visible state. */
+  .plate-rule-top, .plate-rule-bottom, .front-mast, .front-tagline,
+  .dateline, .h-line, .front-story, .explore-btn, .specimen,
+  .front-footer, .late-stamp, .wire-dot { animation: none; }
+  .late-stamp { opacity: 1; transform: rotate(-9deg); }
 }

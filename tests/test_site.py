@@ -167,7 +167,8 @@ class TestJsSafety(unittest.TestCase):
         for mode, marker in (("xss", "render-xss-ok"),
                              ("badindex", "render-badindex-ok"),
                              ("empty", "render-empty-ok"),
-                             ("nav", "render-nav-ok")):
+                             ("nav", "render-nav-ok"),
+                             ("front", "render-front-ok")):
             proc = subprocess.run([NODE, script, mode],
                                   capture_output=True, text=True, timeout=30)
             self.assertEqual(proc.returncode, 0, f"{mode}: {proc.stderr}")
@@ -345,8 +346,11 @@ class TestDesign3FixesAndMenus(unittest.TestCase):
     def test_front_fills_viewport(self):
         css = self.CSS
         self.assertIn("100svh", css, "front must size to the small viewport height")
-        front_main = re.search(r"\.front-main\s*\{([^}]*)\}", css).group(1)
-        self.assertIn("justify-content: center", front_main,
+        # Round 4 restructure: the nameplate sits at the top of
+        # .front-main and the HERO block (flex: 1 inside it) carries
+        # the vertical centring in the remaining space.
+        hero = re.search(r"\.hero\s*\{([^}]*)\}", css).group(1)
+        self.assertIn("justify-content: center", hero,
                       "hero block must be vertically centred, not top-stuck")
 
     def test_hidden_attribute_always_wins(self):
@@ -407,6 +411,152 @@ class TestDesign3FixesAndMenus(unittest.TestCase):
                        ".method-tag", "BALANCE", "FILED",
                        "clipping-empty", "perforation"):
             self.assertIn(marker, css, f"menu style missing: {marker}")
+
+
+@unittest.skipUnless(NODE, "node not available")
+class TestDesign4FrontRevision(unittest.TestCase):
+    """Fix round 4 (owner-approved front mockup): newspaper nameplate
+    with double rules + dateline, left-aligned drop-cap hero, the
+    LATE EDITION slam stamp, the Explore button as a red ticket, a
+    dynamic specimen slip (real top verdict only), a directory
+    footer, and one orchestrated load choreography that
+    prefers-reduced-motion disables completely. The round-3 layered
+    navigation fixes must not regress."""
+
+    CSS = (SITE / "assets" / "style.css").read_text(encoding="utf-8") \
+        if (SITE / "assets" / "style.css").exists() else ""
+
+    @classmethod
+    def setUpClass(cls):
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        cls.front = html[html.index('id="view-front"'):html.index('id="view-app"')]
+
+    def test_nameplate_and_dateline_markup(self):
+        front = self.front
+        for marker in ("plate-rule-top", "plate-rule-bottom",
+                       "front-tagline", "SOLANA CITY EDITION",
+                       "PRICE: FREE", "LATE EDITION"):
+            self.assertIn(marker, front, f"nameplate piece missing: {marker}")
+        self.assertIn('id="dateline-cycle"', front)
+        # The static dateline carries NO cycle number — the number is
+        # derived from real history data by app.js, never baked in.
+        self.assertIn(">WIRE OPEN<", front)
+        self.assertNotIn("CYCLE", front)
+        # Headline is two separately staggerable lines, story present.
+        self.assertEqual(front.count('class="h-line'), 2)
+        self.assertIn("The tape never lies.", front)
+        self.assertIn("Plenty of tickers do.", front)
+
+    def test_nameplate_double_rules_in_css(self):
+        top = re.search(r"\.plate-rule-top\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("border-top: 5px", top)
+        self.assertIn("border-bottom: 1.5px", top)
+        bottom = re.search(r"\.plate-rule-bottom\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("border-top: 1.5px", bottom)
+        self.assertIn("border-bottom: 5px", bottom)
+
+    def test_specimen_slip_static_shell(self):
+        # The slip exists in the template ONLY as an empty, hidden
+        # anchor — its content is rendered by app.js from live data.
+        m = re.search(r'<a class="specimen" id="specimen-slip"[^>]*>', self.front)
+        self.assertIsNotNone(m, "specimen anchor missing from the front")
+        self.assertIn("hidden", m.group(0), "specimen must start hidden")
+        # No hard-coded score anywhere on the front (the tape rule,
+        # extended to the whole front view): scores are data, and
+        # data is rendered by JS or not at all.
+        self.assertIsNone(re.search(r"\d{2}\.\d{2}", self.front),
+                          "score-shaped number baked into the front template")
+        # Front cleanliness stays strict: the ONLY new dynamic pieces
+        # allowed are the specimen slip and the dateline cycle text.
+        for marker in ("verdict-grid", "freshness-line", "stat-card",
+                       "track-body", "autopsy-body", "label-filters",
+                       "sort-select", "screener-status", "command"):
+            self.assertNotIn(marker, self.front,
+                             f"feature markup crept onto the front: {marker}")
+        self.assertEqual(self.front.count('class="explore-btn"'), 1)
+
+    def test_directory_footer(self):
+        for marker in ("THE WIRE DESK", "THE PAPER DESK",
+                       "PUBLIC LEDGER", "THE MORGUE",
+                       "DATA BY COINGECKO API"):
+            self.assertIn(marker, self.front, f"directory item missing: {marker}")
+        # The exact-case CoinGecko credit + repo link survive.
+        self.assertIn("Data by CoinGecko API", self.front)
+        self.assertIn("github.com/Rainyy99/TailScope", self.front)
+        directory = re.search(r"\.directory\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("border-top: 4px double", directory)
+
+    def test_ticket_button_styles(self):
+        btn = re.search(r"\.explore-btn\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("background: var(--red)", btn,
+                      "the ticket is red at rest (approved mockup)")
+        self.assertIn("box-shadow: 5px 5px 0 rgba(29, 26, 18", btn,
+                      "the ticket keeps its hard ink shadow")
+        # Round-3 tap hygiene survives the restyle.
+        self.assertIn("touch-action: manipulation", btn)
+        self.assertIn("-webkit-tap-highlight-color: transparent", btn)
+        # Perforation inset down the ticket's left edge.
+        perf = re.search(r"\.explore-btn::before\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("border-left: 2px dashed", perf)
+        # Press-down lives on :active only; :hover stays colour-only.
+        active = re.search(r"\.explore-btn:active\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertIn("transform: translate(2px, 2px)", active)
+        hover = re.search(r"\.explore-btn:hover\s*\{([^}]*)\}", self.CSS).group(1)
+        self.assertNotIn("transform", hover)
+
+    def test_choreography_and_reduced_motion(self):
+        css = self.CSS
+        self.assertIn("@keyframes front-in", css)
+        self.assertIn("@keyframes stamp-slam", css)
+        self.assertIn("@keyframes wire-blink", css)
+        # The stamp slams in at ~0.7s; headline lines are staggered.
+        stamp = re.search(r"\.late-stamp\s*\{[^}]*animation:[^}]*\}", css)
+        self.assertIsNotNone(stamp, "stamp animation rule missing")
+        self.assertIn("0.72s", stamp.group(0))
+        self.assertIn("rotate(-9deg)", css)
+        # Drop cap on the story.
+        self.assertIn(".front-story::first-letter", css)
+        # prefers-reduced-motion disables ALL of it and leaves the
+        # stamp standing visible at its resting rotation.
+        rm = css[css.index("@media (prefers-reduced-motion: reduce)"):]
+        for sel in (".late-stamp", ".wire-dot", ".h-line", ".specimen"):
+            self.assertIn(sel, rm, f"reduced-motion override missing: {sel}")
+        self.assertIn("animation: none", rm)
+        self.assertRegex(rm, r"\.late-stamp\s*\{\s*opacity:\s*1")
+
+    def test_front_helpers_in_node(self):
+        # topVerdict picks by score (not position) and refuses junk;
+        # cycleCount counts DISTINCT snapshot timestamps and refuses
+        # malformed payloads instead of inventing a number.
+        script = f"""
+        const app = require({json.dumps(str(APP_JS))});
+        const vs = [{{score: 41.5, name: "low"}}, {{score: 96.13, name: "top"}},
+                    {{score: 70, name: "mid"}}, {{name: "noscore"}}];
+        if (app.topVerdict(vs).name !== "top") throw new Error("topVerdict pick wrong");
+        if (app.topVerdict([]) !== null) throw new Error("topVerdict empty must be null");
+        if (app.topVerdict(null) !== null) throw new Error("topVerdict null must be null");
+        if (app.topVerdict([{{name: "x"}}]) !== null) throw new Error("scoreless must be null");
+        const hist = {{ history: [
+          {{snapshot_at: "t1"}}, {{snapshot_at: "t1"}},
+          {{snapshot_at: "t2"}}, {{verdict_at: "t3"}}, {{}}] }};
+        if (app.cycleCount(hist) !== 3) throw new Error("cycleCount distinct: " + app.cycleCount(hist));
+        if (app.cycleCount(null) !== 0) throw new Error("cycleCount null must be 0");
+        if (app.cycleCount({{}}) !== 0) throw new Error("cycleCount malformed must be 0");
+        console.log("front-helpers-ok");
+        """
+        proc = subprocess.run([NODE, "-e", script], capture_output=True,
+                              text=True, timeout=30)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("front-helpers-ok", proc.stdout)
+
+    def test_specimen_wiring_in_app_js(self):
+        js = APP_JS.read_text(encoding="utf-8")
+        self.assertIn('getElementById("specimen-slip")', js)
+        self.assertIn('getElementById("dateline-cycle")', js)
+        self.assertIn("renderSpecimen()", js)
+        self.assertIn("SPECIMEN — FRESH OFF THE WIRE", js)
+        # The cycle number comes from the top pool's history file.
+        self.assertIn('fetchJson("api/history/" + top.pool_address + ".json")', js)
 
 
 if __name__ == "__main__":

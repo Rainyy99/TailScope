@@ -219,6 +219,41 @@ function sortVerdicts(verdicts, mode) {
   return out;
 }
 
+/* The front page's specimen slip shows the single strongest verdict
+ * of the loaded snapshot. The index is documented as best-first, but
+ * the pick is made by score so it stays correct whatever the order. */
+function topVerdict(verdicts) {
+  if (!Array.isArray(verdicts)) return null;
+  var best = null;
+  for (var i = 0; i < verdicts.length; i++) {
+    var v = verdicts[i];
+    if (v && typeof v.score === "number" && isFinite(v.score) &&
+        (best === null || v.score > best.score)) {
+      best = v;
+    }
+  }
+  return best;
+}
+
+/* The export carries NO cycle counter (index.json / api.json have no
+ * such field, and none may be invented). The dateline's cycle number
+ * is therefore DERIVED from stored history: the number of DISTINCT
+ * snapshot timestamps in the current top verdict's history file —
+ * i.e. the number of wire cycles in which that verdict has been
+ * issued. With the present data the top pool has appeared in every
+ * snapshot the bureau has run, so the number equals the total
+ * snapshot count; if the history cannot be loaded, the dateline
+ * omits the number entirely rather than guessing. */
+function cycleCount(historyPayload) {
+  if (!historyPayload || !Array.isArray(historyPayload.history)) return 0;
+  var seen = {};
+  historyPayload.history.forEach(function (entry) {
+    var t = entry && (entry.snapshot_at || entry.verdict_at);
+    if (t) seen[t] = true;
+  });
+  return Object.keys(seen).length;
+}
+
 /* ---------------- browser app ---------------- */
 
 if (typeof document !== "undefined") {
@@ -237,6 +272,8 @@ function initApp() {
     front: document.getElementById("view-front"),
     app: document.getElementById("view-app"),
     explore: document.getElementById("explore-btn"),
+    datelineCycle: document.getElementById("dateline-cycle"),
+    specimen: document.getElementById("specimen-slip"),
     screener: document.getElementById("view-screener"),
     detail: document.getElementById("view-detail"),
     freshness: document.getElementById("freshness-line"),
@@ -933,6 +970,52 @@ function initApp() {
     });
   }
 
+  /* ---------- front page: specimen slip + dateline cycle ---------- */
+
+  /* Pure render from the already-fetched index payload: the current
+   * top verdict as a taped clipping under the Explore ticket. If the
+   * snapshot is missing or empty the slip stays hidden — it is never
+   * a placeholder and nothing on it is hard-coded. The slip is a
+   * plain anchor to the pool's detail view (default hash navigation,
+   * no JS handler, no hover transform — the round-3 tap rules).
+   * The dateline cycle number is derived from that pool's stored
+   * history (see cycleCount); if the history fetch fails, the
+   * dateline keeps its static "WIRE OPEN" with no number. */
+  function renderSpecimen() {
+    if (!els.specimen || !state.index) return;
+    var top = topVerdict(state.index.verdicts);
+    if (!top) {
+      els.specimen.hidden = true;
+      return;
+    }
+    var slip = els.specimen;
+    slip.replaceChildren();
+    slip.appendChild(el("div", "specimen-kicker", "SPECIMEN — FRESH OFF THE WIRE"));
+    var line = el("div", "specimen-line");
+    line.appendChild(document.createTextNode((top.name || "Unnamed pool") + " · "));
+    var score = el("span", "specimen-score",
+      fmtScore(top.score) + " " + scoreArrow(top) + " " +
+      String(top.label || "").replace(/_/g, " "));
+    score.style.color = scoreColor(top.score);
+    line.appendChild(score);
+    slip.appendChild(line);
+    slip.appendChild(el("div", "specimen-sub",
+      "top verdict this cycle · decay: " +
+      decayStatus(top.verdict_at, Date.now()) + " · full evidence inside"));
+    slip.href = "#/pool/" + top.pool_address;
+    slip.hidden = false;
+
+    fetchJson("api/history/" + top.pool_address + ".json").then(function (h) {
+      var n = cycleCount(h);
+      if (n > 0 && els.datelineCycle) {
+        els.datelineCycle.textContent =
+          "WIRE OPEN · CYCLE " + (n < 10 ? "0" + n : String(n));
+      }
+    }).catch(function () {
+      /* No history, no number — the dateline never invents one. */
+    });
+  }
+
   /* ---------- routing / boot ---------- */
 
   function route() {
@@ -1011,6 +1094,7 @@ function initApp() {
       state.index = payload;
       renderFreshness();
       renderFilters();
+      renderSpecimen();
       if (payload.empty || payload.verdicts.length === 0) {
         showStatus(els.screenerStatus, "No verdicts published yet",
           "The verdict store is empty right now. When the next snapshot is scored, verdicts will appear here.", false);
@@ -1047,6 +1131,8 @@ if (typeof module !== "undefined" && module.exports) {
     isValidPoolAddress: isValidPoolAddress,
     filterVerdicts: filterVerdicts,
     sortVerdicts: sortVerdicts,
+    topVerdict: topVerdict,
+    cycleCount: cycleCount,
     DECAY_STAGES: DECAY_STAGES,
     LABELS: LABELS
   };

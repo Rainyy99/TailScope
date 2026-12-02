@@ -259,3 +259,123 @@ bindings unchanged.
   nav regression test + the CSS/JS layers above, and the front fill
   and department styling by construction + CSS rules. The owner's
   phone click-through remains the final visual gate.
+
+---
+
+# Fix round 4 — front revision, approved mockup (3 Dec 2026)
+
+The owner approved the revised front mockup ("Ok gas"): a real
+newspaper front for `#view-front` — nameplate, dateline, left-aligned
+editorial hero, slam stamp, ticket button, one specimen slip, and a
+load choreography. ONLY the front view changed; the app view, all
+element ids, and every round-3 protection are untouched. Not pushed
+(ORYN's step).
+
+## What the front looks like now
+- **Nameplate:** thick double rules (5px + 1.5px pairs) above and
+  below a large Fraunces masthead "TailScope Ticker Bureau" (Scope in
+  red), a mono-caps tagline, then a **dateline strip**: blinking red
+  wire dot + `WIRE OPEN · CYCLE NN` | `SOLANA CITY EDITION` |
+  `PRICE: FREE`.
+- **Hero (left-aligned, nothing centred):** headline in two lines —
+  "The tape never lies." / italic red "Plenty of tickers do." — at
+  `clamp(2.35rem, 9vw, 3.4rem)`; the story paragraph carries a CSS
+  drop cap and a narrower (31em) measure.
+- **LATE EDITION stamp:** rotated (−9°) red bordered stamp in the
+  hero's top-right corner, `pointer-events: none`, slammed in on load.
+- **Ticket button:** Explore is now the red ticket from the mockup —
+  dashed perforation inset down its left edge (`::before`), hard ink
+  shadow, press-down on `:active` only. `id="explore-btn"`, the
+  `href="#/verdicts"`, colour-only `:hover`, tap-highlight /
+  touch-action hygiene, the explicit JS click handler, hashchange-
+  first boot and `safeInit` are all exactly as round 3 left them.
+- **Directory footer:** a 4px double-rule strip — THE WIRE DESK /
+  THE PAPER DESK — PUBLIC LEDGER / THE MORGUE / DATA BY COINGECKO
+  API (text furniture, not links) — above the unchanged credit line
+  ("Data by CoinGecko API" + repo link).
+
+## Specimen slip — data path
+The slip under the ticket is rendered by `renderSpecimen()` in
+app.js from the ALREADY-FETCHED `api/index.json` payload (no extra
+index fetch): `topVerdict()` picks the verdict with the highest
+numeric score (the export is documented best-first; picking by score
+keeps it correct whatever the order). It shows the pool name, score,
+▲/▼ arrow + label (coloured by the existing `scoreColor`), and the
+decay state RECOMPUTED in the browser from `verdict_at` — the same
+decay contract as everywhere else. All strings go through
+createElement + textContent. The anchor's href is set to
+`#/pool/<address>` before it is unhidden, so tapping it opens that
+pool's detail view via plain hash navigation (no JS handler, no
+hover transform — the round-3 tap rules). The static template
+contains only an empty `hidden` anchor: if the index is missing,
+malformed or empty, the slip stays hidden — never a placeholder,
+never a hard-coded verdict (test-enforced: no score-shaped number
+exists anywhere in the front template).
+
+## Cycle number — what it derives from
+The export provides NO cycle counter: neither `api/index.json` nor
+`api/api.json` has such a field, and inventing one was forbidden.
+The dateline number is therefore DERIVED by `cycleCount()` from the
+top verdict's own history file (`api/history/<pool_address>.json`,
+fetched once after the slip renders): the number of DISTINCT
+snapshot timestamps in that pool's stored history — i.e. the number
+of wire cycles in which the current #1 verdict has been issued. On
+the present data that is **7**, which also equals the total number
+of snapshots the bureau has run (the top pool, USELESS/SOL, has
+appeared in every one; 19 pools share the maximum history length of
+7). If the history fetch fails or is malformed, the dateline keeps
+its static "WIRE OPEN" with NO number — omission over invention.
+The static HTML likewise contains no cycle number.
+
+## Animation list + reduced-motion handling
+One orchestrated, one-shot entrance (CSS only, `both` fill):
+`front-in` (fade + 14px rise) staggered across nameplate top rule
+(0s) → masthead (.08s) → tagline (.16s) → bottom rule (.2s) →
+dateline (.26s) → headline line 1 (.36s) → line 2 (.48s) → story
+(.56s) → ticket (.64s) → specimen (.8s) → footer (.9s); the stamp
+runs `stamp-slam` at .72s (scale 2.4 → .92 → 1 with the rotation
+settling at −9°, slight overshoot easing); the dateline's wire dot
+blinks (`wire-blink`, steps) and the tape keeps scrolling, as
+before. Under `prefers-reduced-motion: reduce`, ALL of it is off —
+every choreographed element gets `animation: none` in the existing
+reduced-motion block, the stamp is forced to `opacity: 1` at its
+resting −9° rotation, and the content stands fully visible with no
+animation-dependent state.
+
+## Tests (fix round 4)
+- `python3 -m unittest discover -s tests` → **128 tests, OK**
+  (120 + 8 new: 7 in `TestDesign4FrontRevision` + the new `front`
+  render mode inside `test_headless_render_modes`).
+- New coverage: nameplate/dateline markup with NO baked-in cycle
+  number; double-rule geometry in CSS; specimen static shell (empty
+  + hidden + no score-shaped number anywhere on the front) and front
+  cleanliness still strict (only the slip + dateline text allowed);
+  directory footer + surviving exact-case CoinGecko credit; ticket
+  styles (red rest, perforation, :active press, colour-only :hover,
+  round-3 tap hygiene intact); choreography keyframes + the stamp's
+  .72s slam + reduced-motion disabling everything; node-level
+  `topVerdict` / `cycleCount` behaviour on junk inputs.
+- New render mode `front` (tests/render_test.js): the specimen
+  renders the real top verdict picked BY SCORE (the fixture index
+  deliberately lists a weaker verdict first), shows the recomputed
+  "decay: fresh", links to `#/pool/<addr>`, the dateline derives
+  "CYCLE 03" from 4 history entries spanning 3 distinct snapshots,
+  and the slip tap-through renders the pool's detail view. The
+  `empty` and `badindex` modes now also assert the specimen stays
+  hidden and no cycle number is ever invented without data.
+- One round-3 assertion updated for the restructure:
+  `test_front_fills_viewport` now checks the vertical centring on
+  `.hero` (the nameplate sits at the top of `.front-main`; the hero
+  is the flex:1 block centred in the remaining space). The 100svh
+  assertion is unchanged.
+- `node --check site/assets/app.js` → clean; xss / badindex / empty
+  / nav render modes pass unchanged.
+- Local serve smoke test: `/`, both assets, index/agent/autopsy/api
+  JSON, api README, and the top verdict's verdict + history files
+  all return 200; the served front carries the new markup.
+
+## Honest limits (unchanged)
+- Still no headless browser on the VM: the choreography timing, the
+  stamp slam and the drop-cap rendering are verified by construction
+  + CSS rules + the test suite, not by screenshot. The owner's phone
+  click-through remains the final visual gate.
