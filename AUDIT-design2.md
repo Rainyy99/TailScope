@@ -119,3 +119,143 @@ Full cycle run from the workdir (`tailscope.run` → `agent` →
   discloses this rather than overstating the agent's intent.
 - Cycle/opened-at is shown as the position's `entry_at` timestamp —
   agent.json carries no cycle counter, so none is displayed.
+
+---
+
+# Fix round 3 — owner's phone review of the LIVE site (3 Dec 2026)
+
+The owner click-tested the pushed site on his phone (Chrome Android)
+and reported three things: (1) the front page's bottom half is an
+empty cream void; (2) the "Explore verdicts" button cannot be tapped;
+(3) the menu views (screener / how / track / autopsy / api) should get
+designed views too, not plain bands. All three fixed locally; the push
+is again ORYN's step.
+
+## Bug 2 first (it explains the most): why Explore did nothing
+
+Two independent root causes, either of which alone makes the tap look
+dead:
+
+1. **The stuck-:hover tap trap (the visible clue).** The owner's
+   screenshot shows the button RED — its `:hover` background — while
+   its resting background is `--ink` near-black. The old hover rule
+   also applied `transform: translate(-1px,-1px)`. On Chrome Android
+   a first tap on such an element applies the hover state and the
+   layout-affecting change eats the click: the button turns red and
+   nothing navigates.
+2. **`[hidden]` lost to `display:flex` (found during this fix).**
+   `#view-front { display: flex; … }` is an ID-specificity author rule;
+   the UA stylesheet's `[hidden] { display: none }` loses to it. So
+   even when `route()` set `front.hidden = true`, the front view
+   stayed rendered and the app view opened *below* it, off-screen —
+   the screen looked completely unchanged. The CSS contained no
+   `[hidden]` rule at all before this round.
+
+Layered fix (all layers applied, so no single point of failure):
+- **CSS a11y/tap layer:** `[hidden] { display: none !important; }`
+  guard added globally; `.explore-btn:hover` changes colour ONLY
+  (transform removed), and the button gains
+  `-webkit-tap-highlight-color: transparent` +
+  `touch-action: manipulation`. The identical hover-transform trap
+  was removed from the other two tap targets on the same path —
+  verdict cards (`a.card:hover`) and the executor buttons
+  (`.exec-btn:hover`) — replaced with shadow/border feedback.
+- **JS routing layer:** in `initApp`, the `hashchange` listener is
+  now registered FIRST — before the sort listener and before any
+  fetch — `route()` runs immediately at boot, and every non-routing
+  init step (sort listener, track-record load, autopsy load, index
+  fetch chain) runs inside `safeInit(...)`, so an exception in any of
+  them can no longer prevent routing.
+- **Explicit click layer:** the Explore anchor now carries
+  `id="explore-btn"` (a new id on an element that had none — no
+  existing id was renamed) and app.js attaches a click handler that
+  calls `preventDefault()`, sets `location.hash = "#/verdicts"` and
+  invokes `route()` directly — navigation no longer depends solely
+  on default anchor behaviour surviving a stuck hover.
+- **Regression test (not hope):** `tests/render_test.js` gained a
+  `nav` mode. The stub now seeds every element's initial `hidden`
+  flag from the real index.html (the real page starts with the app
+  view hidden; the old stub did not model that). The test boots on
+  `#/`, asserts front visible / app hidden, navigates by hashchange
+  both ways, then fires the Explore anchor's registered click
+  handlers and asserts the hash is `#/verdicts` and the views have
+  swapped. Wired into `test_headless_render_modes` in test_site.py.
+
+## Bug 1: front fill
+
+`body` is now a flex column with `min-height: 100vh / 100svh`; the
+tape takes its natural height, `#view-front` grows into the remaining
+space (`flex: 1`), `.front-main` is a centred flex column
+(`justify-content: center`) so the masthead / headline / story /
+button block sits vertically centred in the available space with
+generous spacing, and `.front-footer` is pinned to the bottom by the
+column layout. The old `min-height: calc(100vh - 40px)` magic number
+is gone. No void at 360×844 or desktop heights.
+
+## Design 3: the menu views as bureau departments
+
+Same palette/type system; content substance, ALL element ids and data
+bindings unchanged.
+
+- **Screener → "The Wire Desk."** A red mono kicker ("The Wire Desk ·
+  incoming") over the existing "Today's verdicts" masthead. Verdict
+  cards are now wire slips: dashed left edge + a perforation column
+  of punched holes (radial-gradient dots in the page colour) down the
+  left side; label/decay pills were already stamp-like and stay.
+- **How → "How the Bureau Works."** The steps are five departments on
+  a wire — vertical rows with big Fraunces numerals and hairline
+  rules: 1 Intake Desk (was Pipeline, copy kept), 2 Evidence Room
+  (the scoring engine weighing demand proof / liquidity / momentum
+  sanity — drawn from the old Verdict step's weighing sentence and
+  the sub-score fact), 3 The Argument (the two-sided verdict + decay
+  sentence, with bull vs bear as two opposing columns across a centre
+  rule), 4 Paper Desk (was Agent, copy verbatim), 5 The Morgue (the
+  autopsy filing, copy drawn from the autopsy band's own lede). The
+  old step 4 (API) was dropped from this band only — its substance
+  lives unchanged in the Wire Service band below.
+- **Track record → "The Paper Desk — Public Ledger."** The stat grid
+  is now a ledger book: 2px ink frame with a 6px double-rule top,
+  hairline column rules between accounts, figures in tabular mono,
+  negatives still red ink, and the equity account (first card)
+  stamped BALANCE in rotated ink-red. Position rows sit on faintly
+  ruled ledger lines.
+- **Autopsy → "The Morgue — Filed Clippings."** Each death card is a
+  filed clipping: dashed cut-line border (keeping the red left
+  accent) + a rotated FILED stamp (pure CSS `::after` — decoration,
+  not data). The honest empty state is filed too: `renderAutopsy`
+  adds a `clipping-empty` class to the status box, which renders the
+  same cut-line card with a FILED · EMPTY stamp; the copy
+  ("No autopsies yet" + the payload note) is unchanged and truthful,
+  and the error state deliberately gets no stamp.
+- **API → "Wire Service for Other Bureaus."** Each endpoint row now
+  leads with a GET method tag (ink block, mono) before the wire
+  address; the table header rule became a double rule. Endpoint
+  contents copy unchanged.
+- **Header nav** restyled as a bureau directory: small mono uppercase
+  entries with hairline separators, red on hover/press.
+- **Detail view (light touch):** header closed by a double rule, the
+  executor panel (the Paper Desk's desk) gets a red top rule, and the
+  Sub-scores / Verdict history headings get hairline under-rules. No
+  structural or id changes.
+
+## Tests (fix round 3)
+- `python3 -m unittest discover -s tests` → **120 tests, OK**
+  (113 + 7 new in `TestDesign3FixesAndMenus`: all design2 ids
+  unchanged; front uses 100svh + centred hero; `[hidden]` guard
+  present; explore-button tap layers — manipulation/tap-highlight in
+  the base rule, no transform in any tap-target hover, anchor id +
+  JS handler wired; hashchange registered before sort listener and
+  before any fetch, safeInit wrappers present; department identities
+  + five step numerals + six method tags + arg columns in the HTML;
+  menu style markers in the CSS). The `nav` render mode runs inside
+  the existing `test_headless_render_modes`.
+- `node --check site/assets/app.js` → clean; xss / badindex / empty
+  render modes pass unchanged.
+- Local serve smoke test: `/`, both assets, index/agent/autopsy/api
+  JSON, api README, and a live verdict + history file all 200.
+
+## Honest limits (unchanged)
+- Still no headless browser on the VM: the tap fix is covered by the
+  nav regression test + the CSS/JS layers above, and the front fill
+  and department styling by construction + CSS rules. The owner's
+  phone click-through remains the final visual gate.

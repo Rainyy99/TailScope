@@ -30,7 +30,7 @@
     prints a faster tape now &mdash; thousands of new pools a day, most of them fiction.
     We read every line, argue every verdict from both sides, trade our own verdicts on
     paper in public, and file the autopsy when one dies.</p>
-    <a class="explore-btn" href="#/verdicts">Explore verdicts &rarr;</a>
+    <a class="explore-btn" id="explore-btn" href="#/verdicts">Explore verdicts &rarr;</a>
   </main>
   <footer class="front-footer">
     <p>Data by CoinGecko API &middot; <a href="https://github.com/Rainyy99/TailScope">github.com/Rainyy99/TailScope</a></p>
@@ -61,6 +61,7 @@
   <section id="view-screener">
     <div class="wire-head">
       <p class="back-line"><a href="#/">&larr; Front page</a></p>
+      <p class="wire-kicker">The Wire Desk &middot; incoming</p>
       <h1>Today&rsquo;s verdicts</h1>
       <p class="freshness" id="freshness-line">Loading the latest snapshot&hellip;</p>
     </div>
@@ -90,44 +91,74 @@
 
   <!-- ============ HOW IT WORKS ============ -->
   <section id="how" class="band">
-    <h2>How it works</h2>
+    <p class="band-kicker">The Bureau &middot; five desks</p>
+    <h2>How the Bureau Works</h2>
     <ol class="steps">
       <li>
         <span class="step-num">1</span>
-        <h3>Pipeline</h3>
-        <p>New and trending Solana pools are pulled from the CoinGecko / GeckoTerminal
-        public API &mdash; unique traders, buyers vs sellers, volume per window, liquidity,
-        price action.</p>
+        <div class="step-body">
+          <h3>Intake Desk</h3>
+          <p>New and trending Solana pools are pulled in from the CoinGecko / GeckoTerminal
+          public API &mdash; unique traders, buyers vs sellers, volume per window, liquidity,
+          price action. If it is not on the wire, it does not exist.</p>
+        </div>
       </li>
       <li>
         <span class="step-num">2</span>
-        <h3>Verdict</h3>
-        <p>A scoring engine weighs demand proof against the strongest bear case from the
-        same inputs. The verdict is two-sided from birth, then decays &mdash; fresh, aging,
-        stale, dead &mdash; until fresh data re-earns it.</p>
+        <div class="step-body">
+          <h3>Evidence Room</h3>
+          <p>The scoring engine weighs the evidence from those same inputs: demand proof
+          against liquidity and momentum sanity, sub-score by sub-score. Nothing is taken
+          on a pool&rsquo;s own word &mdash; every figure has to hold up in the room.</p>
+        </div>
       </li>
       <li>
         <span class="step-num">3</span>
-        <h3>Agent</h3>
-        <p>An execution agent trades the verdicts on paper at live pool prices and
-        publishes its full track record below &mdash; every open, every close, every
-        outcome &mdash; so verdicts are proven by outcomes. It never holds user keys
-        and signs nothing: real execution is a Jupiter deep-link the user signs in
-        their own wallet.</p>
+        <div class="step-body">
+          <h3>The Argument</h3>
+          <p>Every verdict is argued two-sided from birth, then decays &mdash; fresh, aging,
+          stale, dead &mdash; until fresh data re-earns it.</p>
+          <div class="arg-cols">
+            <div class="arg-half arg-bull">
+              <h4>For real demand</h4>
+              <p>The bull case: the strongest evidence in the snapshot that the demand is
+              genuine, printed in full.</p>
+            </div>
+            <div class="arg-half arg-bear">
+              <h4>The bear case</h4>
+              <p>The strongest counter-argument the same inputs can make &mdash; printed
+              beside the bull case, never underneath it.</p>
+            </div>
+          </div>
+        </div>
       </li>
       <li>
         <span class="step-num">4</span>
-        <h3>API</h3>
-        <p>Every verdict is published as open JSON that other agents can consume &mdash;
-        judgment-as-a-service for the agent economy. Free during judging; a paid tier is
-        roadmap only.</p>
+        <div class="step-body">
+          <h3>Paper Desk</h3>
+          <p>An execution agent trades the verdicts on paper at live pool prices and
+          publishes its full track record below &mdash; every open, every close, every
+          outcome &mdash; so verdicts are proven by outcomes. It never holds user keys
+          and signs nothing: real execution is a Jupiter deep-link the user signs in
+          their own wallet.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-num">5</span>
+        <div class="step-body">
+          <h3>The Morgue</h3>
+          <p>When a pool behind a verdict rugs, drains or collapses, the verdict is not
+          quietly deleted &mdash; it is filed in the autopsy feed below, with what the
+          signals said at the time.</p>
+        </div>
       </li>
     </ol>
   </section>
 
   <!-- ============ TRACK RECORD ============ -->
   <section id="track" class="band">
-    <h2>Agent track record</h2>
+    <p class="band-kicker">Department &middot; Paper Desk</p>
+    <h2>The Paper Desk &mdash; Public Ledger</h2>
     <p class="band-lede">The agent trades its own verdicts <strong>on paper</strong> at live
     pool prices: it opens a $100 paper position when a verdict is STRONG with zero red
     flags, and closes when the verdict decays, a red flag appears, or price hits
@@ -142,7 +173,8 @@
 
   <!-- ============ AUTOPSY ============ -->
   <section id="autopsy" class="band">
-    <h2>Autopsy feed</h2>
+    <p class="band-kicker">Department &middot; The Morgue</p>
+    <h2>The Morgue &mdash; Filed Clippings</h2>
     <p class="band-lede">When a pool behind a verdict rugs, drains or collapses, the verdict
     does not quietly disappear &mdash; it moves here, with what the signals said at the time:
     the bull evidence <em>and</em> the bear case from its strongest verdict, how it died, and
@@ -156,7 +188,8 @@
 
   <!-- ============ API ============ -->
   <section id="api" class="band">
-    <h2>The Verdict API</h2>
+    <p class="band-kicker">Department &middot; Wire Service</p>
+    <h2>Wire Service for Other Bureaus</h2>
     <p class="band-lede">The screener is one window. The product is the verdict itself &mdash;
     a two-sided demand judgment (bull evidence <em>and</em> the strongest bear case) that
     machines can buy. All endpoints below are live static JSON on this site, free and open
@@ -166,12 +199,12 @@
       <table class="endpoint-table">
         <thead><tr><th>Endpoint</th><th>Contents</th></tr></thead>
         <tbody>
-          <tr><td><code>api/index.json</code></td><td>All current verdicts from the latest snapshot, best score first</td></tr>
-          <tr><td><code>api/verdicts/&lt;pool_address&gt;.json</code></td><td>The current verdict for one pool, as an <code>{ok, kind, verdict}</code> envelope</td></tr>
-          <tr><td><code>api/history/&lt;pool_address&gt;.json</code></td><td>Every verdict ever issued for that pool, oldest first &mdash; the living-verdict timeline</td></tr>
-          <tr><td><code>api/agent.json</code></td><td>The paper-trading agent&rsquo;s public track record: summary stats, open/closed positions with P&amp;L, and the full action ledger</td></tr>
-          <tr><td><code>api/autopsy.json</code></td><td>The autopsy feed: verdicts whose pools collapsed on evidence, with the peak verdict&rsquo;s bull/bear record, the death trigger, and the agent&rsquo;s outcome</td></tr>
-          <tr><td><code>api/api.json</code></td><td>API metadata, generation time, endpoint map</td></tr>
+          <tr><td><span class="method-tag">GET</span><code>api/index.json</code></td><td>All current verdicts from the latest snapshot, best score first</td></tr>
+          <tr><td><span class="method-tag">GET</span><code>api/verdicts/&lt;pool_address&gt;.json</code></td><td>The current verdict for one pool, as an <code>{ok, kind, verdict}</code> envelope</td></tr>
+          <tr><td><span class="method-tag">GET</span><code>api/history/&lt;pool_address&gt;.json</code></td><td>Every verdict ever issued for that pool, oldest first &mdash; the living-verdict timeline</td></tr>
+          <tr><td><span class="method-tag">GET</span><code>api/agent.json</code></td><td>The paper-trading agent&rsquo;s public track record: summary stats, open/closed positions with P&amp;L, and the full action ledger</td></tr>
+          <tr><td><span class="method-tag">GET</span><code>api/autopsy.json</code></td><td>The autopsy feed: verdicts whose pools collapsed on evidence, with the peak verdict&rsquo;s bull/bear record, the death trigger, and the agent&rsquo;s outcome</td></tr>
+          <tr><td><span class="method-tag">GET</span><code>api/api.json</code></td><td>API metadata, generation time, endpoint map</td></tr>
         </tbody>
       </table>
     </div>

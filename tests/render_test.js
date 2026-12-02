@@ -124,6 +124,22 @@ if (mode === "badindex") {
   };
 }
 
+/* ---------------- seed initial state from the real index.html ------
+ * The stub auto-creates elements with hidden=false, but the real page
+ * starts with #view-app / #view-detail / the status boxes hidden.
+ * Parse the real HTML and pre-create every id'd element with the
+ * hidden flag its tag actually carries, so boot/navigation behaviour
+ * (the Explore-button regression test) is exercised faithfully. */
+const fs = require("fs");
+const REAL_HTML = fs.readFileSync(path.join(__dirname, "..", "site", "index.html"), "utf8");
+for (const tagMatch of REAL_HTML.matchAll(/<[a-zA-Z][^>]*>/g)) {
+  const tag = tagMatch[0];
+  const idMatch = tag.match(/\bid="([^"]+)"/);
+  if (!idMatch) continue;
+  const node = elementFor(idMatch[1]);
+  if (/\shidden(?=[\s>])/.test(tag)) node.hidden = true;
+}
+
 /* ---------------- assertions ---------------- */
 function fail(msg) { console.error("RENDER TEST FAIL: " + msg); process.exit(1); }
 function flush() { return new Promise((r) => setImmediate(r)); }
@@ -166,6 +182,44 @@ function findAll(node, pred, out) {
       fail("empty: freshness line should say no snapshot");
     }
     console.log("render-empty-ok");
+    return;
+  }
+
+  if (mode === "nav") {
+    /* Regression test for the dead Explore button (owner's phone):
+     * boot on the front, navigate by hashchange AND by the Explore
+     * anchor's own click handler, assert the views actually swap. */
+    const front = elementFor("view-front");
+    const app = elementFor("view-app");
+    if (front.hidden) fail("nav: front should be visible after boot on #/");
+    if (!app.hidden) fail("nav: app view should start hidden on #/");
+
+    currentHash = "#/verdicts";
+    hashListeners.forEach((fn) => fn());
+    await flushAll();
+    if (!front.hidden) fail("nav: front should hide after hashchange to #/verdicts");
+    if (app.hidden) fail("nav: app should show after hashchange to #/verdicts");
+
+    currentHash = "#/";
+    hashListeners.forEach((fn) => fn());
+    await flushAll();
+    if (front.hidden) fail("nav: front should return after hashchange to #/");
+    if (!app.hidden) fail("nav: app should hide again after hashchange to #/");
+
+    const explore = elementFor("explore-btn");
+    const clickHandlers = (explore._listeners && explore._listeners.click) || [];
+    if (clickHandlers.length === 0) {
+      fail("nav: no click handler registered on the Explore anchor");
+    }
+    clickHandlers.forEach((fn) => fn({ preventDefault() {} }));
+    await flushAll();
+    if (currentHash !== "#/verdicts") {
+      fail("nav: Explore click should set the hash to #/verdicts, got " + currentHash);
+    }
+    if (!front.hidden) fail("nav: front should hide after the Explore click");
+    if (app.hidden) fail("nav: app should show after the Explore click");
+
+    console.log("render-nav-ok");
     return;
   }
 

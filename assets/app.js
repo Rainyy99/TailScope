@@ -236,6 +236,7 @@ function initApp() {
   var els = {
     front: document.getElementById("view-front"),
     app: document.getElementById("view-app"),
+    explore: document.getElementById("explore-btn"),
     screener: document.getElementById("view-screener"),
     detail: document.getElementById("view-detail"),
     freshness: document.getElementById("freshness-line"),
@@ -872,6 +873,7 @@ function initApp() {
     body.replaceChildren();
     hideStatus(els.autopsyStatus);
     if (!payload || payload.ok !== true || !Array.isArray(payload.autopsies)) {
+      els.autopsyStatus.classList.remove("clipping-empty");
       showStatus(els.autopsyStatus, "Autopsy feed unavailable",
         "The autopsy file could not be loaded. The verdicts and track record above are unaffected.", true);
       return;
@@ -880,6 +882,9 @@ function initApp() {
       showStatus(els.autopsyStatus, "No autopsies yet",
         payload.note || "No verdict in the stored history has collapsed on evidence yet. " +
         "Pools that merely rotated out of the feeds are unknown, not dead, and are never listed here.", false);
+      /* The empty morgue is still a filed clipping: dashed cut-line
+       * card + FILED stamp (CSS), copy unchanged and truthful. */
+      els.autopsyStatus.classList.add("clipping-empty");
       return;
     }
     body.appendChild(el("p", "detail-sub",
@@ -962,35 +967,64 @@ function initApp() {
     }
   }
 
-  els.sort.addEventListener("change", function () {
-    state.sort = els.sort.value;
-    renderGrid();
-  });
+  /* Routing is registered FIRST — before the sort listener and before
+   * any fetch — and every non-routing init step runs inside safeInit.
+   * A failure in any of them must never be able to kill navigation or
+   * the initial route() call (the dead Explore-button bug: on the
+   * owner's phone the tap appeared to do nothing — see
+   * AUDIT-design2.md, "Fix round 3"). */
   window.addEventListener("hashchange", route);
+  route();
 
-  loadTrackRecord();
-  loadAutopsy();
+  /* The Explore button does not rely on default anchor behaviour
+   * alone: the click sets the hash AND routes directly, so the tap
+   * works even where a stuck :hover state eats the first click. */
+  if (els.explore) {
+    els.explore.addEventListener("click", function (ev) {
+      if (ev && ev.preventDefault) ev.preventDefault();
+      if (window.location.hash !== "#/verdicts") {
+        window.location.hash = "#/verdicts";
+      }
+      route();
+    });
+  }
 
-  fetchJson("api/index.json").then(function (payload) {
-    if (!payload || !Array.isArray(payload.verdicts)) {
-      throw new Error("index payload malformed");
-    }
-    state.index = payload;
-    renderFreshness();
-    renderFilters();
-    if (payload.empty || payload.verdicts.length === 0) {
-      showStatus(els.screenerStatus, "No verdicts published yet",
-        "The verdict store is empty right now. When the next snapshot is scored, verdicts will appear here.", false);
-    } else {
+  function safeInit(fn) {
+    try { fn(); } catch (err) { /* non-routing init must never kill routing */ }
+  }
+
+  safeInit(function () {
+    els.sort.addEventListener("change", function () {
+      state.sort = els.sort.value;
       renderGrid();
-    }
-    route();
-  }).catch(function () {
-    state.loadError = true;
-    els.freshness.textContent = "The verdict snapshot could not be loaded.";
-    showStatus(els.screenerStatus, "Could not load verdicts",
-      "The snapshot file (api/index.json) could not be fetched or parsed. If you opened this page from a local file, serve the site/ folder over HTTP instead — see the preview instructions in AUDIT-unit3.md.", true);
-    route();
+    });
+  });
+
+  safeInit(loadTrackRecord);
+  safeInit(loadAutopsy);
+
+  safeInit(function () {
+    fetchJson("api/index.json").then(function (payload) {
+      if (!payload || !Array.isArray(payload.verdicts)) {
+        throw new Error("index payload malformed");
+      }
+      state.index = payload;
+      renderFreshness();
+      renderFilters();
+      if (payload.empty || payload.verdicts.length === 0) {
+        showStatus(els.screenerStatus, "No verdicts published yet",
+          "The verdict store is empty right now. When the next snapshot is scored, verdicts will appear here.", false);
+      } else {
+        renderGrid();
+      }
+      route();
+    }).catch(function () {
+      state.loadError = true;
+      els.freshness.textContent = "The verdict snapshot could not be loaded.";
+      showStatus(els.screenerStatus, "Could not load verdicts",
+        "The snapshot file (api/index.json) could not be fetched or parsed. If you opened this page from a local file, serve the site/ folder over HTTP instead — see the preview instructions in AUDIT-unit3.md.", true);
+      route();
+    });
   });
 }
 

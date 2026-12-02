@@ -166,7 +166,8 @@ class TestJsSafety(unittest.TestCase):
         script = str(ROOT / "tests" / "render_test.js")
         for mode, marker in (("xss", "render-xss-ok"),
                              ("badindex", "render-badindex-ok"),
-                             ("empty", "render-empty-ok")):
+                             ("empty", "render-empty-ok"),
+                             ("nav", "render-nav-ok")):
             proc = subprocess.run([NODE, script, mode],
                                   capture_output=True, text=True, timeout=30)
             self.assertEqual(proc.returncode, 0, f"{mode}: {proc.stderr}")
@@ -316,6 +317,96 @@ class TestDesign2FrontAndExecutor(unittest.TestCase):
                               text=True, timeout=30)
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("stance-ok:", proc.stdout)
+
+
+@unittest.skipUnless(NODE, "node not available")
+class TestDesign3FixesAndMenus(unittest.TestCase):
+    """Fix round 3 (owner's phone review of the LIVE site):
+    (1) the front view fills the viewport — no dead cream void;
+    (2) the Explore button actually navigates — layered fix for the
+        stuck-:hover tap trap, the [hidden]-vs-display:flex override,
+        and boot-order fragility;
+    (3) the app-view bands carry Ticker-Bureau department identities.
+    All element ids from design2 must survive unchanged."""
+
+    CSS = (SITE / "assets" / "style.css").read_text(encoding="utf-8") \
+        if (SITE / "assets" / "style.css").exists() else ""
+
+    def test_all_design2_ids_unchanged(self):
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        for el_id in ("view-front", "view-app", "view-screener",
+                      "view-detail", "freshness-line", "label-filters",
+                      "sort-select", "verdict-grid", "screener-status",
+                      "detail-status", "detail-body", "how", "track",
+                      "track-status", "track-body", "autopsy",
+                      "autopsy-status", "autopsy-body", "api"):
+            self.assertIn(f'id="{el_id}"', html, f"id renamed/removed: {el_id}")
+
+    def test_front_fills_viewport(self):
+        css = self.CSS
+        self.assertIn("100svh", css, "front must size to the small viewport height")
+        front_main = re.search(r"\.front-main\s*\{([^}]*)\}", css).group(1)
+        self.assertIn("justify-content: center", front_main,
+                      "hero block must be vertically centred, not top-stuck")
+
+    def test_hidden_attribute_always_wins(self):
+        # #view-front is display:flex (ID specificity) — without this
+        # guard the UA [hidden] rule loses and the front never hides.
+        self.assertRegex(self.CSS, r"\[hidden\]\s*\{\s*display:\s*none\s*!important")
+
+    def test_explore_button_tap_layers(self):
+        css = self.CSS
+        btn = re.search(r"\.explore-btn\s*\{([^}]*)\}", css).group(1)
+        self.assertIn("touch-action: manipulation", btn)
+        self.assertIn("-webkit-tap-highlight-color: transparent", btn)
+        hover = re.search(r"\.explore-btn:hover\s*\{([^}]*)\}", css).group(1)
+        self.assertNotIn("transform", hover,
+                         "hover transform is the mobile first-tap trap")
+        # No hover transform left on the other tap targets either.
+        for sel in (r"a\.card:hover", r"\.exec-btn:hover"):
+            block = re.search(sel + r"\s*\{([^}]*)\}", css).group(1)
+            self.assertNotIn("transform", block, f"hover transform left in {sel}")
+        # The anchor carries an id and app.js wires an explicit handler.
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        self.assertIn('id="explore-btn"', html)
+        js = APP_JS.read_text(encoding="utf-8")
+        self.assertIn('getElementById("explore-btn")', js)
+
+    def test_routing_registered_before_fetches(self):
+        js = APP_JS.read_text(encoding="utf-8")
+        hash_pos = js.index('window.addEventListener("hashchange", route)')
+        sort_pos = js.index('els.sort.addEventListener')
+        fetch_pos = js.index('fetchJson("api/index.json")')
+        self.assertLess(hash_pos, sort_pos,
+                        "hashchange must be registered before the sort listener")
+        self.assertLess(hash_pos, fetch_pos,
+                        "hashchange must be registered before any fetch")
+        self.assertIn("safeInit(loadTrackRecord)", js)
+        self.assertIn("safeInit(loadAutopsy)", js)
+
+    def test_menu_department_identities(self):
+        html = INDEX_HTML.read_text(encoding="utf-8")
+        for marker in ("The Wire Desk", "How the Bureau Works",
+                       "Intake Desk", "Evidence Room", "The Argument",
+                       "Paper Desk", "The Morgue",
+                       "Public Ledger", "Filed Clippings",
+                       "Wire Service for Other Bureaus"):
+            self.assertIn(marker, html, f"department identity missing: {marker}")
+        # Five desks on the wire, numbered.
+        self.assertEqual(html.count('class="step-num"'), 5)
+        # Wire-service endpoints carry GET method tags.
+        self.assertEqual(html.count('class="method-tag"'), 6)
+        # The Argument is two opposing columns.
+        self.assertIn("arg-cols", html)
+        self.assertIn("arg-bull", html)
+        self.assertIn("arg-bear", html)
+
+    def test_menu_styles_present(self):
+        css = self.CSS
+        for marker in (".wire-kicker", ".band-kicker", ".arg-cols",
+                       ".method-tag", "BALANCE", "FILED",
+                       "clipping-empty", "perforation"):
+            self.assertIn(marker, css, f"menu style missing: {marker}")
 
 
 if __name__ == "__main__":
