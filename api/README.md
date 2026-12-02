@@ -39,6 +39,17 @@ here requires payment, an API key, or a wallet.
 - `reserve_in_usd`, `pool_created_at` — pool context (reserve may be null
   for brand-new pools)
 
+Wire selection: `index.json` lists markets, not pool contracts. A pool
+whose reserve is exactly $0 never enters the wire, and each
+(base, quote) pair appears once — the highest-reserve pool wins (the
+same pair can trade on several DEXes at once). Pools the selection
+drops are not deleted: their full history stays under
+`history/<pool_address>.json`. Token names come from GeckoTerminal;
+when its metadata for a token is a bracketed placeholder (e.g.
+"[invalid]"), the name's base side falls back to the token's symbol
+when the payload carries one, else its truncated mint — never an
+invented label.
+
 List and history responses are envelopes: `ok`, `kind`, `api_version`,
 `generated_at`, `snapshot_at` (when the served snapshot was scored), and
 `count`. A single-verdict response is the same envelope without `count`,

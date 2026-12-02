@@ -280,5 +280,52 @@ class TestQuoteCarriage(unittest.TestCase):
         self.assertEqual(v.quote_token_address, self.WSOL)
 
 
+class TestNameSanitization(unittest.TestCase):
+    """Fix round 13: GeckoTerminal emits "[invalid] / SOL" for tokens
+    with broken metadata (observed live, pool 3wybEir6…, 2026-12-02)
+    and intake used to pass it through verbatim.  The fallback is the
+    payload's symbol when carried, else the truncated mint — never an
+    invented label.  make_pool's base mint is "TokenAddr"."""
+
+    def test_placeholder_base_falls_back_to_truncated_mint(self):
+        snap = snap_of(make_pool(name="[invalid] / SOL"))
+        self.assertEqual(snap.name, "TokenA… / SOL")
+
+    def test_scored_verdict_inherits_sanitized_name(self):
+        v = score_pool(snap_of(make_pool(name="[invalid] / SOL")), now=NOW)
+        self.assertEqual(v.name, "TokenA… / SOL")
+        # The quote side was healthy and survives as the symbol.
+        self.assertEqual(v.quote_symbol, "SOL")
+
+    def test_unknown_placeholder_and_empty_name(self):
+        self.assertEqual(snap_of(make_pool(name="[unknown]")).name,
+                         "TokenA…")
+        self.assertEqual(snap_of(make_pool(name="")).name, "TokenA…")
+        self.assertEqual(snap_of(make_pool(name="  / SOL")).name,
+                         "TokenA… / SOL")
+
+    def test_healthy_names_pass_through_untouched(self):
+        self.assertEqual(snap_of(make_pool(name="TEST / SOL")).name,
+                         "TEST / SOL")
+        # Brackets inside a longer name are not a placeholder.
+        self.assertEqual(snap_of(make_pool(name="T[EST] / SOL")).name,
+                         "T[EST] / SOL")
+
+    def test_placeholder_quote_side_falls_back_to_quote_mint(self):
+        snap = snap_of(make_pool(name="TEST / [invalid]"))
+        self.assertEqual(snap.name, "TEST / So1111…")
+
+    def test_payload_symbol_wins_over_truncated_mint(self):
+        payload = {
+            "data": [make_pool(name="[invalid] / SOL")],
+            "included": [{
+                "type": "token", "id": "solana_TokenAddr",
+                "attributes": {"symbol": "REALTOK", "name": "Real Token"},
+            }],
+        }
+        snaps = fetch_mod.pools_from_payload(payload, NOW, "test")
+        self.assertEqual(snaps[0].name, "REALTOK / SOL")
+
+
 if __name__ == "__main__":
     unittest.main()

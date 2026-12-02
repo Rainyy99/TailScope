@@ -2,14 +2,14 @@
   "ok": true,
   "kind": "verdict_list",
   "api_version": "1",
-  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "generated_at": "2026-12-02T21:04:28.304539+00:00",
   "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "filters": {
     "min_score": null,
     "label": null
   },
-  "count": 40,
+  "count": 38,
   "verdicts": [
     {
       "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
@@ -897,7 +897,7 @@
     {
       "pool_address": "3wybEir6Ctk2TeKFYqvmX8jEUbn9TFh867deJ41RtWZX",
       "base_token_address": "97QzrnmKoEDu7jLwP3C5FbpYzDH3xxfmuhB46u718rmC",
-      "name": "[invalid] / SOL",
+      "name": "97Qzrn\u2026 / SOL",
       "score": 52.44,
       "label": "WATCH",
       "sub_scores": {
@@ -1162,73 +1162,6 @@
       "verdict_at": "2026-12-02T20:52:30.237609+00:00",
       "pool_created_at": "2026-12-02T19:32:12+00:00",
       "reserve_in_usd": 1463.8344,
-      "age_status": "fresh",
-      "quote_token_address": "So11111111111111111111111111111111111111112",
-      "quote_symbol": "SOL"
-    },
-    {
-      "pool_address": "HVyFcWZ17RGcd6UkThjbGqPshKUjP4X9tAAnzHaxiAk1",
-      "base_token_address": "6K1exfT98xAwoys4cosG8AgaHrQZfTdMbmwVy6doPuNR",
-      "name": "MONKEY / SOL",
-      "score": 19.23,
-      "label": "AVOID",
-      "sub_scores": {
-        "demand_proof": 52.04,
-        "liquidity": 5.38,
-        "momentum_sanity": 8.0
-      },
-      "bull_reasons": [
-        "Buyers lead sellers 2 : 1 (24h)",
-        "Activity present in 6/6 windows \u2014 not a single burst"
-      ],
-      "bear_points": [
-        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
-        "Volume per trader only $0.17 \u2014 dust-sized trades, no real size behind demand",
-        "Liquidity only $1 \u2014 any real position moves the price",
-        "Price already +6,716% in 24h \u2014 late entries chase the top",
-        "RED FLAG: EXTREME_PRICE_MOVE"
-      ],
-      "red_flags": [
-        "EXTREME_PRICE_MOVE"
-      ],
-      "data_timestamp": "2026-12-02T20:52:30.235669+00:00",
-      "verdict_at": "2026-12-02T20:52:30.237609+00:00",
-      "pool_created_at": "2026-12-02T19:32:01+00:00",
-      "reserve_in_usd": 0.9511,
-      "age_status": "fresh",
-      "quote_token_address": "So11111111111111111111111111111111111111112",
-      "quote_symbol": "SOL"
-    },
-    {
-      "pool_address": "9KNvzB3SHqK3J9j5o6yZNqqaRU6WQEcYNA2wYaP8CB74",
-      "base_token_address": "6K1exfT98xAwoys4cosG8AgaHrQZfTdMbmwVy6doPuNR",
-      "name": "MONKEY / SOL",
-      "score": 6.6,
-      "label": "AVOID",
-      "sub_scores": {
-        "demand_proof": 63.2,
-        "liquidity": 0.0,
-        "momentum_sanity": 100.0
-      },
-      "bull_reasons": [
-        "Buyers lead sellers 1 : 0 (24h)",
-        "Activity present in 6/6 windows \u2014 not a single burst"
-      ],
-      "bear_points": [
-        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
-        "Volume per trader only $0.04 \u2014 dust-sized trades, no real size behind demand",
-        "Reserve is $0 \u2014 no exit liquidity",
-        "RED FLAG: NO_LIQUIDITY",
-        "RED FLAG: SINGLE_TRADER"
-      ],
-      "red_flags": [
-        "NO_LIQUIDITY",
-        "SINGLE_TRADER"
-      ],
-      "data_timestamp": "2026-12-02T20:52:30.235669+00:00",
-      "verdict_at": "2026-12-02T20:52:30.237609+00:00",
-      "pool_created_at": "2026-12-02T19:32:01+00:00",
-      "reserve_in_usd": 0.0,
       "age_status": "fresh",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL"

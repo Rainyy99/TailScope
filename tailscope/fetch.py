@@ -96,6 +96,30 @@ def cache_raw(payload: dict, name: str, raw_dir: Path,
     return path
 
 
+def _token_symbols_from_payload(payload: dict) -> dict:
+    """mint -> symbol from the payload's ``included`` token table.
+
+    List responses do not always carry ``included`` (the 2026-12-02
+    captures have none); when they do, the symbols let name
+    sanitization prefer a real symbol over a truncated mint for
+    placeholder-named tokens (fix round 13).
+    """
+    symbols = {}
+    included = payload.get("included")
+    if not isinstance(included, list):
+        return symbols
+    for entry in included:
+        if not isinstance(entry, dict) or entry.get("type") != "token":
+            continue
+        rid = entry.get("id")
+        symbol = (entry.get("attributes") or {}).get("symbol")
+        if isinstance(rid, str) and rid.startswith("solana_"):
+            rid = rid[len("solana_"):]
+        if rid and symbol:
+            symbols[rid] = symbol
+    return symbols
+
+
 def pools_from_payload(payload: dict, fetched_at: datetime,
                        source: str) -> list:
     """Normalise a GeckoTerminal list payload into PoolSnapshots."""
@@ -104,11 +128,13 @@ def pools_from_payload(payload: dict, fetched_at: datetime,
         raise FetchError("Payload has no 'data' field")
     if not isinstance(data, list):
         raise FetchError("Payload 'data' is not a list")
+    token_symbols = _token_symbols_from_payload(payload)
     snapshots = []
     for pool in data:
         if not isinstance(pool, dict):
             continue
-        snapshots.append(PoolSnapshot.from_api_pool(pool, fetched_at, source))
+        snapshots.append(PoolSnapshot.from_api_pool(
+            pool, fetched_at, source, token_symbols=token_symbols))
     return snapshots
 
 

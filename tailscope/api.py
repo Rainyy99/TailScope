@@ -42,6 +42,59 @@ def _iso(dt: Optional[datetime]) -> Optional[str]:
     return dt.isoformat() if dt else None
 
 
+def _reserve_rank(verdict: dict) -> float:
+    """Reserve used for pair-dedupe ranking.  An unknown reserve
+    (None — brand-new pool, not yet reported) ranks below every known
+    reserve: a pool we can measure beats a pool we cannot."""
+    reserve = verdict.get("reserve_in_usd")
+    if isinstance(reserve, (int, float)):
+        return float(reserve)
+    return -1.0
+
+
+def _wire_select(verdicts: list) -> list:
+    """Data-sanity selection for the wire (fix round 13).
+
+    Applied at serve time over the latest snapshot only; the stored
+    snapshots themselves are never altered, so history (and the
+    autopsy derived from it) keeps every pool, and the paper agent —
+    which reads snapshots directly — is unaffected.  Two rules:
+
+    1. A pool whose reserve is exactly $0 never enters the wire.
+       It is a corpse: no exit liquidity exists, and listing it as a
+       current verdict lends it credibility it has not earned.  An
+       *unknown* reserve (None) is not zero and stays.
+    2. Each (base_token, quote_token) pair appears ONCE — the pool
+       with the highest reserve wins.  The same pair trades on
+       several DEXes at once (observed live: MONKEY/SOL ×3, two of
+       them corpses); the wire is a list of markets, not of pool
+       contracts, and the liquid pool is the market.  Verdicts whose
+       pair cannot be keyed (a mint missing from old stored data)
+       are never merged with anything.  Selection only: the winning
+       verdict's stored content passes through byte-faithful, and
+       output order follows the stored best-first order.
+    """
+    live = []
+    for verdict in verdicts:
+        reserve = verdict.get("reserve_in_usd")
+        if isinstance(reserve, (int, float)) and reserve == 0:
+            continue
+        live.append(verdict)
+    best = {}
+    for verdict in live:
+        base = verdict.get("base_token_address")
+        quote = verdict.get("quote_token_address")
+        if base and quote:
+            key = (base, quote)
+        else:
+            key = ("__pool__", verdict["pool_address"])
+        rank = _reserve_rank(verdict)
+        if key not in best or rank > best[key][0]:
+            best[key] = (rank, verdict)
+    winners = {id(verdict) for _, verdict in best.values()}
+    return [verdict for verdict in live if id(verdict) in winners]
+
+
 def _serve_verdict(stored: dict, now: datetime) -> dict:
     """Return a serve-ready copy of a stored verdict dict.
 
@@ -115,12 +168,15 @@ class VerdictStore:
         return self._snapshots[-1]["run_at"]
 
     def _latest_verdicts(self) -> list:
-        """Newest snapshot's verdicts, deduplicated by pool address.
+        """The wire: newest snapshot's verdicts, selected for sanity.
 
-        Unit 1 already dedups, but the same pool can arrive from both the
-        new-pools and trending sources; the API guarantees one entry per
-        pool regardless of what a snapshot contains.  First occurrence
-        wins (snapshots are stored best-first by score).
+        Deduplicated by pool address first (the same pool can arrive
+        from both the new-pools and trending sources; first occurrence
+        wins — snapshots are stored best-first by score), then passed
+        through :func:`_wire_select`: zero-reserve pools excluded and
+        each (base, quote) pair reduced to its highest-reserve pool.
+        This selection is the ONLY view of "current" the API serves;
+        :meth:`history` still returns every stored verdict.
         """
         if not self._snapshots:
             return []
@@ -132,7 +188,7 @@ class VerdictStore:
                 continue
             seen.add(address)
             unique.append(verdict)
-        return unique
+        return _wire_select(unique)
 
     # -- queries ---------------------------------------------------------
 
@@ -176,7 +232,10 @@ class VerdictStore:
         return entries
 
     def pool_addresses(self) -> list:
-        """Pool addresses in the latest snapshot (export helper)."""
+        """Pool addresses on the wire (export helper): the latest
+        snapshot after address dedup + wire selection.  Pools the
+        selection drops keep history files but get no current-verdict
+        file — the archived-detail path serves them from history."""
         return [v["pool_address"] for v in self._latest_verdicts()]
 
     def known_addresses(self) -> list:

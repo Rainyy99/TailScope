@@ -964,3 +964,36 @@ JSONs, README, USDC verdict + rotated history files.
 [hidden] guard, nav layers, slip rules pinned to agent.py,
 reduced-motion, desktop-mode CSS. Presentation/export only: no
 agent decision logic changed anywhere.
+
+## Fix round 13 — data sanity (pair dedupe, zero-reserve, name sanitization)
+
+Owner's catch: the wire listed "MONKEY / SOL" three times and one
+verdict was literally named "[invalid] / SOL" — the round-12
+matrix verified rendering, not data sanity. Full record:
+`AUDIT-matrix.md` ("Round 13 — data sanity").
+
+**Fixes (pipeline level; scoring/agent rules untouched).**
+(1) Wire selection in `VerdictStore._latest_verdicts`
+(`tailscope/api.py: _wire_select`): zero-reserve pools never
+enter the wire, and each (base, quote) pair appears once —
+highest reserve wins; stored snapshots and history keep every
+pool, and the winner's content is byte-faithful. (2) Name
+sanitization at intake (`tailscope/models.py:
+sanitize_pair_name`, wired into `PoolSnapshot.from_api_pool`;
+symbols from the payload's `included` table via
+`fetch.pools_from_payload`): an empty or bracketed-placeholder
+name side falls back to the payload symbol, else the truncated
+mint — "[invalid] / SOL" is now "97Qzrn… / SOL". The 2 stored
+history entries were backfilled identity-only (name field only,
+diff-proven). (3) Permanent gate `tests/test_data_sanity.py`
+over the real exports: no duplicate pairs, no zero reserves, no
+placeholder names (index + per-pool + latest history entries),
+every open position resolves.
+
+**Result.** Exports regenerated (agent NOT run): wire 40 → 38;
+MONKEY survivor `FyW3vsud…` at 81.24 / $12,792.58 unchanged;
+losers keep history files only; `agent.json` + ledger untouched;
+all 39 positions resolve. Suite 170 → **186, all green** (strict
+matrix findings=0 over the new exports); `node --check` clean;
+smoke 200s incl. both loser history files, loser verdict files
+correctly 404.

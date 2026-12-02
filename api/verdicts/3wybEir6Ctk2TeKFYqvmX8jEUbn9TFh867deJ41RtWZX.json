@@ -2,13 +2,13 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-02T20:52:30.359808+00:00",
+  "generated_at": "2026-12-02T21:04:28.304539+00:00",
   "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "3wybEir6Ctk2TeKFYqvmX8jEUbn9TFh867deJ41RtWZX",
     "base_token_address": "97QzrnmKoEDu7jLwP3C5FbpYzDH3xxfmuhB46u718rmC",
-    "name": "[invalid] / SOL",
+    "name": "97Qzrn\u2026 / SOL",
     "score": 52.44,
     "label": "WATCH",
     "sub_scores": {

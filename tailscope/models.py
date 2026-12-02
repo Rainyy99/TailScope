@@ -8,11 +8,84 @@ may have ``reserve_in_usd`` / ``fdv_usd`` / ``market_cap_usd`` set to None.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field, asdict
 from datetime import datetime, timezone
 from typing import Optional
 
 WINDOWS = ("m5", "m15", "m30", "h1", "h6", "h24")
+
+# ---------------------------------------------------------------------------
+# Pair-name sanitization (fix round 13)
+#
+# GeckoTerminal formats pair names itself as "BASE / QUOTE", and for
+# tokens whose metadata is broken it emits a bracketed placeholder as
+# the base side — observed live: "[invalid] / SOL" (pool 3wybEir6…,
+# 2026-12-02), which our intake used to pass through verbatim into
+# verdicts, history, exports and the front-page tape.  A placeholder
+# is not a name: the card becomes unidentifiable and reads as our own
+# error.  Sanitizing here, at the single point every snapshot is
+# built, means verdicts, history and the tape all inherit the fix.
+# ---------------------------------------------------------------------------
+
+_BRACKETED_PLACEHOLDER = re.compile(r"^\[.*\]$")
+
+
+def _is_broken_name_side(text) -> bool:
+    """True for a name side that carries no identity: missing, empty,
+    or a bracketed placeholder such as "[invalid]" / "[unknown]"."""
+    if text is None:
+        return True
+    stripped = str(text).strip()
+    return not stripped or bool(_BRACKETED_PLACEHOLDER.match(stripped))
+
+
+def _truncated_mint(address) -> Optional[str]:
+    """First 6 chars + "…" — identifiable, and never an invented name."""
+    if not address:
+        return None
+    text = str(address)
+    return text[:6] + "…" if len(text) > 6 else text
+
+
+def sanitize_pair_name(raw_name, base_token_address=None,
+                       quote_token_address=None, base_symbol=None,
+                       quote_symbol=None, pool_address=None) -> str:
+    """Return a truthful pair name for display.
+
+    A healthy "BASE / QUOTE" name passes through untouched.  A side
+    that is empty or a bracketed placeholder is replaced by, in
+    order: the token symbol when the payload carries one (the
+    ``included`` token table), else the truncated token mint, else
+    the truncated pool address.  The fallback is deliberately NOT an
+    invented label: a truncated mint identifies the exact token and
+    admits, honestly, that it has no readable name on file.
+    """
+    name = (raw_name or "").strip()
+    if " / " in name:
+        base_side, quote_side = (part.strip()
+                                 for part in name.rsplit(" / ", 1))
+    elif "/" in name and (name.startswith("/") or name.endswith("/")
+                          or " /" in name or "/ " in name):
+        # Malformed pair name (e.g. " / SOL" once stripped): a slash
+        # hugging one side still separates base from quote.
+        base_side, quote_side = (part.strip()
+                                 for part in name.rsplit("/", 1))
+    else:
+        base_side, quote_side = name, None
+
+    if _is_broken_name_side(base_side):
+        base_side = (
+            base_symbol if not _is_broken_name_side(base_symbol) else None
+        ) or _truncated_mint(base_token_address) \
+            or _truncated_mint(pool_address) or "unnamed"
+    if quote_side is not None and _is_broken_name_side(quote_side):
+        quote_side = (
+            quote_symbol if not _is_broken_name_side(quote_symbol) else None
+        ) or _truncated_mint(quote_token_address)
+    if quote_side:
+        return f"{base_side} / {quote_side}"
+    return base_side
 
 
 def _to_float(value) -> Optional[float]:
@@ -86,7 +159,8 @@ class PoolSnapshot:
 
     @classmethod
     def from_api_pool(cls, pool: dict, fetched_at: Optional[datetime] = None,
-                      source: str = "geckoterminal") -> "PoolSnapshot":
+                      source: str = "geckoterminal",
+                      token_symbols: Optional[dict] = None) -> "PoolSnapshot":
         attrs = pool.get("attributes") or {}
         rels = pool.get("relationships") or {}
 
@@ -96,6 +170,19 @@ class PoolSnapshot:
             if isinstance(rid, str) and rid.startswith("solana_"):
                 return rid[len("solana_"):]
             return rid
+
+        base_token_address = rel_id("base_token")
+        quote_token_address = rel_id("quote_token")
+        pool_address = attrs.get("address") or pool.get("id") or ""
+        symbols = token_symbols or {}
+        name = sanitize_pair_name(
+            attrs.get("name"),
+            base_token_address=base_token_address,
+            quote_token_address=quote_token_address,
+            base_symbol=symbols.get(base_token_address),
+            quote_symbol=symbols.get(quote_token_address),
+            pool_address=pool_address,
+        )
 
         tx = attrs.get("transactions") or {}
         vol = attrs.get("volume_usd") or {}
@@ -114,10 +201,10 @@ class PoolSnapshot:
             )
 
         return cls(
-            pool_address=attrs.get("address") or pool.get("id") or "",
-            name=attrs.get("name") or "",
-            base_token_address=rel_id("base_token"),
-            quote_token_address=rel_id("quote_token"),
+            pool_address=pool_address,
+            name=name,
+            base_token_address=base_token_address,
+            quote_token_address=quote_token_address,
             dex_id=rel_id("dex"),
             pool_created_at=parse_iso8601(attrs.get("pool_created_at")),
             reserve_in_usd=_to_float(attrs.get("reserve_in_usd")),

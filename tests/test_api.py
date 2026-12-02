@@ -20,11 +20,12 @@ T0 = datetime(2026, 12, 2, 12, 0, 0, tzinfo=timezone.utc)
 
 
 def make_verdict(address, score=50.0, label="WATCH", verdict_at=None,
-                 data_timestamp=None):
+                 data_timestamp=None, reserve_in_usd=1000.0,
+                 base_token_address=None, quote_token_address=None):
     verdict_at = verdict_at or T0
-    return {
+    verdict = {
         "pool_address": address,
-        "base_token_address": "BASE" + address,
+        "base_token_address": base_token_address or ("BASE" + address),
         "name": f"TOK{address} / SOL",
         "score": score,
         "label": label,
@@ -36,9 +37,12 @@ def make_verdict(address, score=50.0, label="WATCH", verdict_at=None,
         "data_timestamp": (data_timestamp or verdict_at).isoformat(),
         "verdict_at": verdict_at.isoformat(),
         "pool_created_at": "2026-12-01T00:00:00+00:00",
-        "reserve_in_usd": 1000.0,
+        "reserve_in_usd": reserve_in_usd,
         "age_status": "fresh",
     }
+    if quote_token_address is not None:
+        verdict["quote_token_address"] = quote_token_address
+    return verdict
 
 
 def write_snapshot(directory: Path, name: str, verdicts, run_at=None):
@@ -122,6 +126,92 @@ class TestDedup(StoreCase):
         self.assertEqual(len(verdicts), 2)
         # First occurrence (best-first storage order) wins.
         self.assertEqual(store.get_verdict("POOL_A")["score"], 90.0)
+
+
+class TestWireSelection(StoreCase):
+    """Fix round 13: the wire is a list of markets, not pool contracts.
+
+    Observed live on the 2026-12-02 wire: MONKEY/SOL traded on three
+    pool contracts at once (reserves $12,792 / $0.95 / $0.00) and all
+    three were listed.  Selection is serve-time only — stored
+    snapshots and history keep every pool.
+    """
+
+    WSOL = "So11111111111111111111111111111111111111112"
+
+    def _monkey_wire(self):
+        write_snapshot(self.dir, "20261202T120000Z.json", [
+            make_verdict("POOL_THIN", score=19.0, label="AVOID",
+                         reserve_in_usd=0.9511,
+                         base_token_address="MONKEYMINT",
+                         quote_token_address=self.WSOL),
+            make_verdict("POOL_REAL", score=81.0, label="STRONG",
+                         reserve_in_usd=12792.58,
+                         base_token_address="MONKEYMINT",
+                         quote_token_address=self.WSOL),
+            make_verdict("POOL_CORPSE", score=6.0, label="AVOID",
+                         reserve_in_usd=0.0,
+                         base_token_address="MONKEYMINT",
+                         quote_token_address=self.WSOL),
+            make_verdict("POOL_OTHER", score=65.0, label="WATCH"),
+        ])
+        return VerdictStore(self.dir, now=T0)
+
+    def test_pair_appears_once_highest_reserve_wins(self):
+        store = self._monkey_wire()
+        verdicts = store.list_verdicts()
+        self.assertEqual([v["pool_address"] for v in verdicts],
+                         ["POOL_REAL", "POOL_OTHER"])
+        self.assertEqual(store.pool_addresses(),
+                         ["POOL_REAL", "POOL_OTHER"])
+
+    def test_losers_leave_the_wire_but_keep_history(self):
+        store = self._monkey_wire()
+        self.assertIsNone(store.get_verdict("POOL_THIN"))
+        self.assertIsNone(store.get_verdict("POOL_CORPSE"))
+        self.assertEqual(len(store.history("POOL_THIN")), 1)
+        self.assertEqual(len(store.history("POOL_CORPSE")), 1)
+
+    def test_winner_content_is_byte_faithful(self):
+        store = self._monkey_wire()
+        winner = store.get_verdict("POOL_REAL")
+        self.assertEqual(winner["score"], 81.0)
+        self.assertEqual(winner["reserve_in_usd"], 12792.58)
+        self.assertEqual(winner["label"], "STRONG")
+
+    def test_zero_reserve_excluded_even_when_sole_copy(self):
+        write_snapshot(self.dir, "20261202T120000Z.json", [
+            make_verdict("POOL_DEAD", reserve_in_usd=0.0,
+                         base_token_address="DEADMINT",
+                         quote_token_address=self.WSOL),
+            make_verdict("POOL_OK", score=65.0),
+        ])
+        store = VerdictStore(self.dir, now=T0)
+        self.assertEqual([v["pool_address"] for v in store.list_verdicts()],
+                         ["POOL_OK"])
+        self.assertEqual(len(store.history("POOL_DEAD")), 1)
+
+    def test_unknown_reserve_is_not_zero_and_stays(self):
+        write_snapshot(self.dir, "20261202T120000Z.json", [
+            make_verdict("POOL_NEW", reserve_in_usd=None,
+                         base_token_address="NEWMINT",
+                         quote_token_address=self.WSOL),
+        ])
+        store = VerdictStore(self.dir, now=T0)
+        self.assertEqual([v["pool_address"] for v in store.list_verdicts()],
+                         ["POOL_NEW"])
+
+    def test_unkeyable_pair_is_never_merged(self):
+        # Old stored verdicts may lack the quote mint entirely; two
+        # pools sharing a base mint must NOT collapse into one.
+        write_snapshot(self.dir, "20261202T120000Z.json", [
+            make_verdict("POOL_A", reserve_in_usd=10.0,
+                         base_token_address="SHAREDMINT"),
+            make_verdict("POOL_B", reserve_in_usd=99999.0,
+                         base_token_address="SHAREDMINT"),
+        ])
+        store = VerdictStore(self.dir, now=T0)
+        self.assertEqual(len(store.list_verdicts()), 2)
 
 
 class TestHistory(StoreCase):

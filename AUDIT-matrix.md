@@ -121,3 +121,100 @@ defect class, one small pool away from lying. `fmtUsd` now uses the
 same significant-figure form as `fmtPrice` for 0 < value < $0.01;
 exactly-zero still prints `$0.00`, and ≥ $0.01 rendering is
 unchanged.
+## Round 13 — data sanity (pair dedupe, zero-reserve, name sanitization)
+
+Date: 2026-12-03 (WIB). Owner's catch, again on the live wire: the
+screener listed "MONKEY / SOL" three times and one verdict was
+literally named "[invalid] / SOL". Round 12's matrix verified that
+the site RENDERS the real exports correctly; it never asked whether
+the exported data itself is sane. This round fixes the data layer
+and adds the missing gate.
+
+### Findings (verified against index.json + stored snapshots)
+
+- **S1 — same pair, three pool contracts.** MONKEY/SOL (base
+  `6K1exfT9…`, quote WSOL) appeared 3× on the 40-verdict wire:
+  `FyW3vsud…` (reserve $12,792.58, score 81.24 — the real market;
+  the pool the paper agent holds), `HVyFcWZ1…` (meteora-damm-v2,
+  reserve $0.9511, score 19.23) and `9KNvzB3S…` (meteora-dbc,
+  reserve $0.00, score 6.6). Intake deduped by pool ADDRESS only,
+  so parallel pools of one pair across DEXes all listed.
+- **S2 — zero-reserve pool on the wire.** The $0.00 MONKEY corpse
+  above: a pool with no exit liquidity presented as a current
+  verdict.
+- **S3 — placeholder name passed through.** Pool `3wybEir6…`
+  (pump-fun, reserve $1,618.06, score 52.44) is named
+  "[invalid] / SOL" in the GeckoTerminal payload itself — the raw
+  cache (`20261202T193307Z-new_pools.json`) carries the literal
+  string; the payload has no `included` token table and no symbol
+  field. No "invalid" string exists in `tailscope/*.py`: intake
+  passed upstream's broken metadata through unsanitized into
+  verdicts, history, exports and the tape. It was the ONLY
+  placeholder-named pool across all stored snapshots.
+
+### Fixes (pipeline/intake level; scoring + agent rules untouched)
+
+- **Wire selection** (`tailscope/api.py: _wire_select`, applied in
+  `VerdictStore._latest_verdicts` — the single serve-time view of
+  "current" behind list/get/pool_addresses and therefore the
+  export): (1) a verdict with `reserve_in_usd == 0` never enters
+  the wire (None = unknown stays — unknown is not zero);
+  (2) each (base_token_address, quote_token_address) pair appears
+  once, highest reserve wins (unknown reserve ranks below any
+  known one); verdicts whose pair cannot be keyed (a mint missing
+  from old stored data) are never merged. Selection ONLY: the
+  winner's stored content passes through byte-faithful (verified:
+  zero field diffs vs the stored snapshot). Stored snapshots are
+  never altered by selection, `history()` still returns every
+  pool, and the agent — which reads snapshots directly — is
+  unaffected.
+- **Name sanitization** (`tailscope/models.py:
+  sanitize_pair_name`, called from `PoolSnapshot.from_api_pool` —
+  the earliest shared point, so verdicts, history and the tape
+  inherit it): a name side that is empty or a bracketed placeholder
+  (`^\[.*\]$`) is replaced by the token symbol when the payload
+  carries one (the `included` token table, now wired through
+  `fetch.pools_from_payload`), else the truncated mint
+  (first 6 chars + "…"), else the truncated pool address. The
+  ex-"[invalid]" pool is now "97Qzrn… / SOL" — identifiable and
+  honest; no name is invented. Healthy names pass through
+  untouched, including brackets inside a longer name; a broken
+  QUOTE side gets the symmetric treatment. The rule is documented
+  in the exported API README.
+- **Stored-history backfill** (identity-only, same doctrine as
+  round 12): the 2 stored verdict entries carrying the placeholder
+  name (snapshots 19:33 + 20:52 UTC) were rewritten through the
+  same `sanitize_pair_name`; a field-level diff proved only
+  `name` changed (quote_symbol "SOL" was already correct).
+  Scores, labels, timestamps untouched.
+- **Intake proof from caches:** re-scoring the cached payloads
+  through the fixed pipeline (dry run, nothing persisted) yields
+  40 snapshots / 40 verdicts with zero broken names.
+
+### Regeneration + verification
+
+Exports regenerated with `python3 -m tailscope.export_api` (the
+agent was NOT run): wire **40 → 38** verdicts; MONKEY/SOL appears
+once — survivor `FyW3vsud…`, score 81.24 and reserve $12,792.58
+unchanged. Both losing pools lost their `verdicts/<addr>.json`
+(404, as designed) and keep `history/<addr>.json` (200) — the
+archived-detail path serves them. `agent.json` is byte-identical
+beyond `generated_at`; the ledger is byte-identical; all 39 open
+positions resolve (the held MONKEY pool is the survivor; no
+position sat on a losing pool). 161 history files exported.
+
+### The permanent gate
+
+`tests/test_data_sanity.py` asserts over the REAL exports:
+(a) no duplicate (base, quote) pair in the index; (b) no
+zero-reserve verdict in the index; (c) no empty/bracketed-
+placeholder base side in any name — index, per-pool files, and
+the latest entry of every history file; (d) every open position
+resolves in index ∪ history. Pre-fix it failed on exactly the
+three live defects; post-fix it is green, and because the
+per-cycle audit re-runs the whole suite over each fresh export,
+this class is now caught by the cycle, not by the owner.
+Suite: 170 → **186 tests, all green** (incl. the strict matrix,
+findings=0 over the regenerated exports). `node --check` clean;
+smoke 200s on /, assets, API JSONs, README, winner + ex-invalid
+verdict files and both loser history files.
