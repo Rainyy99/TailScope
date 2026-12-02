@@ -81,17 +81,26 @@ h1, h2, .front-mast { font-family: var(--display); }
 .plate-rule { height: 8px; }
 .plate-rule-top { border-top: 5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
 .plate-rule-bottom { border-top: 1.5px solid var(--ink); border-bottom: 5px solid var(--ink); }
-.front-mast { font-weight: 900; font-size: 1.85rem; line-height: 1.05; margin: 13px 0 5px; }
+.front-mast { font-weight: 900; font-size: 1.85rem; line-height: 1.05; margin: 13px 0 5px; text-align: left; }
 .front-mast span { color: var(--red); }
 .front-tagline {
-  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.14em;
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.13em;
   text-transform: uppercase; color: var(--muted); margin: 0 0 13px;
+  /* Left-aligned, natural wrap (round 11): justified alignment is
+   * what stretched the tagline's word gaps apart at desktop-mode
+   * scales; justified text is banned stylesheet-wide (test-enforced). */
+  text-align: left;
 }
 .dateline {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 18px;
   font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em;
   color: var(--muted); margin: 9px 0 0;
 }
+/* Round 11: each dateline segment is atomic — the flex row may wrap
+ * BETWEEN segments, never inside one, so "LAST PRINTED 54M AGO"
+ * can no longer shatter mid-phrase at desktop-mode widths. The
+ * dateline font also never steps up at the width breakpoints. */
+.dateline > span { white-space: nowrap; }
 .wire-dot {
   display: inline-block; width: 7px; height: 7px; border-radius: 50%;
   background: var(--red); margin-right: 7px; vertical-align: 1px;
@@ -105,8 +114,12 @@ h1, h2, .front-mast { font-family: var(--display); }
 
 /* Hero: left-aligned natural flow (no centring), drop-cap story,
  * the LATE EDITION stamp anchored in the hero's top-right corner.
- * The headline carries right padding so the stamp can never sit on
- * top of headline text, at any width. */
+ * Below 768px the headline carries right padding so the stamp can
+ * never sit on top of headline text; at 768px and up the padding
+ * comes off and the headline instead takes a max-width (12em),
+ * leaving clear space at its right inside the hero for the stamp
+ * (round 11 — the all-widths padding strangled the measure at
+ * desktop-mode scales and collapsed the headline to five lines). */
 .hero { position: relative; padding: 30px 0 12px; }
 .late-stamp {
   position: absolute; top: 4px; right: 2px;
@@ -254,25 +267,46 @@ h1, h2, .front-mast { font-family: var(--display); }
 .rule-text { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
 .rule-text strong { color: var(--ink); }
 
-/* Front responsive steps (round 6): single column at every size;
- * type steps UP and the measure widens at tablet and desktop widths.
- * Fixed rem steps only — no vw sizing anywhere, so a phone reporting
- * a desktop-width viewport (desktop mode) lands on the tablet step
- * and renders identically stable. */
+/* Front responsive steps (round 6, tempered in round 11): single
+ * column at every size; type steps UP and the measure widens at
+ * tablet and desktop widths. Fixed rem steps only — no vw sizing
+ * anywhere, so a phone reporting a desktop-width viewport (desktop
+ * mode) lands on the tablet step and renders identically stable.
+ * Round 11 reduced the steps (masthead 2.3/2.9 → 2.15/2.6rem,
+ * headline 2.9/3.4 → 2.65/3.0rem) after the owner's desktop-mode
+ * screenshots showed the masthead wrapping and the headline
+ * collapsing; the width math is in AUDIT-design2.md, round 11. */
 @media (min-width: 768px) {
   .front-main { max-width: 920px; padding: 30px 34px 34px; }
   .front-footer { max-width: 920px; padding-left: 34px; padding-right: 34px; }
-  .front-mast { font-size: 2.3rem; }
-  .front-h { font-size: 2.9rem; }
+  .front-mast { font-size: 2.15rem; }
+  /* Stamp room comes from the measure now, not from padding: the
+   * headline caps at 12em and the hero's remaining right-hand space
+   * is where the stamp sits. */
+  .front-h { font-size: 2.65rem; max-width: 12em; padding-right: 0; }
   .front-story { font-size: 1.06rem; }
   .big-tape-chunk { font-size: 1rem; }
 }
 @media (min-width: 1100px) {
   .front-main { max-width: 1040px; }
   .front-footer { max-width: 1040px; }
-  .front-mast { font-size: 2.9rem; }
-  .front-h { font-size: 3.4rem; }
+  .front-mast { font-size: 2.6rem; }
+  .front-h { font-size: 3.0rem; }
   .front-story { max-width: 34em; }
+  .hero { padding-top: 38px; }
+  .lower-fold { margin-top: 48px; }
+}
+/* Tall viewports (round 11): on tall phones the leftover space used
+ * to collect as one hole above the pinned footer. The section gaps
+ * grow modestly instead, so the leftover splits into breathing room
+ * between sections. Subtle on purpose — no giant gaps. Placed after
+ * the width blocks so it wins where both apply. */
+@media (min-height: 800px) {
+  .hero { padding-top: 44px; }
+  .tape-block { margin-top: 36px; }
+  .front-story { margin-top: 34px; margin-bottom: 40px; }
+  .lower-fold { margin-top: 54px; }
+  .edition-box { margin-bottom: 46px; }
 }
 
 /* Directory footer: a double-rule strip naming the bureau's desks

@@ -661,7 +661,9 @@ class TestDesign6BigTape(unittest.TestCase):
         # no two-column front grid appears at desktop widths).
         start = css.index("@media (min-width: 1100px)")
         wide = css[start:start + 800]
-        self.assertIn("font-size: 3.4rem", wide)
+        # Round 11 reduced the desktop headline step 3.4 -> 3.0rem
+        # (desktop-mode collapse); TestDesign11 pins the new steps.
+        self.assertIn("font-size: 3.0rem", wide)
         self.assertNotIn("grid-template-columns", wide,
                          "front must stay single-column at desktop widths")
 
@@ -1270,6 +1272,139 @@ class TestDesign10FullAuditFixes(unittest.TestCase):
     def test_f10_heading_time_honest(self):
         self.assertNotIn("Today&rsquo;s verdicts", self.html)
         self.assertIn("<h1>Verdicts on the wire</h1>", self.html)
+
+
+class TestDesign11DesktopModeCompat(unittest.TestCase):
+    """Fix round 11 — desktop-mode compatibility (owner's verdict:
+    in desktop mode the front is INCOMPATIBLE). Five defects:
+    (1) the headline collapsed to ~5 lines — the stamp's
+    padding-right: 7rem applied at ALL widths inside the measure,
+    on top of aggressive type steps (2.35/2.9/3.4rem); the padding
+    is now scoped below 768px and at >=768 the headline takes a
+    12em max-width, leaving clear space at its right inside the
+    hero for the stamp; steps reduced to 2.35/2.65/3.0rem.
+    (2) The dateline shattered mid-phrase ("LAST PRINTED 54M" /
+    "AGO") — its three segments are now atomic (nowrap); wrapping
+    happens only between segments, and the dateline font never
+    steps up. (3) The tagline stretched (justified-looking word
+    gaps) — left-aligned, natural wrap, letter-spacing <= .13em,
+    and no text-align: justify anywhere. (4) The masthead wrapped
+    to two lines — steps reduced to 1.85/2.15/2.6rem.
+    (5) The tall-phone void — section gaps grow modestly on tall
+    viewports (min-height: 800px) so the leftover splits into
+    breathing room instead of one hole above the footer.
+
+    Width math behind the caps (root font 16px; Fraunces 900
+    average advance taken at a conservative 0.62em worst case):
+    - Masthead "TailScope Ticker Bureau" = 23 chars -> ~14.3em of
+      text. Content boxes: 768px viewport -> front-main 768 wide
+      minus 2x34px padding = 700px = 43.75em (fit cap 3.06rem);
+      980px viewport -> capped 920 minus padding = 852px;
+      >=1100 -> 1040 minus padding = 972px = 60.75em (cap 4.26rem).
+      Chosen 2.15rem @768 prints ~492px (70% of the box, and 639px
+      even under 1.3x text scaling); 2.6rem @1100 prints ~595px.
+    - Headline lines are separate blocks: "The tape never lies."
+      20 chars @900 ~0.58em avg -> 11.6em; "Plenty of tickers do."
+      21 chars italic 600 ~0.54em avg -> 11.3em. A 12em measure
+      keeps each on ONE line at >=768, and the stamp's clear space
+      is 700 - 12em*2.65rem = 191px @768 (>= the ~140px stamp) and
+      972 - 12em*3.0rem = 396px @1100.
+    """
+
+    CSS = (SITE / "assets" / "style.css").read_text(encoding="utf-8") \
+        if (SITE / "assets" / "style.css").exists() else ""
+
+    def _media(self, query):
+        start = self.CSS.index(query)
+        nxt = self.CSS.find("@media", start + len(query))
+        return self.CSS[start:nxt if nxt != -1 else len(self.CSS)]
+
+    @staticmethod
+    def _rule(block, selector):
+        # Line-start anchored so group selectors ("h1, h2,
+        # .front-mast { ... }") are not mistaken for the defining
+        # rule of a single class.
+        return re.search(r"(?m)^\s*" + re.escape(selector) +
+                         r"\s*\{([^}]*)\}", block).group(1)
+
+    @staticmethod
+    def _rem(body, prop="font-size"):
+        return float(re.search(prop + r":\s*([\d.]+)rem", body).group(1))
+
+    def test_stamp_padding_scoped_below_768(self):
+        base = self._rule(self.CSS, ".front-h")
+        self.assertIn("padding-right: 7rem", base,
+                      "below 768 the headline still reserves stamp room")
+        wide = self._rule(self._media("@media (min-width: 768px)"),
+                          ".front-h")
+        self.assertIn("padding-right: 0", wide,
+                      ">=768 the in-measure stamp padding must come off")
+        self.assertIn("max-width: 12em", wide,
+                      ">=768 the headline caps at 12em, stamp right of it")
+
+    def test_type_steps_at_or_below_caps(self):
+        m768 = self._media("@media (min-width: 768px)")
+        m1100 = self._media("@media (min-width: 1100px)")
+        mast = [self._rem(self._rule(self.CSS, ".front-mast")),
+                self._rem(self._rule(m768, ".front-mast")),
+                self._rem(self._rule(m1100, ".front-mast"))]
+        head = [self._rem(self._rule(self.CSS, ".front-h")),
+                self._rem(self._rule(m768, ".front-h")),
+                self._rem(self._rule(m1100, ".front-h"))]
+        self.assertEqual(mast, [1.85, 2.15, 2.6])
+        self.assertEqual(head, [2.35, 2.65, 3.0])
+        self.assertLessEqual(max(mast), 2.6, "masthead step cap")
+        self.assertLessEqual(max(head), 3.0, "headline step cap")
+
+    def test_width_math_fits(self):
+        # Masthead: 23 chars at a worst-case 0.62em average advance.
+        self.assertLess(23 * 0.62 * 2.15 * 16, 700,
+                        "masthead must fit the 768px content box (700px)")
+        self.assertLess(23 * 0.62 * 2.15 * 16 * 1.3, 700,
+                        "masthead must survive 1.3x text scaling at 768")
+        self.assertLess(23 * 0.62 * 2.6 * 16, 972,
+                        "masthead must fit the 1100px content box (972px)")
+        # Headline: each line fits the 12em measure on one line.
+        self.assertLess(20 * 0.58, 12, "headline line 1 fits 12em")
+        self.assertLess(21 * 0.54, 12, "headline line 2 fits 12em")
+        # Stamp clear space to the right of the capped headline.
+        self.assertGreater(700 - 12 * 2.65 * 16, 140,
+                           "stamp clear space at 768")
+        self.assertGreater(972 - 12 * 3.0 * 16, 140,
+                           "stamp clear space at 1100")
+
+    def test_dateline_segments_atomic(self):
+        seg = re.search(r"\.dateline > span\s*\{([^}]*)\}", self.CSS)
+        self.assertIsNotNone(seg, "dateline segment rule missing")
+        self.assertIn("white-space: nowrap", seg.group(1),
+                      "dateline segments must be atomic (no mid-phrase wrap)")
+        # The dateline font never steps up at the width breakpoints.
+        self.assertNotIn(".dateline", self._media("@media (min-width: 768px)"))
+        self.assertNotIn(".dateline", self._media("@media (min-width: 1100px)"))
+
+    def test_no_justify_and_tagline_spacing(self):
+        self.assertNotIn("text-align: justify", self.CSS,
+                         "justified text stretched the tagline's word gaps")
+        tag = self._rule(self.CSS, ".front-tagline")
+        self.assertIn("text-align: left", tag)
+        spacing = float(re.search(r"letter-spacing:\s*([\d.]+)em",
+                                  tag).group(1))
+        self.assertLessEqual(spacing, 0.13,
+                             "tagline letter-spacing cap is .13em")
+
+    def test_tall_viewport_spacing_growth(self):
+        self.assertIn("@media (min-height: 800px)", self.CSS)
+        tall = self._media("@media (min-height: 800px)")
+
+        def fold_gap(block):
+            return float(re.search(
+                r"margin-top:\s*([\d.]+)px",
+                self._rule(block, ".lower-fold")).group(1))
+
+        self.assertGreater(fold_gap(tall), fold_gap(self.CSS),
+                           "tall viewports must grow the section gaps")
+        self.assertIn(".hero", tall)
+        self.assertIn(".edition-box", tall)
 
 
 if __name__ == "__main__":

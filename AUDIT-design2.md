@@ -794,3 +794,95 @@ host 404 the corrected docs now describe).
 Harness note: the DOM stub in tests/render_test.js gained a
 faithful `classList.toggle` (real browsers have it; its absence
 made the new dateline code throw inside the stub only).
+
+## Fix round 11 — desktop-mode compatibility
+
+Owner's verdict after click-testing the live front in phone
+desktop mode (and a large-scale webview): INCOMPATIBLE — the
+headline ("The tape never lies. Plenty of tickers do.") collapsed
+downward into ~5 lines, the dateline shattered mid-phrase
+("LAST PRINTED 54M" / "AGO"), the masthead wrapped to two lines,
+the tagline's word gaps stretched, and a void still pooled above
+the footer on his tall phone. All five fixed; ONLY front CSS +
+tests changed. Not pushed (ORYN's step).
+
+- **1. Headline collapse (the headline defect).** Two causes
+  compounded: the stamp's `padding-right: 7rem` sat inside the
+  headline measure at ALL widths, and the type steps were
+  aggressive (2.35 / 2.9 / 3.4rem) — at desktop-mode widths and
+  text scales the measure strangled and the two headline lines
+  wrapped to five. Fix: the padding is now scoped below 768px
+  (base rule unchanged); at >=768px it comes off
+  (`padding-right: 0`) and the headline instead takes
+  `max-width: 12em`, leaving clear space at its right inside the
+  hero — where the stamp already anchors (`.hero` is the
+  positioning context, stamp top-right). Steps reduced:
+  headline 2.35 / 2.65 / 3.0rem.
+- **2. Dateline shattering.** The three dateline segments are now
+  atomic — `.dateline > span { white-space: nowrap; }` — over the
+  existing `flex-wrap: wrap` container, so the row wraps only
+  BETWEEN segments, never inside "LAST PRINTED 54M AGO" (which
+  lives inside the left segment's `#dateline-cycle`). The
+  dateline font (0.72rem) never steps up at the width
+  breakpoints (test-asserted: no `.dateline` rule in either
+  width media block).
+- **3. Tagline stretch.** No `text-align: justify` existed in the
+  stylesheet, but nothing pinned the tagline's alignment either;
+  it (and the masthead) now carry explicit `text-align: left`,
+  the tagline's letter-spacing drops 0.14em -> 0.13em, and
+  justified alignment is banned stylesheet-wide (test-asserted
+  absence).
+- **4. Masthead wrap.** Steps reduced 1.85 / 2.3 / 2.9 ->
+  1.85 / 2.15 / 2.6rem; the nameplate already uses the full
+  content width.
+- **5. Tall-phone void.** A `@media (min-height: 800px)` block
+  grows the section gaps modestly (hero padding-top 30->44px,
+  tape margin 26->36px, story margins 26/30->34/40px, lower fold
+  38->54px, edition box bottom 36->46px), and the 1100px block
+  grows hero/fold gaps a step (38/48px), so leftover space splits
+  into breathing room between sections instead of one hole above
+  the pinned footer. Subtle on purpose.
+
+**Width math** (root 16px; Fraunces 900 average advance taken at
+a conservative 0.62em worst case for mixed-case text):
+- Masthead "TailScope Ticker Bureau" = 23 chars -> ~14.3em of
+  text. Content boxes: 768px viewport -> front-main 768 wide
+  minus 2x34px padding = 700px = 43.75em (one-line fit cap
+  3.06rem); 980px viewport (desktop-mode phone) -> width capped
+  at 920, content 852px; >=1100px -> 1040 minus padding = 972px
+  = 60.75em (cap 4.26rem). Chosen steps print ~492px @768
+  (2.15rem; 70% of the box, 639px even under 1.3x text scaling)
+  and ~595px @1100 (2.6rem) — one line at 768, 980 and desktop,
+  with >=29% headroom everywhere.
+- Headline lines are separate blocks: "The tape never lies."
+  20 chars @900, ~0.58em avg -> 11.6em; "Plenty of tickers do."
+  21 chars italic 600, ~0.54em avg -> 11.3em. Both < the 12em
+  measure, so each stays on ONE line at >=768. Stamp clear
+  space right of the capped headline: 700 - 12em x 2.65rem =
+  191px @768 (stamp ~140px) and 972 - 12em x 3.0rem = 396px
+  @1100.
+
+**Tests** — `TestDesign11DesktopModeCompat` (6 new; suite 158 ->
+164, all green): stamp padding scoped below 768 (7rem in the
+base rule, `padding-right: 0` + `max-width: 12em` in the 768
+block); step sequences exactly [1.85, 2.15, 2.6] / [2.35, 2.65,
+3.0] and at or below caps; the width math above as executable
+assertions; dateline segments nowrap + no `.dateline` in either
+width block; no justified alignment anywhere + tagline
+letter-spacing <= 0.13em + explicit left alignment; the
+min-height block exists and grows the lower-fold gap. One
+round-6 assertion updated (desktop headline step 3.4 -> 3.0rem).
+`node --check` clean; local serve smoke: /, both assets, all API
+JSON, README, top verdict + history all 200.
+
+**Kept intact:** every prior round — nav layers, `[hidden]`
+guard, hashchange-first + safeInit boot, the big tape and its
+data path, the order slip, dateline derivation + staleness, the
+lower fold, and the reduced-motion block (the choreography gains
+no new transforms on tappables; the tall-screen block changes
+spacing only).
+
+**Honest limits (unchanged):** still no headless browser on the
+VM — the one-line fits rest on the character math above (now
+encoded as test assertions) plus CSS construction; the owner's
+desktop-mode click-through remains the final visual gate.
