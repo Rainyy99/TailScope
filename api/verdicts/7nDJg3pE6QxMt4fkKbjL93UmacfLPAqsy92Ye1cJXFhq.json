@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "7nDJg3pE6QxMt4fkKbjL93UmacfLPAqsy92Ye1cJXFhq",
+    "base_token_address": "5sXwBdS5z5MrsqG3SCR3jyTNJ93XC6hDnG2gz8gFpump",
+    "name": "wApe / SOL",
+    "score": 61.0,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 55.07,
+      "liquidity": 63.55,
+      "momentum_sanity": 72.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 3 : 2 (24h)",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $2,693 \u2014 any real position moves the price",
+      "Pool is 2 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-03T13:33:08.475980+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+    "pool_created_at": "2026-12-03T13:31:06+00:00",
+    "reserve_in_usd": 2693.0673,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

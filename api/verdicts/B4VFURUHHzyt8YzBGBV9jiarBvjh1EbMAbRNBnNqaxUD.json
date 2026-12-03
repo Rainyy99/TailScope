@@ -2,35 +2,36 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
     "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
     "name": "SI / NVDAx",
-    "score": 88.69,
+    "score": 92.71,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 89.69,
+      "demand_proof": 88.94,
       "liquidity": 100.0,
-      "momentum_sanity": 69.2
+      "momentum_sanity": 91.2
     },
     "bull_reasons": [
-      "1,514 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $1,042 \u2014 inside the organic band",
-      "Liquidity $509,626 \u2014 exits are feasible",
+      "1,522 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $1,071 \u2014 inside the organic band",
+      "Liquidity $526,104 \u2014 exits are feasible",
+      "Price +10.1% in 24h \u2014 positive but not parabolic",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 72.8 days"
+      "Pool has survived 72.9 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 978 : 803 (24h) \u2014 exit pressure"
+      "Sellers lead buyers 1,010 : 773 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2026-09-21T15:45:01+00:00",
-    "reserve_in_usd": 509625.9141,
+    "reserve_in_usd": 526104.3767,
     "age_status": "fresh",
     "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
     "quote_symbol": "NVDAx"

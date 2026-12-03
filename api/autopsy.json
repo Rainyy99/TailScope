@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "autopsy_feed",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
-  "count": 46,
-  "pools_tracked": 374,
+  "count": 50,
+  "pools_tracked": 396,
   "agent_outcomes_available": true,
   "death_rules": [
     {
@@ -43,6 +43,321 @@
     "reserve_collapse_max_fraction": 0.05
   },
   "autopsies": [
+    {
+      "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "base_token_address": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "name": "Jellykit / SOL",
+      "born": {
+        "verdict_at": "2026-12-02T17:31:58.631847+00:00",
+        "score": 68.63,
+        "label": "WATCH",
+        "bull_reasons": [
+          "11,142 unique traders in 24h \u2014 demand is broad, not one wallet",
+          "Buyers lead sellers 9,384 : 8,166 (24h)",
+          "Volume per trader $388 \u2014 inside the organic band",
+          "Liquidity $55,994 \u2014 exits are feasible",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "red_flags": [
+          "EXTREME_PRICE_MOVE"
+        ]
+      },
+      "peak": {
+        "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+        "score": 80.64,
+        "label": "STRONG",
+        "bull_reasons": [
+          "13,376 unique traders in 24h \u2014 demand is broad, not one wallet",
+          "Buyers lead sellers 10,580 : 9,949 (24h)",
+          "Volume per trader $375 \u2014 inside the organic band",
+          "Activity present in 6/6 windows \u2014 not a single burst",
+          "Pool has survived 1.1 days"
+        ],
+        "bear_points": [
+          "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+        ],
+        "red_flags": []
+      },
+      "died": {
+        "at": "2026-12-03T13:33:14.526725+00:00",
+        "trigger": "agent_loss",
+        "detail": "The agent closed its paper position at a loss (-37.96 USD, exit: stop_loss) \u2014 the market confirmed the collapse",
+        "also_triggered": [],
+        "verdict_at": null,
+        "score": null,
+        "label": null
+      },
+      "final": {
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 75.38,
+        "label": "STRONG",
+        "red_flags": [],
+        "reserve_in_usd": 33910.045
+      },
+      "peak_score": 80.64,
+      "final_score": 75.38,
+      "score_drop": 5.26,
+      "verdict_count": 20,
+      "agent": {
+        "status": "closed",
+        "note": "The agent traded this pool; every closed paper trade is listed.",
+        "trades": [
+          {
+            "entry_at": "2026-12-03T09:33:10.598639+00:00",
+            "entry_price": 0.00024896145170424347,
+            "entry_score": 80.64,
+            "entry_label": "STRONG",
+            "exit_at": "2026-12-03T13:33:14.526725+00:00",
+            "exit_price": 0.00015445577055085257,
+            "exit_score": 75.38,
+            "exit_label": "STRONG",
+            "exit_reason": "stop_loss",
+            "return_pct": -37.96,
+            "pnl_usd": -37.96
+          }
+        ],
+        "total_pnl_usd": -37.96
+      }
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "born": {
+        "verdict_at": "2026-12-03T05:33:11.272007+00:00",
+        "score": 81.57,
+        "label": "STRONG",
+        "bull_reasons": [
+          "8,104 unique traders in 24h \u2014 demand is broad, not one wallet",
+          "Buyers lead sellers 7,061 : 5,852 (24h)",
+          "Volume per trader $240 \u2014 inside the organic band",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "red_flags": []
+      },
+      "peak": {
+        "verdict_at": "2026-12-03T05:33:11.272007+00:00",
+        "score": 81.57,
+        "label": "STRONG",
+        "bull_reasons": [
+          "8,104 unique traders in 24h \u2014 demand is broad, not one wallet",
+          "Buyers lead sellers 7,061 : 5,852 (24h)",
+          "Volume per trader $240 \u2014 inside the organic band",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "bear_points": [
+          "Price already +898% in 24h \u2014 late entries chase the top"
+        ],
+        "red_flags": []
+      },
+      "died": {
+        "at": "2026-12-03T13:33:14.526725+00:00",
+        "trigger": "agent_loss",
+        "detail": "The agent closed its paper position at a loss (-33.23 USD, exit: stop_loss) \u2014 the market confirmed the collapse",
+        "also_triggered": [],
+        "verdict_at": null,
+        "score": null,
+        "label": null
+      },
+      "final": {
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 78.75,
+        "label": "STRONG",
+        "red_flags": [],
+        "reserve_in_usd": 30036.8308
+      },
+      "peak_score": 81.57,
+      "final_score": 78.75,
+      "score_drop": 2.82,
+      "verdict_count": 7,
+      "agent": {
+        "status": "closed",
+        "note": "The agent traded this pool; every closed paper trade is listed.",
+        "trades": [
+          {
+            "entry_at": "2026-12-03T05:33:11.272007+00:00",
+            "entry_price": 0.00029191737765011516,
+            "entry_score": 81.57,
+            "entry_label": "STRONG",
+            "exit_at": "2026-12-03T05:51:12.089495+00:00",
+            "exit_price": 0.0003114570609303316,
+            "exit_score": 71.55,
+            "exit_label": "STRONG",
+            "exit_reason": "red_flags",
+            "return_pct": 6.69,
+            "pnl_usd": 6.69
+          },
+          {
+            "entry_at": "2026-12-03T07:33:03.689571+00:00",
+            "entry_price": 0.00019885428634592122,
+            "entry_score": 73.91,
+            "entry_label": "STRONG",
+            "exit_at": "2026-12-03T13:33:14.526725+00:00",
+            "exit_price": 0.00013278016266771744,
+            "exit_score": 78.75,
+            "exit_label": "STRONG",
+            "exit_reason": "stop_loss",
+            "return_pct": -33.23,
+            "pnl_usd": -33.23
+          }
+        ],
+        "total_pnl_usd": -26.54
+      }
+    },
+    {
+      "pool_address": "DTa2dU78o4giffvDbNBavcQcBto9a5roAwiY5d8USDuo",
+      "base_token_address": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
+      "name": "S-CLAUDIA / SOL",
+      "born": {
+        "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+        "score": 88.59,
+        "label": "STRONG",
+        "bull_reasons": [
+          "12,233 unique traders in 24h \u2014 demand is broad, not one wallet",
+          "Buyers lead sellers 12,204 : 5,296 (24h)",
+          "Volume per trader $161 \u2014 inside the organic band",
+          "Liquidity $100,315 \u2014 exits are feasible",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "red_flags": []
+      },
+      "peak": {
+        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+        "score": 89.03,
+        "label": "STRONG",
+        "bull_reasons": [
+          "12,383 unique traders in 24h \u2014 demand is broad, not one wallet",
+          "Buyers lead sellers 12,351 : 5,431 (24h)",
+          "Volume per trader $170 \u2014 inside the organic band",
+          "Liquidity $91,903 \u2014 exits are feasible",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "bear_points": [
+          "Price already +482% in 24h \u2014 late entries chase the top"
+        ],
+        "red_flags": []
+      },
+      "died": {
+        "at": "2026-12-03T13:33:14.526725+00:00",
+        "trigger": "agent_loss",
+        "detail": "The agent closed its paper position at a loss (-49.60 USD, exit: stop_loss) \u2014 the market confirmed the collapse",
+        "also_triggered": [],
+        "verdict_at": null,
+        "score": null,
+        "label": null
+      },
+      "final": {
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 83.3,
+        "label": "STRONG",
+        "red_flags": [],
+        "reserve_in_usd": 69122.5921
+      },
+      "peak_score": 89.03,
+      "final_score": 83.3,
+      "score_drop": 5.73,
+      "verdict_count": 3,
+      "agent": {
+        "status": "closed",
+        "note": "The agent traded this pool; every closed paper trade is listed.",
+        "trades": [
+          {
+            "entry_at": "2026-12-03T09:33:10.598639+00:00",
+            "entry_price": 0.0019168820317781983,
+            "entry_score": 88.59,
+            "entry_label": "STRONG",
+            "exit_at": "2026-12-03T13:33:14.526725+00:00",
+            "exit_price": 0.0009660605805923288,
+            "exit_score": 83.3,
+            "exit_label": "STRONG",
+            "exit_reason": "stop_loss",
+            "return_pct": -49.6,
+            "pnl_usd": -49.6
+          }
+        ],
+        "total_pnl_usd": -49.6
+      }
+    },
+    {
+      "pool_address": "BoFj3jBPBzv5yLmQvqtnw3w6Gi6oqYZtphAytdca7CRs",
+      "base_token_address": "8FhpdT9rBAAhwPMMnTCo5fPydXxSVSeW6mmWYD2g2LBs",
+      "name": "STONK / SOL",
+      "born": {
+        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+        "score": 79.75,
+        "label": "STRONG",
+        "bull_reasons": [
+          "Buyers lead sellers 9 : 6 (24h)",
+          "Volume per trader $78 \u2014 inside the organic band",
+          "Price +35.6% in 24h \u2014 positive but not parabolic",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "red_flags": []
+      },
+      "peak": {
+        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+        "score": 79.75,
+        "label": "STRONG",
+        "bull_reasons": [
+          "Buyers lead sellers 9 : 6 (24h)",
+          "Volume per trader $78 \u2014 inside the organic band",
+          "Price +35.6% in 24h \u2014 positive but not parabolic",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "bear_points": [
+          "Only 11 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+          "Pool is 1 minutes old \u2014 no track record, highest rug window"
+        ],
+        "red_flags": []
+      },
+      "died": {
+        "at": "2026-12-03T13:33:14.526725+00:00",
+        "trigger": "agent_loss",
+        "detail": "The agent closed its paper position at a loss (-100.00 USD, exit: red_flags) \u2014 the market confirmed the collapse",
+        "also_triggered": [
+          "liquidity_drained",
+          "label_collapse",
+          "score_collapse",
+          "reserve_collapse"
+        ],
+        "verdict_at": null,
+        "score": null,
+        "label": null
+      },
+      "final": {
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 25.5,
+        "label": "AVOID",
+        "red_flags": [
+          "NO_LIQUIDITY"
+        ],
+        "reserve_in_usd": 0.0
+      },
+      "peak_score": 79.75,
+      "final_score": 25.5,
+      "score_drop": 54.25,
+      "verdict_count": 2,
+      "agent": {
+        "status": "closed",
+        "note": "The agent traded this pool; every closed paper trade is listed.",
+        "trades": [
+          {
+            "entry_at": "2026-12-03T11:33:01.209491+00:00",
+            "entry_price": 2.413699372721033e-05,
+            "entry_score": 79.75,
+            "entry_label": "STRONG",
+            "exit_at": "2026-12-03T13:33:14.526725+00:00",
+            "exit_price": 0.0,
+            "exit_score": 25.5,
+            "exit_label": "AVOID",
+            "exit_reason": "red_flags",
+            "return_pct": -100.0,
+            "pnl_usd": -100.0
+          }
+        ],
+        "total_pnl_usd": -100.0
+      }
+    },
     {
       "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
       "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
@@ -85,20 +400,27 @@
         "label": null
       },
       "final": {
-        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
-        "score": 79.09,
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 78.93,
         "label": "STRONG",
         "red_flags": [],
-        "reserve_in_usd": 33310.8867
+        "reserve_in_usd": 32241.1681
       },
       "peak_score": 87.56,
-      "final_score": 79.09,
-      "score_drop": 8.47,
-      "verdict_count": 14,
+      "final_score": 78.93,
+      "score_drop": 8.63,
+      "verdict_count": 15,
       "agent": {
-        "status": "closed",
-        "note": "The agent traded this pool; every closed paper trade is listed.",
-        "trades": [
+        "status": "open",
+        "note": "The agent still holds this paper position \u2014 the death was called on verdict evidence before the agent's own exit rules fired.",
+        "entry_at": "2026-12-03T13:33:14.526725+00:00",
+        "entry_price": 0.00012152565789061907,
+        "entry_score": 78.93,
+        "entry_label": "STRONG",
+        "last_price": 0.00012152565789061907,
+        "price_stale": false,
+        "unrealised_pnl_usd": 0.0,
+        "closed_trades": [
           {
             "entry_at": "2026-12-02T17:49:38.541195+00:00",
             "entry_price": 0.00020327865895015303,
@@ -112,8 +434,7 @@
             "return_pct": -34.86,
             "pnl_usd": -34.86
           }
-        ],
-        "total_pnl_usd": -34.86
+        ]
       }
     },
     {
@@ -1081,27 +1402,20 @@
         "label": null
       },
       "final": {
-        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
-        "score": 81.32,
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 78.72,
         "label": "STRONG",
         "red_flags": [],
-        "reserve_in_usd": 12552.0783
+        "reserve_in_usd": 10820.9486
       },
       "peak_score": 82.64,
-      "final_score": 81.32,
-      "score_drop": 1.32,
-      "verdict_count": 6,
+      "final_score": 78.72,
+      "score_drop": 3.92,
+      "verdict_count": 7,
       "agent": {
-        "status": "open",
-        "note": "The agent still holds this paper position \u2014 the death was called on verdict evidence before the agent's own exit rules fired.",
-        "entry_at": "2026-12-03T09:33:10.598639+00:00",
-        "entry_price": 4.3503270948816646e-05,
-        "entry_score": 82.64,
-        "entry_label": "STRONG",
-        "last_price": 3.376816789132621e-05,
-        "price_stale": false,
-        "unrealised_pnl_usd": -22.38,
-        "closed_trades": [
+        "status": "closed",
+        "note": "The agent traded this pool; every closed paper trade is listed.",
+        "trades": [
           {
             "entry_at": "2026-12-03T05:33:11.272007+00:00",
             "entry_price": 0.00010082645775864268,
@@ -1114,8 +1428,22 @@
             "exit_reason": "stop_loss",
             "return_pct": -52.25,
             "pnl_usd": -52.25
+          },
+          {
+            "entry_at": "2026-12-03T09:33:10.598639+00:00",
+            "entry_price": 4.3503270948816646e-05,
+            "entry_score": 82.64,
+            "entry_label": "STRONG",
+            "exit_at": "2026-12-03T13:33:14.526725+00:00",
+            "exit_price": 2.605435440025525e-05,
+            "exit_score": 78.72,
+            "exit_label": "STRONG",
+            "exit_reason": "stop_loss",
+            "return_pct": -40.11,
+            "pnl_usd": -40.11
           }
-        ]
+        ],
+        "total_pnl_usd": -92.36
       }
     },
     {
@@ -1235,16 +1563,16 @@
         "label": null
       },
       "final": {
-        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
-        "score": 83.41,
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 86.45,
         "label": "STRONG",
         "red_flags": [],
-        "reserve_in_usd": 460509.916
+        "reserve_in_usd": 473536.6683
       },
       "peak_score": 91.77,
-      "final_score": 83.41,
-      "score_drop": 8.36,
-      "verdict_count": 19,
+      "final_score": 86.45,
+      "score_drop": 5.32,
+      "verdict_count": 20,
       "agent": {
         "status": "open",
         "note": "The agent still holds this paper position \u2014 the death was called on verdict evidence before the agent's own exit rules fired.",
@@ -1252,9 +1580,9 @@
         "entry_price": 0.01029343996571026,
         "entry_score": 83.39,
         "entry_label": "STRONG",
-        "last_price": 0.009769303969057742,
+        "last_price": 0.010187726594233164,
         "price_stale": false,
-        "unrealised_pnl_usd": -5.09,
+        "unrealised_pnl_usd": -1.03,
         "closed_trades": [
           {
             "entry_at": "2026-12-02T17:31:58.631847+00:00",
@@ -1317,16 +1645,16 @@
         "label": null
       },
       "final": {
-        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
-        "score": 78.62,
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 82.52,
         "label": "STRONG",
         "red_flags": [],
-        "reserve_in_usd": 26594.7265
+        "reserve_in_usd": 27757.714
       },
       "peak_score": 85.54,
-      "final_score": 78.62,
-      "score_drop": 6.92,
-      "verdict_count": 6,
+      "final_score": 82.52,
+      "score_drop": 3.02,
+      "verdict_count": 7,
       "agent": {
         "status": "open",
         "note": "The agent still holds this paper position \u2014 the death was called on verdict evidence before the agent's own exit rules fired.",
@@ -1334,9 +1662,9 @@
         "entry_price": 0.00014376985454788615,
         "entry_score": 72.77,
         "entry_label": "STRONG",
-        "last_price": 0.00014624051925379798,
+        "last_price": 0.00015907246776687185,
         "price_stale": false,
-        "unrealised_pnl_usd": 1.72,
+        "unrealised_pnl_usd": 10.64,
         "closed_trades": [
           {
             "entry_at": "2026-12-03T05:33:11.272007+00:00",
@@ -3311,27 +3639,20 @@
         "label": null
       },
       "final": {
-        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
-        "score": 79.24,
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 74.46,
         "label": "STRONG",
         "red_flags": [],
-        "reserve_in_usd": 70044.8701
+        "reserve_in_usd": 58949.9429
       },
       "peak_score": 85.7,
-      "final_score": 79.24,
-      "score_drop": 6.46,
-      "verdict_count": 19,
+      "final_score": 74.46,
+      "score_drop": 11.24,
+      "verdict_count": 20,
       "agent": {
-        "status": "open",
-        "note": "The agent still holds this paper position \u2014 the death was called on verdict evidence before the agent's own exit rules fired.",
-        "entry_at": "2026-12-03T05:42:45.119491+00:00",
-        "entry_price": 0.022412207552773324,
-        "entry_score": 77.23,
-        "entry_label": "STRONG",
-        "last_price": 0.016077503757455626,
-        "price_stale": false,
-        "unrealised_pnl_usd": -28.26,
-        "closed_trades": [
+        "status": "closed",
+        "note": "The agent traded this pool; every closed paper trade is listed.",
+        "trades": [
           {
             "entry_at": "2026-12-03T01:33:10.253229+00:00",
             "entry_price": 0.03788521718805108,
@@ -3344,8 +3665,22 @@
             "exit_reason": "stop_loss",
             "return_pct": -42.5,
             "pnl_usd": -42.5
+          },
+          {
+            "entry_at": "2026-12-03T05:42:45.119491+00:00",
+            "entry_price": 0.022412207552773324,
+            "entry_score": 77.23,
+            "entry_label": "STRONG",
+            "exit_at": "2026-12-03T13:33:14.526725+00:00",
+            "exit_price": 0.011040575915239515,
+            "exit_score": 74.46,
+            "exit_label": "STRONG",
+            "exit_reason": "stop_loss",
+            "return_pct": -50.74,
+            "pnl_usd": -50.74
           }
-        ]
+        ],
+        "total_pnl_usd": -93.24
       }
     },
     {
@@ -3550,16 +3885,16 @@
         "label": null
       },
       "final": {
-        "verdict_at": "2026-12-03T11:33:01.209491+00:00",
-        "score": 73.05,
+        "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+        "score": 71.4,
         "label": "STRONG",
         "red_flags": [],
-        "reserve_in_usd": 15623.1772
+        "reserve_in_usd": 15546.3874
       },
       "peak_score": 81.84,
-      "final_score": 73.05,
-      "score_drop": 8.79,
-      "verdict_count": 19,
+      "final_score": 71.4,
+      "score_drop": 10.44,
+      "verdict_count": 20,
       "agent": {
         "status": "open",
         "note": "The agent still holds this paper position \u2014 the death was called on verdict evidence before the agent's own exit rules fired.",
@@ -3567,9 +3902,9 @@
         "entry_price": 2.3756132611412524e-05,
         "entry_score": 71.03,
         "entry_label": "STRONG",
-        "last_price": 1.836635767972153e-05,
+        "last_price": 1.831310831602539e-05,
         "price_stale": false,
-        "unrealised_pnl_usd": -22.69,
+        "unrealised_pnl_usd": -22.91,
         "closed_trades": [
           {
             "entry_at": "2026-12-02T17:31:58.631847+00:00",

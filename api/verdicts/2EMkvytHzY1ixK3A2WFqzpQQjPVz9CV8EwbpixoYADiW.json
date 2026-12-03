@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+    "base_token_address": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+    "name": "q/acc / SOL",
+    "score": 77.91,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 95.04,
+      "liquidity": 83.69,
+      "momentum_sanity": 26.4
+    },
+    "bull_reasons": [
+      "5,108 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 4,573 : 3,921 (24h)",
+      "Volume per trader $250 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Price already +940% in 24h \u2014 late entries chase the top"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+    "pool_created_at": "2026-12-03T07:40:25+00:00",
+    "reserve_in_usd": 32919.6052,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

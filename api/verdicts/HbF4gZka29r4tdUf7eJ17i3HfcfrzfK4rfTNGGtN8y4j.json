@@ -2,35 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
     "base_token_address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
     "name": "BUFFETT / BRK.Bx",
-    "score": 73.05,
+    "score": 71.4,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 87.64,
-      "liquidity": 77.69,
-      "momentum_sanity": 29.6
+      "demand_proof": 86.93,
+      "liquidity": 77.65,
+      "momentum_sanity": 23.2
     },
     "bull_reasons": [
-      "1,379 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $149 \u2014 inside the organic band",
+      "1,211 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $144 \u2014 inside the organic band",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 1.5 days"
+      "Pool has survived 1.6 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 1,159 : 825 (24h) \u2014 exit pressure",
-      "Price -73% in 24h \u2014 demand is not holding the price"
+      "Sellers lead buyers 1,015 : 721 (24h) \u2014 exit pressure",
+      "Price -65% in 24h \u2014 demand is not holding the price"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:10.464980+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2026-12-01T23:06:18+00:00",
-    "reserve_in_usd": 15623.1772,
+    "reserve_in_usd": 15546.3874,
     "age_status": "fresh",
     "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
     "quote_symbol": "BRK.Bx"

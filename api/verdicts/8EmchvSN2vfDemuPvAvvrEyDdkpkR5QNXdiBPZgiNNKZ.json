@@ -2,35 +2,34 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "8EmchvSN2vfDemuPvAvvrEyDdkpkR5QNXdiBPZgiNNKZ",
     "base_token_address": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
     "name": "WEIRDCORE / SOL",
-    "score": 78.62,
+    "score": 82.52,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 93.34,
-      "liquidity": 81.97,
-      "momentum_sanity": 36.8
+      "demand_proof": 92.76,
+      "liquidity": 82.32,
+      "momentum_sanity": 57.2
     },
     "bull_reasons": [
-      "1,927 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 1,499 : 1,472 (24h)",
-      "Volume per trader $239 \u2014 inside the organic band",
+      "1,865 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $234 \u2014 inside the organic band",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 2.0 days"
+      "Pool has survived 2.1 days"
     ],
     "bear_points": [
-      "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      "Sellers lead buyers 1,453 : 1,426 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:10.464980+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2026-12-01T10:35:37+00:00",
-    "reserve_in_usd": 26594.7265,
+    "reserve_in_usd": 27757.714,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

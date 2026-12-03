@@ -2,35 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
     "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
     "name": "CLAUDIA / SOL",
-    "score": 83.41,
+    "score": 86.45,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 92.1,
+      "demand_proof": 91.78,
       "liquidity": 100.0,
-      "momentum_sanity": 36.8
+      "momentum_sanity": 52.8
     },
     "bull_reasons": [
-      "4,610 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $618 \u2014 inside the organic band",
-      "Liquidity $460,510 \u2014 exits are feasible",
+      "4,282 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $620 \u2014 inside the organic band",
+      "Liquidity $473,537 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 57.4 days"
+      "Pool has survived 57.5 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 3,159 : 2,828 (24h) \u2014 exit pressure"
+      "Sellers lead buyers 2,955 : 2,569 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2026-10-07T01:44:30+00:00",
-    "reserve_in_usd": 460509.916,
+    "reserve_in_usd": 473536.6683,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

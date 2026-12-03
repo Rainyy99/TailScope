@@ -2,36 +2,36 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
     "base_token_address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
     "name": "TROLL / SOL",
-    "score": 81.19,
+    "score": 88.35,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 84.13,
+      "demand_proof": 90.29,
       "liquidity": 100.0,
-      "momentum_sanity": 45.6
+      "momentum_sanity": 66.0
     },
     "bull_reasons": [
-      "859 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 615 : 550 (24h)",
-      "Volume per trader $1,370 \u2014 inside the organic band",
-      "Liquidity $1,683,981 \u2014 exits are feasible",
+      "900 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 636 : 573 (24h)",
+      "Volume per trader $1,365 \u2014 inside the organic band",
+      "Liquidity $1,681,607 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 591.7 days"
+      "Pool has survived 591.8 days"
     ],
     "bear_points": [
       "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2025-04-20T18:30:26+00:00",
-    "reserve_in_usd": 1683980.9007,
+    "reserve_in_usd": 1681606.8013,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

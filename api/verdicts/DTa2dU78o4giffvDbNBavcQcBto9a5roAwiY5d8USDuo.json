@@ -2,35 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "DTa2dU78o4giffvDbNBavcQcBto9a5roAwiY5d8USDuo",
     "base_token_address": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
     "name": "S-CLAUDIA / SOL",
-    "score": 89.03,
+    "score": 83.3,
     "label": "STRONG",
     "sub_scores": {
       "demand_proof": 100.0,
-      "liquidity": 91.95,
-      "momentum_sanity": 57.2
+      "liquidity": 89.66,
+      "momentum_sanity": 32.0
     },
     "bull_reasons": [
-      "12,383 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 12,351 : 5,431 (24h)",
-      "Volume per trader $170 \u2014 inside the organic band",
-      "Liquidity $91,903 \u2014 exits are feasible",
+      "13,193 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 13,158 : 6,211 (24h)",
+      "Volume per trader $211 \u2014 inside the organic band",
+      "Liquidity $69,123 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst"
     ],
     "bear_points": [
-      "Price already +482% in 24h \u2014 late entries chase the top"
+      "Price already +236% in 24h \u2014 late entries chase the top"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:10.464980+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2026-12-03T01:29:56+00:00",
-    "reserve_in_usd": 91903.4594,
+    "reserve_in_usd": 69122.5921,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

@@ -2,34 +2,34 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
     "base_token_address": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
     "name": "PQC / SOL",
-    "score": 79.61,
+    "score": 78.03,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 95.02,
-      "liquidity": 85.66,
-      "momentum_sanity": 32.0
+      "demand_proof": 94.95,
+      "liquidity": 85.31,
+      "momentum_sanity": 24.8
     },
     "bull_reasons": [
-      "8,699 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 7,708 : 6,618 (24h)",
-      "Volume per trader $341 \u2014 inside the organic band",
+      "9,140 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 8,070 : 6,978 (24h)",
+      "Volume per trader $340 \u2014 inside the organic band",
       "Activity present in 6/6 windows \u2014 not a single burst"
     ],
     "bear_points": [
-      "Price already +983% in 24h \u2014 late entries chase the top"
+      "Price already +895% in 24h \u2014 late entries chase the top"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2026-12-03T03:56:10+00:00",
-    "reserve_in_usd": 42070.5251,
+    "reserve_in_usd": 40267.8273,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

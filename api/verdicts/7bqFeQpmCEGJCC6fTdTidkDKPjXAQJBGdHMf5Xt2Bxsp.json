@@ -2,18 +2,18 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "7bqFeQpmCEGJCC6fTdTidkDKPjXAQJBGdHMf5Xt2Bxsp",
     "base_token_address": "F4H7NQJSgMyi7GzwwVRdUJdmPyxqcJKXxocsrGepump",
     "name": "Claude AI / SOL",
-    "score": 59.93,
+    "score": 59.88,
     "label": "WATCH",
     "sub_scores": {
       "demand_proof": 57.8,
-      "liquidity": 60.24,
+      "liquidity": 60.08,
       "momentum_sanity": 64.8
     },
     "bull_reasons": [
@@ -22,15 +22,15 @@
     ],
     "bear_points": [
       "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
-      "Liquidity only $1,784 \u2014 any real position moves the price",
+      "Liquidity only $1,750 \u2014 any real position moves the price",
       "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
       "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:10.464980+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2026-12-03T05:49:44+00:00",
-    "reserve_in_usd": 1783.6313,
+    "reserve_in_usd": 1749.8106,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

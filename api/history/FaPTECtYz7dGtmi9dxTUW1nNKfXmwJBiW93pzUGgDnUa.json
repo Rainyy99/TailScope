@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "pool_address": "FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
-  "count": 6,
+  "count": 7,
   "history": [
     {
       "pool_address": "FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
@@ -154,7 +154,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-12-02T16:46:53+00:00",
       "reserve_in_usd": 14266.7504,
-      "age_status": "aging",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -185,10 +185,40 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-12-02T16:46:53+00:00",
       "reserve_in_usd": 12552.0783,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
+    },
+    {
+      "pool_address": "FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
+      "base_token_address": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
+      "name": "ishoespeed / SOL",
+      "score": 78.72,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.36,
+        "liquidity": 74.74,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "6,191 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,437 : 4,956 (24h)",
+        "Volume per trader $198 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
+      "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+      "pool_created_at": "2026-12-02T16:46:53+00:00",
+      "reserve_in_usd": 10820.9486,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
     }
   ]
 }

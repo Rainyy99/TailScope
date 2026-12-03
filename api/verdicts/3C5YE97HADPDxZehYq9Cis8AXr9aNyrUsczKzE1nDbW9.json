@@ -2,35 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
     "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
     "name": "TRUMP / USDC",
-    "score": 79.88,
+    "score": 82.54,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 73.85,
+      "demand_proof": 73.88,
       "liquidity": 100.0,
-      "momentum_sanity": 64.8
+      "momentum_sanity": 78.0
     },
     "bull_reasons": [
-      "482 unique traders in 24h",
-      "Liquidity $3,490,012 \u2014 exits are feasible",
+      "465 unique traders in 24h",
+      "Liquidity $3,545,440 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 684.2 days"
+      "Pool has survived 684.3 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 309 : 258 (24h) \u2014 exit pressure",
-      "Volume per trader $5,945 is implausibly high for organic flow \u2014 wash risk"
+      "Sellers lead buyers 302 : 257 (24h) \u2014 exit pressure",
+      "Volume per trader $7,215 is implausibly high for organic flow \u2014 wash risk"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
-    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
     "pool_created_at": "2025-01-18T06:53:58+00:00",
-    "reserve_in_usd": 3490011.6522,
+    "reserve_in_usd": 3545439.8941,
     "age_status": "fresh",
     "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
     "quote_symbol": "USDC"

@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T11:33:08.699394+00:00",
-  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
   "empty": false,
   "pool_address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
-  "count": 2,
+  "count": 3,
   "history": [
     {
       "pool_address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
@@ -35,7 +35,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-10-09T04:48:07+00:00",
       "reserve_in_usd": 110319.1084,
-      "age_status": "aging",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -70,10 +70,42 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-10-09T04:48:07+00:00",
       "reserve_in_usd": 146933.8887,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
+    },
+    {
+      "pool_address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "base_token_address": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "name": "QI / SOL",
+      "score": 79.41,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.21,
+        "liquidity": 94.36,
+        "momentum_sanity": 20.0
+      },
+      "bull_reasons": [
+        "6,814 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,416 : 5,005 (24h)",
+        "Volume per trader $471 \u2014 inside the organic band",
+        "Liquidity $123,992 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 55.4 days"
+      ],
+      "bear_points": [
+        "Price already +764% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
+      "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+      "pool_created_at": "2026-10-09T04:48:07+00:00",
+      "reserve_in_usd": 123992.2301,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
     }
   ]
 }

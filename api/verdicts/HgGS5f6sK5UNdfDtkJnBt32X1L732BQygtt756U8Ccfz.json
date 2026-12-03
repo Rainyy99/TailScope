@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T13:33:30.949844+00:00",
+  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "HgGS5f6sK5UNdfDtkJnBt32X1L732BQygtt756U8Ccfz",
+    "base_token_address": "oBxVnzb89EhMcESAVNiRABnbV6n2gWWv1LSf5eypump",
+    "name": "dogbaton / SOL",
+    "score": 45.22,
+    "label": "WEAK",
+    "sub_scores": {
+      "demand_proof": 65.59,
+      "liquidity": 41.41,
+      "momentum_sanity": 0.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 6 : 5 (24h)",
+      "Volume per trader $96 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $171 \u2014 any real position moves the price",
+      "Price -65% in 24h \u2014 demand is not holding the price",
+      "Pool is 2 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-03T13:33:08.475980+00:00",
+    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+    "pool_created_at": "2026-12-03T13:31:00+00:00",
+    "reserve_in_usd": 170.9874,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}
