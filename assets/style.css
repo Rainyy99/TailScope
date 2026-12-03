@@ -346,18 +346,34 @@ h1, h2, .front-mast { font-family: var(--display); }
 .late-stamp { animation: stamp-slam 0.45s 0.72s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
 
 /* ---------- header (app view) ---------- */
-.site-header { border-bottom: 2px solid var(--ink); background: var(--paper-raise); }
+.site-header {
+  border-bottom: 2px solid var(--ink); background: var(--paper-raise);
+  /* Top navigation (3 Dec 2026): the bureau header sticks to the top
+   * of the viewport in both views, so the directory is always one
+   * tap away while scrolling. */
+  position: sticky; top: 0; z-index: 50;
+}
 .header-inner {
   display: flex; align-items: center; justify-content: space-between;
-  padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; gap: 8px;
+  padding-top: 12px; padding-bottom: 12px; flex-wrap: nowrap; gap: 8px;
 }
-.brand { color: var(--ink); }
+.brand { color: var(--ink); flex: 0 0 auto; }
 .brand:hover { text-decoration: none; }
 .brand-name { font-family: var(--display); font-weight: 900; font-size: 1.15rem; }
 .brand-name span { color: var(--red); }
 /* Header nav as a bureau directory: small mono entries, hairline
  * separators, red on hover/press. */
-.header-nav { display: flex; flex-wrap: wrap; }
+.header-nav {
+  display: flex; flex-wrap: nowrap; min-width: 0;
+  /* One row on a phone: the entries scroll sideways inside the bar
+   * instead of wrapping under the nameplate. */
+  overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+}
+.header-nav::-webkit-scrollbar { display: none; }
+.header-nav a { white-space: nowrap; }
+/* Anchor jumps (the router's scrollIntoView included) must land
+ * below the sticky header, never underneath it. */
+#how, #track, #autopsy, #api { scroll-margin-top: 76px; }
 .header-nav a {
   color: var(--muted); font-family: var(--mono);
   font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.09em;
