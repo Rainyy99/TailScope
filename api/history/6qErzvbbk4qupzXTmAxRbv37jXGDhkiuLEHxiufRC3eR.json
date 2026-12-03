@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "empty": false,
+  "pool_address": "6qErzvbbk4qupzXTmAxRbv37jXGDhkiuLEHxiufRC3eR",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "6qErzvbbk4qupzXTmAxRbv37jXGDhkiuLEHxiufRC3eR",
+      "base_token_address": "2eUboaXmpD4obv2RHPH1mXvELufekdqKhbpCKKnvpump",
+      "name": "WPUMP / SOL",
+      "score": 58.61,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 81.34,
+        "liquidity": 59.79,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 2 : 0 (24h)",
+        "Volume per trader $75 \u2014 inside the organic band",
+        "Price +6.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,686 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-02T21:33:15.117154+00:00",
+      "verdict_at": "2026-12-02T21:33:16.999962+00:00",
+      "pool_created_at": "2026-12-02T21:31:57+00:00",
+      "reserve_in_usd": 1686.4224,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "BJLcoCQwgUMykntfd24z19W1xdQKKVxG8dTojv849Zkj",
+    "base_token_address": "E4QErS1SGBwEddCuq23Z1WN3MzCUSWs1kVQ4ob7xpump",
+    "name": "KAME / SOL",
+    "score": 54.13,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 71.34,
+      "liquidity": 61.52,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 2 : 0 (24h)",
+      "Price +30.1% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $2,092 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window",
+      "RED FLAG: SINGLE_TRADER"
+    ],
+    "red_flags": [
+      "SINGLE_TRADER"
+    ],
+    "data_timestamp": "2026-12-02T23:33:04.234094+00:00",
+    "verdict_at": "2026-12-02T23:33:06.435326+00:00",
+    "pool_created_at": "2026-12-02T23:32:08+00:00",
+    "reserve_in_usd": 2091.65176745284,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

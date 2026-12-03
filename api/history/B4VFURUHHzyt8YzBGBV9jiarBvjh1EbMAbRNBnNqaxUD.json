@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T21:04:28.304539+00:00",
-  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
   "empty": false,
   "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
-  "count": 9,
+  "count": 11,
   "history": [
     {
       "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
@@ -261,7 +261,7 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 488856.1363,
-      "age_status": "aging",
+      "age_status": "stale",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
@@ -294,10 +294,74 @@
       "verdict_at": "2026-12-02T20:52:30.237609+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 488856.1363,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
+    },
+    {
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "name": "SI / NVDAx",
+      "score": 94.84,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.67,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,336 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,042 \u2014 inside the organic band",
+        "Liquidity $569,843 \u2014 exits are feasible",
+        "Price +36.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 72.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 830 : 722 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T21:33:16.094468+00:00",
+      "verdict_at": "2026-12-02T21:33:16.999962+00:00",
+      "pool_created_at": "2026-09-21T15:45:01+00:00",
+      "reserve_in_usd": 569842.6561,
+      "age_status": "stale",
+      "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "quote_symbol": "NVDAx",
+      "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
+    },
+    {
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "name": "SI / NVDAx",
+      "score": 90.14,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.8,
+        "liquidity": 100.0,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "1,383 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,077 \u2014 inside the organic band",
+        "Liquidity $545,760 \u2014 exits are feasible",
+        "Price +31.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 72.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 859 : 744 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T23:33:05.328860+00:00",
+      "verdict_at": "2026-12-02T23:33:06.435326+00:00",
+      "pool_created_at": "2026-09-21T15:45:01+00:00",
+      "reserve_in_usd": 545760.1788,
+      "age_status": "fresh",
+      "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "quote_symbol": "NVDAx",
+      "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
     }
   ]
 }

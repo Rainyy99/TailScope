@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "empty": false,
+  "pool_address": "H17PjSaj19wEGGVb9FQLnWh35p8YpXFjQhyjB4Jkt62p",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "H17PjSaj19wEGGVb9FQLnWh35p8YpXFjQhyjB4Jkt62p",
+      "base_token_address": "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
+      "name": "BUFFETT / SOL",
+      "score": 56.65,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 91.42,
+        "liquidity": 61.92,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "7,034 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,023 : 6,969 (24h)",
+        "Volume per trader $177 \u2014 inside the organic band",
+        "Activity present in 5/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $2,198 \u2014 any real position moves the price",
+        "Price -99% in 24h \u2014 demand is not holding the price",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-02T21:33:16.094468+00:00",
+      "verdict_at": "2026-12-02T21:33:16.999962+00:00",
+      "pool_created_at": "2026-12-02T01:37:04+00:00",
+      "reserve_in_usd": 2198.2374,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
+    },
+    {
+      "pool_address": "H17PjSaj19wEGGVb9FQLnWh35p8YpXFjQhyjB4Jkt62p",
+      "base_token_address": "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
+      "name": "BUFFETT / SOL",
+      "score": 53.24,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 79.42,
+        "liquidity": 61.76,
+        "momentum_sanity": 50.0
+      },
+      "bull_reasons": [
+        "7,034 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,023 : 6,969 (24h)",
+        "Volume per trader $177 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Liquidity only $2,156 \u2014 any real position moves the price",
+        "Price -99% in 24h \u2014 demand is not holding the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-02T23:33:05.328860+00:00",
+      "verdict_at": "2026-12-02T23:33:06.435326+00:00",
+      "pool_created_at": "2026-12-02T01:37:04+00:00",
+      "reserve_in_usd": 2155.9386,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
+    }
+  ]
+}

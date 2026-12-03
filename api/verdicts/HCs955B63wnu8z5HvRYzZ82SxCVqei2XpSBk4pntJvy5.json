@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "HCs955B63wnu8z5HvRYzZ82SxCVqei2XpSBk4pntJvy5",
+    "base_token_address": "GCCmxZZuJrnHahemJ1v22aQEZRZfJxR6V5be6VxSpump",
+    "name": "SOLANA / SOL",
+    "score": 86.96,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 88.77,
+      "liquidity": 75.24,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "212 unique traders in 24h",
+      "Buyers lead sellers 161 : 82 (24h)",
+      "Volume per trader $59 \u2014 inside the organic band",
+      "Price +1.4% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Pool is 1 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-02T23:33:04.234094+00:00",
+    "verdict_at": "2026-12-02T23:33:06.435326+00:00",
+    "pool_created_at": "2026-12-02T23:31:54+00:00",
+    "reserve_in_usd": 11511.923,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

@@ -2,36 +2,36 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-02T21:04:28.304539+00:00",
-  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
     "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
     "name": "Bonk / SOL",
-    "score": 87.71,
+    "score": 87.58,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 93.73,
-      "liquidity": 98.81,
+      "demand_proof": 93.5,
+      "liquidity": 98.75,
       "momentum_sanity": 56.0
     },
     "bull_reasons": [
-      "9,068 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 7,205 : 6,953 (24h)",
+      "9,107 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 7,162 : 7,054 (24h)",
       "Volume per trader $236 \u2014 inside the organic band",
-      "Liquidity $215,603 \u2014 exits are feasible",
+      "Liquidity $213,976 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 215.9 days"
+      "Pool has survived 216.0 days"
     ],
     "bear_points": [
       "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-02T20:52:30.237054+00:00",
-    "verdict_at": "2026-12-02T20:52:30.237609+00:00",
+    "data_timestamp": "2026-12-02T23:33:05.328860+00:00",
+    "verdict_at": "2026-12-02T23:33:06.435326+00:00",
     "pool_created_at": "2026-05-01T00:00:04+00:00",
-    "reserve_in_usd": 215603.3155,
+    "reserve_in_usd": 213975.6454,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

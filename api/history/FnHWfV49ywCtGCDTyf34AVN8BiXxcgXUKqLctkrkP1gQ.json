@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T21:04:28.304539+00:00",
-  "snapshot_at": "2026-12-02T20:52:30.237609+00:00",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
   "empty": false,
   "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
-  "count": 5,
+  "count": 7,
   "history": [
     {
       "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
@@ -124,7 +124,7 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-11-23T21:11:11+00:00",
       "reserve_in_usd": 45199.3609,
-      "age_status": "aging",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
@@ -154,10 +154,70 @@
       "verdict_at": "2026-12-02T20:52:30.237609+00:00",
       "pool_created_at": "2026-11-23T21:11:11+00:00",
       "reserve_in_usd": 45199.3609,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
+    },
+    {
+      "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "name": "JIMMY / SOL",
+      "score": 81.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.67,
+        "liquidity": 85.97,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "1,692 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $173 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 9.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,267 : 1,079 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T21:33:16.094468+00:00",
+      "verdict_at": "2026-12-02T21:33:16.999962+00:00",
+      "pool_created_at": "2026-11-23T21:11:11+00:00",
+      "reserve_in_usd": 43708.6563,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
+    },
+    {
+      "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "name": "JIMMY / SOL",
+      "score": 82.25,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.98,
+        "liquidity": 86.08,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "1,447 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $158 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 9.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,064 : 917 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T23:33:05.328860+00:00",
+      "verdict_at": "2026-12-02T23:33:06.435326+00:00",
+      "pool_created_at": "2026-11-23T21:11:11+00:00",
+      "reserve_in_usd": 44326.8627,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "empty": false,
+  "pool_address": "6U7sYxKQHyyoDDffnRF2e79KZUZVFfktGPUZcpWCP828",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "6U7sYxKQHyyoDDffnRF2e79KZUZVFfktGPUZcpWCP828",
+      "base_token_address": "FnXPx7VYxQSTyJzAPe78mEDnRgff8T2QW8HyYJL3pump",
+      "name": "TOAD / SOL",
+      "score": 49.02,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 68.42,
+        "liquidity": 49.35,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 10 : 8 (24h)",
+        "Volume per trader $59 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 10 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $460 \u2014 any real position moves the price",
+        "Price -85% in 24h \u2014 demand is not holding the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-02T21:33:15.117154+00:00",
+      "verdict_at": "2026-12-02T21:33:16.999962+00:00",
+      "pool_created_at": "2026-12-02T21:31:55+00:00",
+      "reserve_in_usd": 459.9779,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
+    }
+  ]
+}

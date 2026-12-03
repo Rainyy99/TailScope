@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "ABBbucuCH1YiyTPNAXpYXATGRbcG86jXNS87q9HKKj4z",
+    "base_token_address": "EketU3idWtnHTxnAVTcrvgQHwk3FfKbvXs9xK6w7pump",
+    "name": "PUMP / PUMP",
+    "score": 76.84,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 74.82,
+      "liquidity": 64.77,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 30 : 22 (24h)",
+      "Volume per trader $134 \u2014 inside the organic band",
+      "Price +38.1% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 30 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $3,134 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-02T23:33:04.234094+00:00",
+    "verdict_at": "2026-12-02T23:33:06.435326+00:00",
+    "pool_created_at": "2026-12-02T23:31:54+00:00",
+    "reserve_in_usd": 3134.2743,
+    "age_status": "fresh",
+    "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "quote_symbol": "PUMP"
+  }
+}

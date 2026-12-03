@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-02T23:33:27.861998+00:00",
+  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "Fn2RdLFpZPCcqpYEcWcXaRuMKaxRxR3zpqYQP5uZyUZd",
+    "base_token_address": "42XAzNyX8kJaRpvsWxxXkJBgkni3TeASeGLWhQ44pump",
+    "name": "BOO / SOL",
+    "score": 68.8,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 61.74,
+      "liquidity": 59.76,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 3 : 1 (24h)",
+      "Price +45.9% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $1,681 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-02T23:33:04.234094+00:00",
+    "verdict_at": "2026-12-02T23:33:06.435326+00:00",
+    "pool_created_at": "2026-12-02T23:31:58+00:00",
+    "reserve_in_usd": 1681.4901,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}
