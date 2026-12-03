@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "pool_address": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+      "base_token_address": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+      "name": "PQC / SOL",
+      "score": 68.96,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 94.99,
+        "liquidity": 87.27,
+        "momentum_sanity": 26.4
+      },
+      "bull_reasons": [
+        "7,774 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,937 : 5,975 (24h)",
+        "Volume per trader $343 \u2014 inside the organic band",
+        "Liquidity $51,401 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +1,460% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-03T09:33:06.304018+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-03T03:56:10+00:00",
+      "reserve_in_usd": 51401.4458,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+      "base_token_address": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+      "name": "PQC / SOL",
+      "score": 79.61,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.02,
+        "liquidity": 85.66,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "8,699 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,708 : 6,618 (24h)",
+        "Volume per trader $341 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +983% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-03T03:56:10+00:00",
+      "reserve_in_usd": 42070.5251,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
+    }
+  ]
+}

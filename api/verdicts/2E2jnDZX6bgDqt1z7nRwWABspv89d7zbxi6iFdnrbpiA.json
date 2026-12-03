@@ -2,34 +2,34 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "2E2jnDZX6bgDqt1z7nRwWABspv89d7zbxi6iFdnrbpiA",
     "base_token_address": "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
     "name": "Omni / STONK",
-    "score": 77.96,
-    "label": "STRONG",
+    "score": 69.95,
+    "label": "WATCH",
     "sub_scores": {
-      "demand_proof": 95.23,
-      "liquidity": 76.1,
-      "momentum_sanity": 37.6
+      "demand_proof": 94.86,
+      "liquidity": 70.8,
+      "momentum_sanity": 6.4
     },
     "bull_reasons": [
-      "4,437 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 3,894 : 3,281 (24h)",
-      "Volume per trader $226 \u2014 inside the organic band",
+      "4,588 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 4,022 : 3,504 (24h)",
+      "Volume per trader $225 \u2014 inside the organic band",
       "Activity present in 6/6 windows \u2014 not a single burst"
     ],
     "bear_points": [
-      "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      "Price -72% in 24h \u2014 demand is not holding the price"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T05:51:08.497370+00:00",
-    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
     "pool_created_at": "2026-12-02T23:25:44+00:00",
-    "reserve_in_usd": 12816.2765,
+    "reserve_in_usd": 6629.5622,
     "age_status": "fresh",
     "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
     "quote_symbol": "STONK"

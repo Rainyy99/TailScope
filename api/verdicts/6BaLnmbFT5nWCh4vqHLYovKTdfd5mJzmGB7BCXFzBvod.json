@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "6BaLnmbFT5nWCh4vqHLYovKTdfd5mJzmGB7BCXFzBvod",
+    "base_token_address": "D57gqwAmhFyNa36yJ1NQbsLNQpCgMuADzLWbCSBswUQV",
+    "name": "PQC / SOL",
+    "score": 44.36,
+    "label": "WEAK",
+    "sub_scores": {
+      "demand_proof": 65.22,
+      "liquidity": 58.75,
+      "momentum_sanity": 45.6
+    },
+    "bull_reasons": [
+      "63 unique traders in 24h",
+      "Buyers and sellers evenly matched (24h)",
+      "Volume per trader $122 \u2014 inside the organic band"
+    ],
+    "bear_points": [
+      "Liquidity only $1,482 \u2014 any real position moves the price",
+      "RED FLAG: THIN_LIQUIDITY_CHURN"
+    ],
+    "red_flags": [
+      "THIN_LIQUIDITY_CHURN"
+    ],
+    "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "pool_created_at": "2026-12-03T07:31:40+00:00",
+    "reserve_in_usd": 1481.8076,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

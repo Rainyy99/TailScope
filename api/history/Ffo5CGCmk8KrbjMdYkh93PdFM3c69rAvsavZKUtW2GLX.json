@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "pool_address": "Ffo5CGCmk8KrbjMdYkh93PdFM3c69rAvsavZKUtW2GLX",
+  "count": 3,
+  "history": [
+    {
+      "pool_address": "Ffo5CGCmk8KrbjMdYkh93PdFM3c69rAvsavZKUtW2GLX",
+      "base_token_address": "7YbTvh95ebNmwD3W1d8P46DnmW29BCp33XksnXQLpump",
+      "name": "$MFRG / SOL",
+      "score": 70.95,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 65.07,
+        "liquidity": 61.39,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 3 : 2 (24h)",
+        "Volume per trader $23 \u2014 inside the organic band",
+        "Price +37.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,058 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:32:59.629333+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-03T07:31:15+00:00",
+      "reserve_in_usd": 2058.1357,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "Ffo5CGCmk8KrbjMdYkh93PdFM3c69rAvsavZKUtW2GLX",
+      "base_token_address": "7YbTvh95ebNmwD3W1d8P46DnmW29BCp33XksnXQLpump",
+      "name": "$MFRG / SOL",
+      "score": 63.96,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.07,
+        "liquidity": 61.42,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 3 : 2 (24h)",
+        "Volume per trader $23 \u2014 inside the organic band",
+        "Price +37.4% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,067 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-03T07:31:15+00:00",
+      "reserve_in_usd": 2067.3304,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "Ffo5CGCmk8KrbjMdYkh93PdFM3c69rAvsavZKUtW2GLX",
+      "base_token_address": "7YbTvh95ebNmwD3W1d8P46DnmW29BCp33XksnXQLpump",
+      "name": "$MFRG / SOL",
+      "score": 63.89,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.07,
+        "liquidity": 61.17,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 3 : 2 (24h)",
+        "Volume per trader $23 \u2014 inside the organic band",
+        "Price +37.4% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,003 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-03T07:31:15+00:00",
+      "reserve_in_usd": 2003.0732,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
+    }
+  ]
+}

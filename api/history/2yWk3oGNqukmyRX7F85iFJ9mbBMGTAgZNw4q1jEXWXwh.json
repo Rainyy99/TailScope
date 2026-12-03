@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "pool_address": "2yWk3oGNqukmyRX7F85iFJ9mbBMGTAgZNw4q1jEXWXwh",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "2yWk3oGNqukmyRX7F85iFJ9mbBMGTAgZNw4q1jEXWXwh",
+      "base_token_address": "6irR5esDDodWCUgkx2zJNp6GMRyECcAedhDyMSndpump",
+      "name": "baton / SOL",
+      "score": 78.97,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 73.05,
+        "liquidity": 74.81,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "154 unique traders in 24h",
+        "Buyers lead sellers 140 : 105 (24h)",
+        "Price +10.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:32:59.629333+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-03T07:31:23+00:00",
+      "reserve_in_usd": 10922.0746,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "2yWk3oGNqukmyRX7F85iFJ9mbBMGTAgZNw4q1jEXWXwh",
+      "base_token_address": "6irR5esDDodWCUgkx2zJNp6GMRyECcAedhDyMSndpump",
+      "name": "baton / SOL",
+      "score": 24.46,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 74.0,
+        "liquidity": 58.19,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "2,370 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $43 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,334 : 333 (24h) \u2014 exit pressure",
+        "Liquidity only $1,383 \u2014 any real position moves the price",
+        "Price -95% in 24h \u2014 demand is not holding the price",
+        "RED FLAG: SELL_PRESSURE",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "SELL_PRESSURE",
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-03T07:31:23+00:00",
+      "reserve_in_usd": 1382.9197,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    }
+  ]
+}

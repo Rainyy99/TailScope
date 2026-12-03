@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "pool_address": "9R4kys8oECRQr6AkQRqQV6CqHcbwje3LGxJA28pVJuGC",
+  "count": 3,
+  "history": [
+    {
+      "pool_address": "9R4kys8oECRQr6AkQRqQV6CqHcbwje3LGxJA28pVJuGC",
+      "base_token_address": "7VGUfacJhqvQ3KBXGz69dEZqy14fdXAKoAcLhv5DG3ZB",
+      "name": "SI / USDC",
+      "score": 71.26,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 80.65,
+        "liquidity": 65.78,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 19 : 6 (24h)",
+        "Volume per trader $97 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 19 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $3,555 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:32:59.629333+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-03T07:30:59+00:00",
+      "reserve_in_usd": 3554.7166,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "9R4kys8oECRQr6AkQRqQV6CqHcbwje3LGxJA28pVJuGC",
+      "base_token_address": "7VGUfacJhqvQ3KBXGz69dEZqy14fdXAKoAcLhv5DG3ZB",
+      "name": "SI / USDC",
+      "score": 58.4,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 59.62,
+        "liquidity": 64.89,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 44 : 43 (24h)",
+        "Volume per trader $143 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 44 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $3,180 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-03T07:30:59+00:00",
+      "reserve_in_usd": 3179.7028,
+      "age_status": "aging",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "9R4kys8oECRQr6AkQRqQV6CqHcbwje3LGxJA28pVJuGC",
+      "base_token_address": "7VGUfacJhqvQ3KBXGz69dEZqy14fdXAKoAcLhv5DG3ZB",
+      "name": "SI / USDC",
+      "score": 58.32,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 59.62,
+        "liquidity": 64.63,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 44 : 43 (24h)",
+        "Volume per trader $143 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 44 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $3,081 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-03T07:30:59+00:00",
+      "reserve_in_usd": 3080.8707,
+      "age_status": "fresh",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
+    }
+  ]
+}

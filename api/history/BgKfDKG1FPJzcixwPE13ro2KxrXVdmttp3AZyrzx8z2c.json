@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "BgKfDKG1FPJzcixwPE13ro2KxrXVdmttp3AZyrzx8z2c",
-  "count": 3,
+  "count": 6,
   "history": [
     {
       "pool_address": "BgKfDKG1FPJzcixwPE13ro2KxrXVdmttp3AZyrzx8z2c",
@@ -65,7 +65,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-12-02T17:48:53+00:00",
       "reserve_in_usd": 1532.901,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -95,10 +95,100 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-02T17:48:53+00:00",
       "reserve_in_usd": 1532.901,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "BgKfDKG1FPJzcixwPE13ro2KxrXVdmttp3AZyrzx8z2c",
+      "base_token_address": "6oPcoKt7V2Wg3JQM2SibtqVtaEiBeVDQt3cWuuCqpump",
+      "name": "GOOSE / SOL",
+      "score": 57.83,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.04,
+        "liquidity": 58.71,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $120 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 34 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,475 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:01.265092+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-02T17:48:53+00:00",
+      "reserve_in_usd": 1474.5047,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "BgKfDKG1FPJzcixwPE13ro2KxrXVdmttp3AZyrzx8z2c",
+      "base_token_address": "6oPcoKt7V2Wg3JQM2SibtqVtaEiBeVDQt3cWuuCqpump",
+      "name": "GOOSE / SOL",
+      "score": 57.84,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.04,
+        "liquidity": 58.74,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $120 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 34 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,481 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-02T17:48:53+00:00",
+      "reserve_in_usd": 1480.5451,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "BgKfDKG1FPJzcixwPE13ro2KxrXVdmttp3AZyrzx8z2c",
+      "base_token_address": "6oPcoKt7V2Wg3JQM2SibtqVtaEiBeVDQt3cWuuCqpump",
+      "name": "GOOSE / SOL",
+      "score": 57.76,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.04,
+        "liquidity": 58.48,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $120 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 34 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,433 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-02T17:48:53+00:00",
+      "reserve_in_usd": 1433.333,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

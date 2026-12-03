@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
-  "count": 16,
+  "count": 19,
   "history": [
     {
       "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
@@ -207,7 +207,7 @@
       "verdict_at": "2026-12-02T18:40:12.369899+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 118728.9133,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
@@ -241,7 +241,7 @@
       "verdict_at": "2026-12-02T19:03:51.274566+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 113049.3016,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
@@ -275,7 +275,7 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 113273.4787,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
@@ -309,7 +309,7 @@
       "verdict_at": "2026-12-02T20:52:30.237609+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 113273.4787,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
@@ -343,7 +343,7 @@
       "verdict_at": "2026-12-02T21:33:16.999962+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 122714.0535,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
@@ -378,7 +378,7 @@
       "verdict_at": "2026-12-02T23:33:06.435326+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 113373.3861,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
@@ -474,7 +474,7 @@
       "verdict_at": "2026-12-03T05:33:11.272007+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 82204.3953,
-      "age_status": "aging",
+      "age_status": "stale",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
@@ -506,7 +506,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 82329.8656,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -538,10 +538,106 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-01T23:17:45+00:00",
       "reserve_in_usd": 81328.2652,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "quote_symbol": "BRK.Bx",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 79.68,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.89,
+        "liquidity": 91.05,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "11,283 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $302 \u2014 inside the organic band",
+        "Liquidity $82,186 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 8,075 : 7,758 (24h) \u2014 exit pressure",
+        "Price -81% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:00.677539+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 82186.3213,
+      "age_status": "stale",
+      "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "quote_symbol": "BRK.Bx",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 77.61,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.58,
+        "liquidity": 90.55,
+        "momentum_sanity": 20.8
+      },
+      "bull_reasons": [
+        "10,637 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $290 \u2014 inside the organic band",
+        "Liquidity $77,276 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 7,684 : 7,181 (24h) \u2014 exit pressure",
+        "Price -79% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:06.304018+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 77275.9304,
+      "age_status": "aging",
+      "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "quote_symbol": "BRK.Bx",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "name": "Warren / BRK.Bx",
+      "score": 79.24,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.79,
+        "liquidity": 89.76,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "9,013 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $260 \u2014 inside the organic band",
+        "Liquidity $70,045 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 6,397 : 6,093 (24h) \u2014 exit pressure",
+        "Price -50% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-01T23:17:45+00:00",
+      "reserve_in_usd": 70044.8701,
+      "age_status": "fresh",
+      "quote_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "quote_symbol": "BRK.Bx",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

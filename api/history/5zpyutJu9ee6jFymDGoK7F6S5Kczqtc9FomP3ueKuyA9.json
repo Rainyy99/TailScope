@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
-  "count": 14,
+  "count": 17,
   "history": [
     {
       "pool_address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
@@ -193,7 +193,7 @@
       "verdict_at": "2026-12-02T18:40:12.369899+00:00",
       "pool_created_at": "2026-05-01T00:00:04+00:00",
       "reserve_in_usd": 220147.2939,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
@@ -225,7 +225,7 @@
       "verdict_at": "2026-12-02T19:03:51.274566+00:00",
       "pool_created_at": "2026-05-01T00:00:04+00:00",
       "reserve_in_usd": 216870.5577,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
@@ -257,7 +257,7 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-05-01T00:00:04+00:00",
       "reserve_in_usd": 215603.3155,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
@@ -289,7 +289,7 @@
       "verdict_at": "2026-12-02T20:52:30.237609+00:00",
       "pool_created_at": "2026-05-01T00:00:04+00:00",
       "reserve_in_usd": 215603.3155,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
@@ -321,7 +321,7 @@
       "verdict_at": "2026-12-02T21:33:16.999962+00:00",
       "pool_created_at": "2026-05-01T00:00:04+00:00",
       "reserve_in_usd": 213816.9017,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
@@ -353,7 +353,7 @@
       "verdict_at": "2026-12-02T23:33:06.435326+00:00",
       "pool_created_at": "2026-05-01T00:00:04+00:00",
       "reserve_in_usd": 213975.6454,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
@@ -416,7 +416,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-05-01T00:00:04+00:00",
       "reserve_in_usd": 210232.2918,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -447,10 +447,103 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-05-01T00:00:04+00:00",
       "reserve_in_usd": 210200.2116,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk / SOL",
+      "score": 86.22,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.9,
+        "liquidity": 98.55,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "3,718 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $99 \u2014 inside the organic band",
+        "Liquidity $208,721 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 216.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,643 : 2,122 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:01.265092+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-05-01T00:00:04+00:00",
+      "reserve_in_usd": 208721.061,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk / SOL",
+      "score": 86.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.23,
+        "liquidity": 98.41,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "3,576 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $102 \u2014 inside the organic band",
+        "Liquidity $205,084 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 216.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,512 : 2,078 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-05-01T00:00:04+00:00",
+      "reserve_in_usd": 205084.3862,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk / SOL",
+      "score": 88.13,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.44,
+        "liquidity": 98.16,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "3,554 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $109 \u2014 inside the organic band",
+        "Liquidity $198,915 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 216.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,478 : 2,089 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-05-01T00:00:04+00:00",
+      "reserve_in_usd": 198914.8545,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

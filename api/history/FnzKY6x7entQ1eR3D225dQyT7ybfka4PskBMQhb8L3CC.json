@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
-  "count": 16,
+  "count": 19,
   "history": [
     {
       "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
@@ -195,7 +195,7 @@
       "verdict_at": "2026-12-02T18:40:12.369899+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 786398.6467,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
@@ -227,7 +227,7 @@
       "verdict_at": "2026-12-02T19:03:51.274566+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 786371.8089,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
@@ -259,7 +259,7 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 794335.8832,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
@@ -291,7 +291,7 @@
       "verdict_at": "2026-12-02T20:52:30.237609+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 794335.8832,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
@@ -323,7 +323,7 @@
       "verdict_at": "2026-12-02T21:33:16.999962+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 779036.063,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
@@ -354,7 +354,7 @@
       "verdict_at": "2026-12-02T23:33:06.435326+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 747425.3211,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
@@ -449,7 +449,7 @@
       "verdict_at": "2026-12-03T05:33:11.272007+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 742091.9603,
-      "age_status": "aging",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
@@ -480,7 +480,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 714144.5364,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -511,10 +511,104 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-06-16T21:05:48+00:00",
       "reserve_in_usd": 717968.8848,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "base_token_address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "name": "ANSEM / SOL",
+      "score": 82.99,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.27,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,340 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 954 : 950 (24h)",
+        "Volume per trader $460 \u2014 inside the organic band",
+        "Liquidity $687,824 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 169.4 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:00.677539+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-06-16T21:05:48+00:00",
+      "reserve_in_usd": 687824.0556,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "base_token_address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "name": "ANSEM / SOL",
+      "score": 84.67,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.1,
+        "liquidity": 100.0,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "1,311 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $451 \u2014 inside the organic band",
+        "Liquidity $698,413 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 169.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 924 : 923 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:06.304018+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-06-16T21:05:48+00:00",
+      "reserve_in_usd": 698413.1928,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "base_token_address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "name": "ANSEM / SOL",
+      "score": 82.94,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.16,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,330 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $482 \u2014 inside the organic band",
+        "Liquidity $661,616 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 169.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 949 : 947 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-06-16T21:05:48+00:00",
+      "reserve_in_usd": 661616.3329,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

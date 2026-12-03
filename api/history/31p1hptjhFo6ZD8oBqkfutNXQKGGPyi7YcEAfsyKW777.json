@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
-  "count": 15,
+  "count": 18,
   "history": [
     {
       "pool_address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
@@ -193,7 +193,7 @@
       "verdict_at": "2026-12-02T18:40:12.369899+00:00",
       "pool_created_at": "2026-05-01T01:08:20+00:00",
       "reserve_in_usd": 203848.6462,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
@@ -225,7 +225,7 @@
       "verdict_at": "2026-12-02T19:03:51.274566+00:00",
       "pool_created_at": "2026-05-01T01:08:20+00:00",
       "reserve_in_usd": 203056.4847,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
@@ -257,7 +257,7 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-05-01T01:08:20+00:00",
       "reserve_in_usd": 202793.5269,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
@@ -289,7 +289,7 @@
       "verdict_at": "2026-12-02T20:52:30.237609+00:00",
       "pool_created_at": "2026-05-01T01:08:20+00:00",
       "reserve_in_usd": 202793.5269,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
@@ -321,7 +321,7 @@
       "verdict_at": "2026-12-02T21:33:16.999962+00:00",
       "pool_created_at": "2026-05-01T01:08:20+00:00",
       "reserve_in_usd": 199555.0273,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
@@ -353,7 +353,7 @@
       "verdict_at": "2026-12-02T23:33:06.435326+00:00",
       "pool_created_at": "2026-05-01T01:08:20+00:00",
       "reserve_in_usd": 195807.9774,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
@@ -448,7 +448,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-05-01T01:08:20+00:00",
       "reserve_in_usd": 195760.5453,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -478,10 +478,103 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-05-01T01:08:20+00:00",
       "reserve_in_usd": 195439.4242,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk / USDC",
+      "score": 86.54,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.76,
+        "liquidity": 98.2,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "1,739 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $251 \u2014 inside the organic band",
+        "Liquidity $199,965 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 216.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,438 : 1,333 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:01.265092+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-05-01T01:08:20+00:00",
+      "reserve_in_usd": 199965.3457,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk / USDC",
+      "score": 84.22,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.75,
+        "liquidity": 97.96,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "1,763 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $258 \u2014 inside the organic band",
+        "Liquidity $194,041 \u2014 exits are feasible",
+        "Activity present in 5/6 windows \u2014 not a single burst",
+        "Pool has survived 216.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,458 : 1,342 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-05-01T01:08:20+00:00",
+      "reserve_in_usd": 194040.6161,
+      "age_status": "aging",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "base_token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "name": "Bonk / USDC",
+      "score": 83.44,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.88,
+        "liquidity": 97.65,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "1,768 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $283 \u2014 inside the organic band",
+        "Liquidity $186,789 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 216.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,452 : 1,351 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-05-01T01:08:20+00:00",
+      "reserve_in_usd": 186788.5659,
+      "age_status": "fresh",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

@@ -2,36 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
     "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
     "name": "SI / NVDAx",
-    "score": 88.16,
+    "score": 88.69,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 89.91,
+      "demand_proof": 89.69,
       "liquidity": 100.0,
-      "momentum_sanity": 66.0
+      "momentum_sanity": 69.2
     },
     "bull_reasons": [
-      "1,492 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $984 \u2014 inside the organic band",
-      "Liquidity $493,853 \u2014 exits are feasible",
-      "Price +0.6% in 24h \u2014 positive but not parabolic",
+      "1,514 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $1,042 \u2014 inside the organic band",
+      "Liquidity $509,626 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 72.6 days"
+      "Pool has survived 72.8 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 937 : 791 (24h) \u2014 exit pressure"
+      "Sellers lead buyers 978 : 803 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T05:51:08.497370+00:00",
-    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
     "pool_created_at": "2026-09-21T15:45:01+00:00",
-    "reserve_in_usd": 493852.6796,
+    "reserve_in_usd": 509625.9141,
     "age_status": "fresh",
     "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
     "quote_symbol": "NVDAx"

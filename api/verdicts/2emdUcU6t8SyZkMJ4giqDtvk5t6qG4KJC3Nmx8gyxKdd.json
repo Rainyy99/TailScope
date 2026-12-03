@@ -2,18 +2,18 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "2emdUcU6t8SyZkMJ4giqDtvk5t6qG4KJC3Nmx8gyxKdd",
     "base_token_address": "EpngzhURdqzZ9FcmRN7n6ymu95d7d42YZzpcj6tGpump",
     "name": "GRINCH / SOL",
-    "score": 60.78,
+    "score": 60.62,
     "label": "WATCH",
     "sub_scores": {
       "demand_proof": 45.57,
-      "liquidity": 60.0,
+      "liquidity": 59.44,
       "momentum_sanity": 100.0
     },
     "bull_reasons": [
@@ -23,14 +23,14 @@
     ],
     "bear_points": [
       "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
-      "Liquidity only $1,733 \u2014 any real position moves the price",
+      "Liquidity only $1,615 \u2014 any real position moves the price",
       "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T05:51:09.525145+00:00",
-    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
     "pool_created_at": "2026-12-02T21:31:55+00:00",
-    "reserve_in_usd": 1732.7296,
+    "reserve_in_usd": 1615.2624,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

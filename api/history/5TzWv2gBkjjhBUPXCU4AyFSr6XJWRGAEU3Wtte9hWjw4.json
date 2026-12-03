@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "pool_address": "5TzWv2gBkjjhBUPXCU4AyFSr6XJWRGAEU3Wtte9hWjw4",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "5TzWv2gBkjjhBUPXCU4AyFSr6XJWRGAEU3Wtte9hWjw4",
+      "base_token_address": "22HE7j18G4YL8Sbc7e4nUtNteV5VPSmwmNsUkvddpump",
+      "name": "ANUSH / SOL",
+      "score": 43.86,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 62.76,
+        "liquidity": 70.26,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $380 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 5 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Price already +372% in 24h \u2014 late entries chase the top",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-03T09:33:05.405850+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-03T09:31:43+00:00",
+      "reserve_in_usd": 6200.0745,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    }
+  ]
+}

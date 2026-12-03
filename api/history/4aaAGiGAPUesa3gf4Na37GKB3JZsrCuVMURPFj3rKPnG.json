@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "pool_address": "4aaAGiGAPUesa3gf4Na37GKB3JZsrCuVMURPFj3rKPnG",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "4aaAGiGAPUesa3gf4Na37GKB3JZsrCuVMURPFj3rKPnG",
+      "base_token_address": "3AevkpxaGGe7nXQsaJveKwXChZ6LpitduTFp6RMopump",
+      "name": "PRUNCE / SOL",
+      "score": 63.18,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 87.77,
+        "liquidity": 66.32,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "135 unique traders in 24h",
+        "Buyers lead sellers 131 : 58 (24h)",
+        "Volume per trader $88 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $3,802 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-03T11:32:54.349077+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-03T11:32:07+00:00",
+      "reserve_in_usd": 3801.8568,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
+    }
+  ]
+}

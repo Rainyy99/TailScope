@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "pool_address": "JCJ6Ut5JESeJYLCHiBvVtgeGpEHcYXFDbsSZiTPCC7aw",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "JCJ6Ut5JESeJYLCHiBvVtgeGpEHcYXFDbsSZiTPCC7aw",
+      "base_token_address": "HsQhfZbbYDzHJ2gdy4oJEatK9SnkR4K3Hk4Fg4PnaTQp",
+      "name": "PQC / SOL",
+      "score": 9.58,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 95.96,
+        "liquidity": 0.0,
+        "momentum_sanity": 8.0
+      },
+      "bull_reasons": [
+        "133 unique traders in 24h",
+        "Buyers lead sellers 131 : 18 (24h)",
+        "Volume per trader $66 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $0 \u2014 any real position moves the price",
+        "Price already +2,557,481% in 24h \u2014 late entries chase the top",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: THIN_LIQUIDITY_CHURN",
+        "RED FLAG: INFANT_PUMP",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN",
+        "INFANT_PUMP",
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-03T07:32:59.629333+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-03T07:30:51+00:00",
+      "reserve_in_usd": 0.0005891462698,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "4QXvynAzWx4D1kFv9BqYL4dyUXstPSNTohuBLUQRihr5",
+    "base_token_address": "73xNpnJtFoK589JYbTQD2AF2UKDcqX2NAd7F9GBUpump",
+    "name": "Trump p / SOL",
+    "score": 42.19,
+    "label": "WEAK",
+    "sub_scores": {
+      "demand_proof": 59.11,
+      "liquidity": 60.77,
+      "momentum_sanity": 72.0
+    },
+    "bull_reasons": [
+      "Buyers and sellers evenly matched (24h)",
+      "Volume per trader $62 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $1,907 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window",
+      "RED FLAG: SINGLE_TRADER"
+    ],
+    "red_flags": [
+      "SINGLE_TRADER"
+    ],
+    "data_timestamp": "2026-12-03T11:32:54.349077+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "pool_created_at": "2026-12-03T11:31:47+00:00",
+    "reserve_in_usd": 1906.8914,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

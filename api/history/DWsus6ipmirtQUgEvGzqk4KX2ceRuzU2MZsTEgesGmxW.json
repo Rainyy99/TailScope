@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "DWsus6ipmirtQUgEvGzqk4KX2ceRuzU2MZsTEgesGmxW",
-  "count": 3,
+  "count": 6,
   "history": [
     {
       "pool_address": "DWsus6ipmirtQUgEvGzqk4KX2ceRuzU2MZsTEgesGmxW",
@@ -65,7 +65,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-12-03T01:31:31+00:00",
       "reserve_in_usd": 824.6184,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -95,10 +95,103 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-03T01:31:31+00:00",
       "reserve_in_usd": 822.8994,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "DWsus6ipmirtQUgEvGzqk4KX2ceRuzU2MZsTEgesGmxW",
+      "base_token_address": "Hr5h4uBee4LTnar5EKkwYuLgDhfDM4jLUjnjWTPfRYAC",
+      "name": "USSDC / SOL",
+      "score": 51.43,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 44.68,
+        "liquidity": 53.76,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 6 : 2 (24h)"
+      ],
+      "bear_points": [
+        "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.19 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $797 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:01.265092+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-03T01:31:31+00:00",
+      "reserve_in_usd": 796.9918,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "DWsus6ipmirtQUgEvGzqk4KX2ceRuzU2MZsTEgesGmxW",
+      "base_token_address": "Hr5h4uBee4LTnar5EKkwYuLgDhfDM4jLUjnjWTPfRYAC",
+      "name": "USSDC / SOL",
+      "score": 54.08,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 44.68,
+        "liquidity": 53.8,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 6 : 2 (24h)"
+      ],
+      "bear_points": [
+        "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.19 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $801 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-03T01:31:31+00:00",
+      "reserve_in_usd": 801.298,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "DWsus6ipmirtQUgEvGzqk4KX2ceRuzU2MZsTEgesGmxW",
+      "base_token_address": "Hr5h4uBee4LTnar5EKkwYuLgDhfDM4jLUjnjWTPfRYAC",
+      "name": "USSDC / SOL",
+      "score": 54.0,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 44.68,
+        "liquidity": 53.54,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 6 : 2 (24h)"
+      ],
+      "bear_points": [
+        "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.19 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $776 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-03T01:31:31+00:00",
+      "reserve_in_usd": 775.7163,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

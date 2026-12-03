@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "G2f3SHRQHaVSV3N7o4T86K3fGP1at2mrSo2mFLPfnvyM",
+    "base_token_address": "EwRCzJSuRyXX1gi36Ci4qp2GFEeWBm76AuUTUzm3pump",
+    "name": "CATLANA / SOL",
+    "score": 58.53,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 75.41,
+      "liquidity": 48.1,
+      "momentum_sanity": 32.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 13 : 6 (24h)",
+      "Volume per trader $92 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $394 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-03T11:32:54.349077+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+    "pool_created_at": "2026-12-03T11:31:54+00:00",
+    "reserve_in_usd": 393.8575,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

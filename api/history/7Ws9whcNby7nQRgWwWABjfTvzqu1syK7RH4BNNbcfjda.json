@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "7Ws9whcNby7nQRgWwWABjfTvzqu1syK7RH4BNNbcfjda",
-  "count": 3,
+  "count": 6,
   "history": [
     {
       "pool_address": "7Ws9whcNby7nQRgWwWABjfTvzqu1syK7RH4BNNbcfjda",
@@ -66,7 +66,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-12-03T01:31:51+00:00",
       "reserve_in_usd": 2388.4162,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "quote_symbol": "PUMP",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -97,10 +97,100 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-03T01:31:51+00:00",
       "reserve_in_usd": 2388.4162,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "quote_symbol": "PUMP",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "7Ws9whcNby7nQRgWwWABjfTvzqu1syK7RH4BNNbcfjda",
+      "base_token_address": "HpyebAtzAWS1QGsyL2gbLaHohkNqoBTPTkBu9yxQpump",
+      "name": "Pilly / PUMP",
+      "score": 57.73,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 46.9,
+        "liquidity": 62.26,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $139 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 8 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,294 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:01.265092+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-03T01:31:51+00:00",
+      "reserve_in_usd": 2293.5809,
+      "age_status": "stale",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "7Ws9whcNby7nQRgWwWABjfTvzqu1syK7RH4BNNbcfjda",
+      "base_token_address": "HpyebAtzAWS1QGsyL2gbLaHohkNqoBTPTkBu9yxQpump",
+      "name": "Pilly / PUMP",
+      "score": 57.74,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 46.9,
+        "liquidity": 62.3,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $139 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 8 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,305 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-03T01:31:51+00:00",
+      "reserve_in_usd": 2304.8312,
+      "age_status": "aging",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "7Ws9whcNby7nQRgWwWABjfTvzqu1syK7RH4BNNbcfjda",
+      "base_token_address": "HpyebAtzAWS1QGsyL2gbLaHohkNqoBTPTkBu9yxQpump",
+      "name": "Pilly / PUMP",
+      "score": 57.66,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 46.9,
+        "liquidity": 62.05,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $139 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 8 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,235 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-03T01:31:51+00:00",
+      "reserve_in_usd": 2235.2674,
+      "age_status": "fresh",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

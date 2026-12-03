@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "2E2jnDZX6bgDqt1z7nRwWABspv89d7zbxi6iFdnrbpiA",
-  "count": 2,
+  "count": 5,
   "history": [
     {
       "pool_address": "2E2jnDZX6bgDqt1z7nRwWABspv89d7zbxi6iFdnrbpiA",
@@ -33,7 +33,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-12-02T23:25:44+00:00",
       "reserve_in_usd": 12941.7679,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_symbol": "STONK",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -63,10 +63,100 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-02T23:25:44+00:00",
       "reserve_in_usd": 12816.2765,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_symbol": "STONK",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "2E2jnDZX6bgDqt1z7nRwWABspv89d7zbxi6iFdnrbpiA",
+      "base_token_address": "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
+      "name": "Omni / STONK",
+      "score": 72.65,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.15,
+        "liquidity": 75.44,
+        "momentum_sanity": 27.2
+      },
+      "bull_reasons": [
+        "4,510 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,960 : 3,360 (24h)",
+        "Volume per trader $225 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:01.265092+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-12-02T23:25:44+00:00",
+      "reserve_in_usd": 11802.91,
+      "age_status": "stale",
+      "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quote_symbol": "STONK",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "2E2jnDZX6bgDqt1z7nRwWABspv89d7zbxi6iFdnrbpiA",
+      "base_token_address": "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
+      "name": "Omni / STONK",
+      "score": 74.43,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.01,
+        "liquidity": 74.83,
+        "momentum_sanity": 22.4
+      },
+      "bull_reasons": [
+        "4,566 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,004 : 3,443 (24h)",
+        "Volume per trader $225 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:07.305868+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-12-02T23:25:44+00:00",
+      "reserve_in_usd": 10952.0842,
+      "age_status": "aging",
+      "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quote_symbol": "STONK",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "2E2jnDZX6bgDqt1z7nRwWABspv89d7zbxi6iFdnrbpiA",
+      "base_token_address": "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
+      "name": "Omni / STONK",
+      "score": 69.95,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 94.86,
+        "liquidity": 70.8,
+        "momentum_sanity": 6.4
+      },
+      "bull_reasons": [
+        "4,588 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,022 : 3,504 (24h)",
+        "Volume per trader $225 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price -72% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-02T23:25:44+00:00",
+      "reserve_in_usd": 6629.5622,
+      "age_status": "fresh",
+      "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quote_symbol": "STONK",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

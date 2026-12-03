@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
-  "count": 16,
+  "count": 19,
   "history": [
     {
       "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
@@ -196,7 +196,7 @@
       "verdict_at": "2026-12-02T18:40:12.369899+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 475850.4542,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-02T18:40:12.369899+00:00"
@@ -228,7 +228,7 @@
       "verdict_at": "2026-12-02T19:03:51.274566+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 479241.7687,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
@@ -261,7 +261,7 @@
       "verdict_at": "2026-12-02T19:33:08.873293+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 488856.1363,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-02T19:33:08.873293+00:00"
@@ -294,7 +294,7 @@
       "verdict_at": "2026-12-02T20:52:30.237609+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 488856.1363,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
@@ -326,7 +326,7 @@
       "verdict_at": "2026-12-02T21:33:16.999962+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 569842.6561,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-02T21:33:16.999962+00:00"
@@ -358,7 +358,7 @@
       "verdict_at": "2026-12-02T23:33:06.435326+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 545760.1788,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
@@ -454,7 +454,7 @@
       "verdict_at": "2026-12-03T05:33:11.272007+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 518717.2933,
-      "age_status": "aging",
+      "age_status": "stale",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
@@ -485,7 +485,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 487888.8174,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -517,10 +517,104 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-09-21T15:45:01+00:00",
       "reserve_in_usd": 493852.6796,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "quote_symbol": "NVDAx",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    },
+    {
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "name": "SI / NVDAx",
+      "score": 82.52,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.33,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,478 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $944 \u2014 inside the organic band",
+        "Liquidity $477,561 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 72.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 912 : 803 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T07:33:00.677539+00:00",
+      "verdict_at": "2026-12-03T07:33:03.689571+00:00",
+      "pool_created_at": "2026-09-21T15:45:01+00:00",
+      "reserve_in_usd": 477561.1029,
+      "age_status": "stale",
+      "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "quote_symbol": "NVDAx",
+      "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
+    },
+    {
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "name": "SI / NVDAx",
+      "score": 89.89,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.51,
+        "liquidity": 100.0,
+        "momentum_sanity": 73.2
+      },
+      "bull_reasons": [
+        "1,531 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,007 \u2014 inside the organic band",
+        "Liquidity $523,215 \u2014 exits are feasible",
+        "Price +4.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 72.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 948 : 834 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T09:33:06.304018+00:00",
+      "verdict_at": "2026-12-03T09:33:10.598639+00:00",
+      "pool_created_at": "2026-09-21T15:45:01+00:00",
+      "reserve_in_usd": 523215.3749,
+      "age_status": "aging",
+      "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "quote_symbol": "NVDAx",
+      "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
+    },
+    {
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "name": "SI / NVDAx",
+      "score": 88.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.69,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "1,514 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,042 \u2014 inside the organic band",
+        "Liquidity $509,626 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 72.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 978 : 803 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-09-21T15:45:01+00:00",
+      "reserve_in_usd": 509625.9141,
+      "age_status": "fresh",
+      "quote_token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "quote_symbol": "NVDAx",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
     }
   ]
 }

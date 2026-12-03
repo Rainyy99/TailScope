@@ -2,34 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "DWsus6ipmirtQUgEvGzqk4KX2ceRuzU2MZsTEgesGmxW",
     "base_token_address": "Hr5h4uBee4LTnar5EKkwYuLgDhfDM4jLUjnjWTPfRYAC",
     "name": "USSDC / SOL",
-    "score": 57.51,
+    "score": 54.0,
     "label": "WATCH",
     "sub_scores": {
-      "demand_proof": 56.68,
-      "liquidity": 54.02,
-      "momentum_sanity": 64.8
+      "demand_proof": 44.68,
+      "liquidity": 53.54,
+      "momentum_sanity": 78.0
     },
     "bull_reasons": [
-      "Buyers lead sellers 6 : 2 (24h)",
-      "Activity present in 5/6 windows \u2014 not a single burst"
+      "Buyers lead sellers 6 : 2 (24h)"
     ],
     "bear_points": [
       "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
       "Volume per trader only $0.19 \u2014 dust-sized trades, no real size behind demand",
-      "Liquidity only $823 \u2014 any real position moves the price"
+      "Liquidity only $776 \u2014 any real position moves the price",
+      "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+      "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T05:51:09.525145+00:00",
-    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
     "pool_created_at": "2026-12-03T01:31:31+00:00",
-    "reserve_in_usd": 822.8994,
+    "reserve_in_usd": 775.7163,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

@@ -2,34 +2,34 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
     "base_token_address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
     "name": "INFINITE / SOL",
-    "score": 77.0,
+    "score": 79.05,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 91.52,
-      "liquidity": 82.81,
-      "momentum_sanity": 32.0
+      "demand_proof": 90.9,
+      "liquidity": 82.65,
+      "momentum_sanity": 44.0
     },
     "bull_reasons": [
-      "1,957 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $111 \u2014 inside the organic band",
+      "1,720 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $112 \u2014 inside the organic band",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 2.7 days"
+      "Pool has survived 2.9 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 1,410 : 1,210 (24h) \u2014 exit pressure"
+      "Sellers lead buyers 1,228 : 1,059 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T05:51:09.525145+00:00",
-    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
     "pool_created_at": "2026-11-30T14:04:26+00:00",
-    "reserve_in_usd": 29502.5583,
+    "reserve_in_usd": 28928.8916,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

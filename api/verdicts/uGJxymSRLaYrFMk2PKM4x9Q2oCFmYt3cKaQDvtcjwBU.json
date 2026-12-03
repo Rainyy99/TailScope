@@ -2,38 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
     "base_token_address": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
     "name": "Jellykit / SOL",
-    "score": 67.61,
-    "label": "WATCH",
+    "score": 73.12,
+    "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 94.54,
-      "liquidity": 87.81,
-      "momentum_sanity": 20.0
+      "demand_proof": 93.05,
+      "liquidity": 84.4,
+      "momentum_sanity": 6.4
     },
     "bull_reasons": [
-      "14,298 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 11,873 : 10,652 (24h)",
-      "Volume per trader $399 \u2014 inside the organic band",
-      "Liquidity $54,927 \u2014 exits are feasible",
-      "Activity present in 6/6 windows \u2014 not a single burst"
+      "10,983 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $314 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst",
+      "Pool has survived 1.2 days"
     ],
     "bear_points": [
-      "Price already +1,192% in 24h \u2014 late entries chase the top",
-      "RED FLAG: EXTREME_PRICE_MOVE"
+      "Sellers lead buyers 8,165 : 7,962 (24h) \u2014 exit pressure",
+      "Price -85% in 24h \u2014 demand is not holding the price"
     ],
-    "red_flags": [
-      "EXTREME_PRICE_MOVE"
-    ],
-    "data_timestamp": "2026-12-03T05:51:08.497370+00:00",
-    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "red_flags": [],
+    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
     "pool_created_at": "2026-12-02T07:46:35+00:00",
-    "reserve_in_usd": 54927.0888,
+    "reserve_in_usd": 35983.0362,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

@@ -2,35 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
     "base_token_address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
     "name": "ANSEM / SOL",
-    "score": 85.8,
+    "score": 82.94,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 91.11,
+      "demand_proof": 91.16,
       "liquidity": 100.0,
-      "momentum_sanity": 51.2
+      "momentum_sanity": 36.8
     },
     "bull_reasons": [
-      "1,381 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $421 \u2014 inside the organic band",
-      "Liquidity $717,969 \u2014 exits are feasible",
+      "1,330 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $482 \u2014 inside the organic band",
+      "Liquidity $661,616 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 169.4 days"
+      "Pool has survived 169.6 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 981 : 957 (24h) \u2014 exit pressure"
+      "Sellers lead buyers 949 : 947 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T05:51:08.497370+00:00",
-    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "data_timestamp": "2026-12-03T11:32:55.502040+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
     "pool_created_at": "2026-06-16T21:05:48+00:00",
-    "reserve_in_usd": 717968.8848,
+    "reserve_in_usd": 661616.3329,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

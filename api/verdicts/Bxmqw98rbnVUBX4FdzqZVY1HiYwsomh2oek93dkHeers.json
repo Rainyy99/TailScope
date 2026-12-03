@@ -2,35 +2,34 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T05:51:24.555046+00:00",
-  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
     "base_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
     "name": "BRK.Bx / SOL",
-    "score": 88.82,
+    "score": 86.98,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 89.56,
-      "liquidity": 86.01,
-      "momentum_sanity": 91.2
+      "demand_proof": 88.04,
+      "liquidity": 85.32,
+      "momentum_sanity": 86.8
     },
     "bull_reasons": [
-      "3,861 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $503 \u2014 inside the organic band",
-      "Price +1.7% in 24h \u2014 positive but not parabolic",
-      "Activity present in 5/6 windows \u2014 not a single burst",
-      "Pool has survived 87.4 days"
+      "2,247 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $319 \u2014 inside the organic band",
+      "Price +1.1% in 24h \u2014 positive but not parabolic",
+      "Pool has survived 87.7 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 2,979 : 2,538 (24h) \u2014 exit pressure"
+      "Sellers lead buyers 1,601 : 1,425 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T05:51:09.525145+00:00",
-    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "data_timestamp": "2026-12-03T11:32:56.206083+00:00",
+    "verdict_at": "2026-12-03T11:33:01.209491+00:00",
     "pool_created_at": "2026-09-06T19:13:57+00:00",
-    "reserve_in_usd": 43931.8703,
+    "reserve_in_usd": 40331.8603,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

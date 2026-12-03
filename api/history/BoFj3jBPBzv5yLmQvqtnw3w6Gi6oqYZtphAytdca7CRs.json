@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T11:33:08.699394+00:00",
+  "snapshot_at": "2026-12-03T11:33:01.209491+00:00",
+  "empty": false,
+  "pool_address": "BoFj3jBPBzv5yLmQvqtnw3w6Gi6oqYZtphAytdca7CRs",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "BoFj3jBPBzv5yLmQvqtnw3w6Gi6oqYZtphAytdca7CRs",
+      "base_token_address": "8FhpdT9rBAAhwPMMnTCo5fPydXxSVSeW6mmWYD2g2LBs",
+      "name": "STONK / SOL",
+      "score": 79.75,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 70.85,
+        "liquidity": 81.1,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 9 : 6 (24h)",
+        "Volume per trader $78 \u2014 inside the organic band",
+        "Price +35.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 11 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T11:32:54.349077+00:00",
+      "verdict_at": "2026-12-03T11:33:01.209491+00:00",
+      "pool_created_at": "2026-12-03T11:31:59+00:00",
+      "reserve_in_usd": 23859.5665,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
+    }
+  ]
+}
