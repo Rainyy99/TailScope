@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T03:33:29.728536+00:00",
+  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "empty": false,
+  "pool_address": "41aw5YHXSizGJr3vV26kgn6Z63RVTotXnEsRRX7PbTeR",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "41aw5YHXSizGJr3vV26kgn6Z63RVTotXnEsRRX7PbTeR",
+      "base_token_address": "BoSkrbMDsji6DKAqJmjUq64hYbh7HTJNFH3EdghHpump",
+      "name": "S-CLAUDIA / SOL",
+      "score": 64.87,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 52.76,
+        "liquidity": 61.63,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Price +33.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 5 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,120 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T01:33:08.000862+00:00",
+      "verdict_at": "2026-12-03T01:33:10.253229+00:00",
+      "pool_created_at": "2026-12-03T01:31:48+00:00",
+      "reserve_in_usd": 2119.9627,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T01:33:10.253229+00:00"
+    }
+  ]
+}

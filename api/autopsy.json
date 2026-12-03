@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "autopsy_feed",
   "api_version": "1",
-  "generated_at": "2026-12-02T23:33:27.861998+00:00",
-  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "generated_at": "2026-12-03T03:33:29.728536+00:00",
+  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
   "empty": false,
-  "count": 0,
-  "pools_tracked": 204,
+  "count": 1,
+  "pools_tracked": 246,
   "agent_outcomes_available": true,
   "death_rules": [
     {
@@ -42,6 +42,78 @@
     "reserve_floor_usd": 100.0,
     "reserve_collapse_max_fraction": 0.05
   },
-  "autopsies": [],
-  "note": "No verdict in the stored history has collapsed on evidence yet. Pools that merely rotated out of the new/trending feeds are unknown, not dead, and are never listed here."
+  "autopsies": [
+    {
+      "pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "base_token_address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+      "name": "BUFFETT / BRK.Bx",
+      "born": {
+        "verdict_at": "2026-12-02T17:31:58.631847+00:00",
+        "score": 75.54,
+        "label": "STRONG",
+        "bull_reasons": [
+          "11,590 unique traders in 24h \u2014 demand is broad, not one wallet",
+          "Buyers lead sellers 10,102 : 9,121 (24h)",
+          "Volume per trader $520 \u2014 inside the organic band",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "red_flags": []
+      },
+      "peak": {
+        "verdict_at": "2026-12-02T19:33:08.873293+00:00",
+        "score": 81.84,
+        "label": "STRONG",
+        "bull_reasons": [
+          "11,639 unique traders in 24h \u2014 demand is broad, not one wallet",
+          "Buyers lead sellers 10,139 : 9,189 (24h)",
+          "Volume per trader $518 \u2014 inside the organic band",
+          "Activity present in 6/6 windows \u2014 not a single burst"
+        ],
+        "bear_points": [
+          "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+        ],
+        "red_flags": []
+      },
+      "died": {
+        "at": "2026-12-03T03:33:11.263975+00:00",
+        "trigger": "agent_loss",
+        "detail": "The agent closed its paper position at a loss (-44.90 USD, exit: stop_loss) \u2014 the market confirmed the collapse",
+        "also_triggered": [],
+        "verdict_at": null,
+        "score": null,
+        "label": null
+      },
+      "final": {
+        "verdict_at": "2026-12-03T03:33:11.263975+00:00",
+        "score": 74.02,
+        "label": "STRONG",
+        "red_flags": [],
+        "reserve_in_usd": 15149.9659
+      },
+      "peak_score": 81.84,
+      "final_score": 74.02,
+      "score_drop": 7.82,
+      "verdict_count": 13,
+      "agent": {
+        "status": "closed",
+        "note": "The agent traded this pool; every closed paper trade is listed.",
+        "trades": [
+          {
+            "entry_at": "2026-12-02T17:31:58.631847+00:00",
+            "entry_price": 4.631780631358046e-05,
+            "entry_score": 75.54,
+            "entry_label": "STRONG",
+            "exit_at": "2026-12-03T03:33:11.263975+00:00",
+            "exit_price": 2.552230285167855e-05,
+            "exit_score": 74.02,
+            "exit_label": "STRONG",
+            "exit_reason": "stop_loss",
+            "return_pct": -44.9,
+            "pnl_usd": -44.9
+          }
+        ],
+        "total_pnl_usd": -44.9
+      }
+    }
+  ]
 }

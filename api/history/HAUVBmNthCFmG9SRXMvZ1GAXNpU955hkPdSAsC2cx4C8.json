@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-02T23:33:27.861998+00:00",
-  "snapshot_at": "2026-12-02T23:33:06.435326+00:00",
+  "generated_at": "2026-12-03T03:33:29.728536+00:00",
+  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
   "empty": false,
   "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-  "count": 11,
+  "count": 13,
   "history": [
     {
       "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -357,10 +357,72 @@
       "verdict_at": "2026-12-02T23:33:06.435326+00:00",
       "pool_created_at": "2026-10-27T19:13:28+00:00",
       "reserve_in_usd": 287525.5044,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
+    },
+    {
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "base_token_address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "name": "JOB / SOL",
+      "score": 89.63,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 88.22,
+        "liquidity": 100.0,
+        "momentum_sanity": 77.6
+      },
+      "bull_reasons": [
+        "996 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,667 \u2014 inside the organic band",
+        "Liquidity $286,018 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 36.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 810 : 711 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T01:33:09.267941+00:00",
+      "verdict_at": "2026-12-03T01:33:10.253229+00:00",
+      "pool_created_at": "2026-10-27T19:13:28+00:00",
+      "reserve_in_usd": 286017.7845,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T01:33:10.253229+00:00"
+    },
+    {
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "base_token_address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "name": "JOB / SOL",
+      "score": 87.22,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 88.85,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.0
+      },
+      "bull_reasons": [
+        "1,028 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,587 \u2014 inside the organic band",
+        "Liquidity $302,715 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 36.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 812 : 743 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T03:33:10.159138+00:00",
+      "verdict_at": "2026-12-03T03:33:11.263975+00:00",
+      "pool_created_at": "2026-10-27T19:13:28+00:00",
+      "reserve_in_usd": 302714.9595,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T03:33:11.263975+00:00"
     }
   ]
 }

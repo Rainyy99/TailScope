@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T03:33:29.728536+00:00",
+  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "empty": false,
+  "pool_address": "BbGjKBvf8BejLX3ykRrLfJLq4d1HReydgcgtPYdXEqqr",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "BbGjKBvf8BejLX3ykRrLfJLq4d1HReydgcgtPYdXEqqr",
+      "base_token_address": "H4Vw3jbpuoBJ1MCBqhtuyLr1GjRs6UU1DzAU5VMLpump",
+      "name": "$LA BEAST / SOL",
+      "score": 46.4,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 56.98,
+        "liquidity": 59.71,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $24 \u2014 inside the organic band",
+        "Price +18.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,671 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-03T01:33:08.000862+00:00",
+      "verdict_at": "2026-12-03T01:33:10.253229+00:00",
+      "pool_created_at": "2026-12-03T01:31:52+00:00",
+      "reserve_in_usd": 1670.6636,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T01:33:10.253229+00:00"
+    }
+  ]
+}

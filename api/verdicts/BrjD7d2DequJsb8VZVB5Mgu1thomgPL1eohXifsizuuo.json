@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T03:33:29.728536+00:00",
+  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "BrjD7d2DequJsb8VZVB5Mgu1thomgPL1eohXifsizuuo",
+    "base_token_address": "nMp5tF2THNUZph6bnRD8FH6MmAv8UiPYqmBZQbXpump",
+    "name": "IM THAI / SOL",
+    "score": 47.0,
+    "label": "WEAK",
+    "sub_scores": {
+      "demand_proof": 56.52,
+      "liquidity": 62.47,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 2 : 1 (24h)",
+      "Price +49.3% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $2,355 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window",
+      "RED FLAG: SINGLE_TRADER"
+    ],
+    "red_flags": [
+      "SINGLE_TRADER"
+    ],
+    "data_timestamp": "2026-12-03T03:33:09.053073+00:00",
+    "verdict_at": "2026-12-03T03:33:11.263975+00:00",
+    "pool_created_at": "2026-12-03T03:32:31+00:00",
+    "reserve_in_usd": 2355.0843,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

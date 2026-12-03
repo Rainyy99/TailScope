@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T03:33:29.728536+00:00",
+  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "6wvWZaM4qcAcYxqr73TMQvrSQUp5gULAYUKuoGQiNx18",
+    "base_token_address": "29t8fVZJ531S1gkBHjVzdbFxxPD4AVEXFT6tBuusPPUN",
+    "name": "PUN / SOL",
+    "score": 81.69,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 83.99,
+      "liquidity": 65.64,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "102 unique traders in 24h",
+      "Buyers lead sellers 100 : 56 (24h)",
+      "Volume per trader $105 \u2014 inside the organic band",
+      "Price +5.8% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Liquidity only $3,491 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-03T03:33:09.053073+00:00",
+    "verdict_at": "2026-12-03T03:33:11.263975+00:00",
+    "pool_created_at": "2026-12-03T03:32:21+00:00",
+    "reserve_in_usd": 3490.9938,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

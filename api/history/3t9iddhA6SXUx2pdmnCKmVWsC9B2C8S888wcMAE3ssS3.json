@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T03:33:29.728536+00:00",
+  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "empty": false,
+  "pool_address": "3t9iddhA6SXUx2pdmnCKmVWsC9B2C8S888wcMAE3ssS3",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "3t9iddhA6SXUx2pdmnCKmVWsC9B2C8S888wcMAE3ssS3",
+      "base_token_address": "7mYWzYgxo8a9JhM5nJ2DBnmSwKREJYaHWecLgwHrhTJG",
+      "name": "SPADF1 / USDC",
+      "score": 35.6,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 63.2,
+        "liquidity": 30.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 1 : 0 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $1.00 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity unknown \u2014 reserve not yet reported for this pool",
+        "Pool is 0 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: UNKNOWN_LIQUIDITY",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "UNKNOWN_LIQUIDITY",
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-03T03:33:09.053073+00:00",
+      "verdict_at": "2026-12-03T03:33:11.263975+00:00",
+      "pool_created_at": "2026-12-03T03:32:56+00:00",
+      "reserve_in_usd": null,
+      "age_status": "fresh",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T03:33:11.263975+00:00"
+    }
+  ]
+}

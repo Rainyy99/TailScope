@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T03:33:29.728536+00:00",
+  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "fBjS55TMbbRJtjUbXYjG7jvzK6XococsxFyCHfp5USw",
+    "base_token_address": "EwHi4Vaq7WGFLhoHYwC4rfCwzPiKwNi9A5wovLtipump",
+    "name": "ULTRA / SOL",
+    "score": 57.61,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 79.2,
+      "liquidity": 60.04,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 1 : 0 (24h)",
+      "Volume per trader $207 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $1,740 \u2014 any real position moves the price",
+      "Pool is 0 minutes old \u2014 no track record, highest rug window",
+      "RED FLAG: SINGLE_TRADER"
+    ],
+    "red_flags": [
+      "SINGLE_TRADER"
+    ],
+    "data_timestamp": "2026-12-03T03:33:09.053073+00:00",
+    "verdict_at": "2026-12-03T03:33:11.263975+00:00",
+    "pool_created_at": "2026-12-03T03:32:50+00:00",
+    "reserve_in_usd": 1740.34646342158,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}
