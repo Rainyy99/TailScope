@@ -2,36 +2,37 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T03:33:29.728536+00:00",
-  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
     "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
     "name": "STONK / SOL",
-    "score": 94.06,
+    "score": 95.11,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 93.72,
+      "demand_proof": 93.74,
       "liquidity": 100.0,
-      "momentum_sanity": 86.0
+      "momentum_sanity": 91.2
     },
     "bull_reasons": [
-      "14,244 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Buyers lead sellers 11,084 : 10,701 (24h)",
-      "Volume per trader $573 \u2014 inside the organic band",
-      "Liquidity $668,849 \u2014 exits are feasible",
+      "14,793 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 11,528 : 11,113 (24h)",
+      "Volume per trader $600 \u2014 inside the organic band",
+      "Liquidity $592,967 \u2014 exits are feasible",
+      "Price +37.0% in 24h \u2014 positive but not parabolic",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 112.7 days"
+      "Pool has survived 112.8 days"
     ],
     "bear_points": [
       "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T03:33:10.159138+00:00",
-    "verdict_at": "2026-12-03T03:33:11.263975+00:00",
+    "data_timestamp": "2026-12-03T05:51:08.497370+00:00",
+    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
     "pool_created_at": "2026-08-12T10:51:40+00:00",
-    "reserve_in_usd": 668849.2204,
+    "reserve_in_usd": 592966.8981,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

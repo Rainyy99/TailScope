@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "43Zv5vZsDWVxLGTigQycB89jVPh5tHHnfWFAwfVjSvoh",
+    "base_token_address": "6yMfJL6Yytoxgd4SQrtiTwGvCDq7LHHqR7Mkaf1qpump",
+    "name": "P=BQP / SOL",
+    "score": 75.47,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 74.18,
+      "liquidity": 61.27,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "Buyers lead sellers 27 : 20 (24h)",
+      "Volume per trader $135 \u2014 inside the organic band",
+      "Price +38.4% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Only 27 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+      "Liquidity only $2,028 \u2014 any real position moves the price",
+      "Pool is 1 minutes old \u2014 no track record, highest rug window"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-03T05:51:07.814865+00:00",
+    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "pool_created_at": "2026-12-03T05:49:43+00:00",
+    "reserve_in_usd": 2027.7481,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

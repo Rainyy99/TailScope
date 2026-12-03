@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T03:33:29.728536+00:00",
-  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
   "empty": false,
   "pool_address": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
-  "count": 10,
+  "count": 11,
   "history": [
     {
       "pool_address": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
@@ -32,7 +32,7 @@
       "verdict_at": "2026-12-02T17:31:58.631847+00:00",
       "pool_created_at": "2026-11-30T16:08:00+00:00",
       "reserve_in_usd": 27134.8332,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
@@ -64,7 +64,7 @@
       "verdict_at": "2026-12-02T17:32:40.132958+00:00",
       "pool_created_at": "2026-11-30T16:08:00+00:00",
       "reserve_in_usd": 26127.0662,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
@@ -96,7 +96,7 @@
       "verdict_at": "2026-12-02T17:42:06.504306+00:00",
       "pool_created_at": "2026-11-30T16:08:00+00:00",
       "reserve_in_usd": 25233.9195,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
@@ -128,7 +128,7 @@
       "verdict_at": "2026-12-02T17:47:23.230062+00:00",
       "pool_created_at": "2026-11-30T16:08:00+00:00",
       "reserve_in_usd": 23886.7656,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
@@ -160,7 +160,7 @@
       "verdict_at": "2026-12-02T17:49:38.541195+00:00",
       "pool_created_at": "2026-11-30T16:08:00+00:00",
       "reserve_in_usd": 24557.9152,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
@@ -315,10 +315,41 @@
       "verdict_at": "2026-12-03T03:33:11.263975+00:00",
       "pool_created_at": "2026-11-30T16:08:00+00:00",
       "reserve_in_usd": 21924.5228,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T03:33:11.263975+00:00"
+    },
+    {
+      "pool_address": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "base_token_address": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+      "name": "DELIA / SOL",
+      "score": 79.91,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.74,
+        "liquidity": 80.15,
+        "momentum_sanity": 50.0
+      },
+      "bull_reasons": [
+        "1,360 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,071 : 1,030 (24h)",
+        "Volume per trader $221 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.6 days"
+      ],
+      "bear_points": [
+        "Price -52% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T05:42:43.015181+00:00",
+      "verdict_at": "2026-12-03T05:42:45.119491+00:00",
+      "pool_created_at": "2026-11-30T16:08:00+00:00",
+      "reserve_in_usd": 21201.5265,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
     }
   ]
 }

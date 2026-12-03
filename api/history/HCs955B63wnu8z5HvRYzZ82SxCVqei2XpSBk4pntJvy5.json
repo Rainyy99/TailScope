@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T03:33:29.728536+00:00",
-  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
   "empty": false,
   "pool_address": "HCs955B63wnu8z5HvRYzZ82SxCVqei2XpSBk4pntJvy5",
-  "count": 1,
+  "count": 2,
   "history": [
     {
       "pool_address": "HCs955B63wnu8z5HvRYzZ82SxCVqei2XpSBk4pntJvy5",
@@ -38,6 +38,36 @@
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T23:33:06.435326+00:00"
+    },
+    {
+      "pool_address": "HCs955B63wnu8z5HvRYzZ82SxCVqei2XpSBk4pntJvy5",
+      "base_token_address": "GCCmxZZuJrnHahemJ1v22aQEZRZfJxR6V5be6VxSpump",
+      "name": "SOLANA / SOL",
+      "score": 69.24,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 88.09,
+        "liquidity": 70.65,
+        "momentum_sanity": 20.0
+      },
+      "bull_reasons": [
+        "2,715 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,467 : 2,305 (24h)",
+        "Volume per trader $246 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price -65% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T05:42:43.015181+00:00",
+      "verdict_at": "2026-12-03T05:42:45.119491+00:00",
+      "pool_created_at": "2026-12-02T23:31:54+00:00",
+      "reserve_in_usd": 6507.9378,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
     }
   ]
 }

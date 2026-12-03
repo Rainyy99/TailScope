@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "B1spmU4urbnvagwMELSrun63bc7L88erBrzPMQwrgjLe",
+    "base_token_address": "EWMHgVcWM42pvUX9r9UpPjTYYoCTPfHVsu4wwDEAnYAc",
+    "name": "PQANSEM / SOL",
+    "score": 49.0,
+    "label": "WEAK",
+    "sub_scores": {
+      "demand_proof": 79.13,
+      "liquidity": 60.12,
+      "momentum_sanity": 32.0
+    },
+    "bull_reasons": [
+      "114 unique traders in 24h",
+      "Buyers lead sellers 111 : 103 (24h)",
+      "Volume per trader $92 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Liquidity only $1,758 \u2014 any real position moves the price",
+      "Pool is 10 minutes old \u2014 no track record, highest rug window",
+      "RED FLAG: THIN_LIQUIDITY_CHURN"
+    ],
+    "red_flags": [
+      "THIN_LIQUIDITY_CHURN"
+    ],
+    "data_timestamp": "2026-12-03T05:51:09.525145+00:00",
+    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "pool_created_at": "2026-12-03T05:41:01+00:00",
+    "reserve_in_usd": 1758.3699,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

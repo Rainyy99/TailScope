@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T03:33:29.728536+00:00",
-  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
   "empty": false,
   "pool_address": "6QVFTGkMGUyGouz79cJFgHDKQYERDDP2jMs6NF1UfTSV",
-  "count": 1,
+  "count": 2,
   "history": [
     {
       "pool_address": "6QVFTGkMGUyGouz79cJFgHDKQYERDDP2jMs6NF1UfTSV",
@@ -38,6 +38,39 @@
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T19:03:51.274566+00:00"
+    },
+    {
+      "pool_address": "6QVFTGkMGUyGouz79cJFgHDKQYERDDP2jMs6NF1UfTSV",
+      "base_token_address": "HDwS1sDKgPrRX8Uo9EFtpJqjtdH74AsWYqQ7K98M4fWu",
+      "name": "NIO / SOL",
+      "score": 45.58,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 86.75,
+        "liquidity": 0.0,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "946 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 946 : 173 (24h)",
+        "Volume per trader $327 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Liquidity only $0 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-03T05:42:43.015181+00:00",
+      "verdict_at": "2026-12-03T05:42:45.119491+00:00",
+      "pool_created_at": "2026-12-02T19:01:13+00:00",
+      "reserve_in_usd": 6.985903809e-05,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
     }
   ]
 }

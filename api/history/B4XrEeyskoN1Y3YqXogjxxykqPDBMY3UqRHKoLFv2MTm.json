@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "empty": false,
+  "pool_address": "B4XrEeyskoN1Y3YqXogjxxykqPDBMY3UqRHKoLFv2MTm",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "B4XrEeyskoN1Y3YqXogjxxykqPDBMY3UqRHKoLFv2MTm",
+      "base_token_address": "Byzp6f2FmrwJWietYaFvJ2vdpbHAwvWPMZjiDWaBpump",
+      "name": "NVIDIA AI / SOL",
+      "score": 64.9,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 81.79,
+        "liquidity": 30.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 11 : 2 (24h)",
+        "Volume per trader $27 \u2014 inside the organic band",
+        "Price +3.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 11 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity unknown \u2014 reserve not yet reported for this pool",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: UNKNOWN_LIQUIDITY"
+      ],
+      "red_flags": [
+        "UNKNOWN_LIQUIDITY"
+      ],
+      "data_timestamp": "2026-12-03T05:42:40.892059+00:00",
+      "verdict_at": "2026-12-03T05:42:45.119491+00:00",
+      "pool_created_at": "2026-12-03T05:41:25+00:00",
+      "reserve_in_usd": null,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
+    }
+  ]
+}

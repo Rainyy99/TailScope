@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T03:33:29.728536+00:00",
-  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
   "empty": false,
   "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-  "count": 13,
+  "count": 16,
   "history": [
     {
       "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
@@ -33,7 +33,7 @@
       "verdict_at": "2026-12-02T17:31:58.631847+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3567706.9403,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T17:31:58.631847+00:00"
@@ -65,7 +65,7 @@
       "verdict_at": "2026-12-02T17:32:40.132958+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3565932.3014,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T17:32:40.132958+00:00"
@@ -97,7 +97,7 @@
       "verdict_at": "2026-12-02T17:42:06.504306+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3571041.0761,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T17:42:06.504306+00:00"
@@ -129,7 +129,7 @@
       "verdict_at": "2026-12-02T17:47:23.230062+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3571629.0345,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T17:47:23.230062+00:00"
@@ -161,7 +161,7 @@
       "verdict_at": "2026-12-02T17:49:38.541195+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3580845.2319,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-02T17:49:38.541195+00:00"
@@ -415,10 +415,103 @@
       "verdict_at": "2026-12-03T03:33:11.263975+00:00",
       "pool_created_at": "2025-01-18T06:53:58+00:00",
       "reserve_in_usd": 3537330.7648,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T03:33:11.263975+00:00"
+    },
+    {
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "name": "TRUMP / USDC",
+      "score": 86.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.69,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "544 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,411 \u2014 inside the organic band",
+        "Liquidity $3,560,483 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 683.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 346 : 322 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T05:33:10.571906+00:00",
+      "verdict_at": "2026-12-03T05:33:11.272007+00:00",
+      "pool_created_at": "2025-01-18T06:53:58+00:00",
+      "reserve_in_usd": 3560482.9878,
+      "age_status": "aging",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
+    },
+    {
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "name": "TRUMP / USDC",
+      "score": 86.67,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.65,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "546 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,459 \u2014 inside the organic band",
+        "Liquidity $3,557,605 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 684.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 349 : 323 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T05:42:42.091541+00:00",
+      "verdict_at": "2026-12-03T05:42:45.119491+00:00",
+      "pool_created_at": "2025-01-18T06:53:58+00:00",
+      "reserve_in_usd": 3557605.0401,
+      "age_status": "fresh",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
+    },
+    {
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "name": "TRUMP / USDC",
+      "score": 86.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.71,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "549 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,504 \u2014 inside the organic band",
+        "Liquidity $3,553,063 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 684.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 350 : 325 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T05:51:08.497370+00:00",
+      "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+      "pool_created_at": "2025-01-18T06:53:58+00:00",
+      "reserve_in_usd": 3553063.1608,
+      "age_status": "fresh",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
     }
   ]
 }

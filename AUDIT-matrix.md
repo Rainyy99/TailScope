@@ -218,3 +218,175 @@ Suite: 170 → **186 tests, all green** (incl. the strict matrix,
 findings=0 over the regenerated exports). `node --check` clean;
 smoke 200s on /, assets, API JSONs, README, winner + ex-invalid
 verdict files and both loser history files.
+
+## Round 14 — held-pool coverage + missing-pool fallback (staleness gate)
+
+### Findings (the frozen desk)
+
+The round-12 matrix rendered the desk correctly and the round-13
+gate kept its data sane, but neither asked whether open positions
+were still ALIVE in the data. They were not: at diagnosis (snapshot
+2026-12-03T03:33:11Z) 38 of 57 open positions were stale and 34 were
+frozen exactly at entry (`last_price_at == entry_at`, oldest from
+2 Dec 17:31 UTC). Each cycle scored only the 40 discovery pools, so
+a held pool that rotated out of the feeds got no fresh price and no
+fresh verdict — and every close trigger needs one or the other.
+Before-baseline for the fix run (site/api/agent.json at start,
+after the 12:33 cycle): **60 open / 5 closed, realised −$79.80,
+unrealised −$56.10, equity $9,864.10, cash $3,920.20**.
+
+### Fixes
+
+Pipeline level; scoring formula and the locked agent rules
+untouched. (1) `tailscope/run.py` + `tailscope/fetch.py`: every
+cycle re-fetches every held pool by address (multi-pool endpoint,
+30-address chunks, single-pool fallback per address, total failure
+= FetchError outage) and scores it into the same snapshot; held
+verdicts join the wire under the existing selection. (2)
+`tailscope/agent.py`: a persistent per-pool `missing_cycles`
+streak; at 3 consecutive unscored cycles the position closes via
+the existing verdict_decay path as INSUFFICIENT_DATA at its last
+known price. Full narrative: AUDIT-design2.md "Fix round 14".
+
+### First run under the new rules (2026-12-03 05:42 UTC)
+
+Coverage: **60 held, 60 fetched, 45 beyond discovery, 0 not
+returned**; snapshot 20261203T054245Z scored 85 pools; export
+carries 83 wire verdicts, 290 history files, 27 autopsies.
+
+| | before | after |
+|---|---|---|
+| open / closed | 60 / 5 | 43 / 28 |
+| realised P&L | −$79.80 | +$292,785.93 ⚠ |
+| unrealised P&L | −$56.10 | −$210.93 |
+| equity | $9,864.10 | $302,575.00 ⚠ |
+| cash | $3,920.20 | $298,485.93 ⚠ |
+
+23 closes by real triggers on fresh verdicts — 16 `red_flags`,
+7 `stop_loss`, 0 `verdict_decay`, 0 missing-pool fallback (no pool
+was missing); 37 held positions repriced and still open; 6 new
+opens under the locked rules. Ledger: 99 entries, 15 snapshots
+processed, `missing_cycles` empty, reconciles to the cent.
+
+⚠ The ⚠ numbers carry the MONKEY artifact documented in
+AUDIT-design2.md "Fix round 14": a rugged pool (reserve
+$12,792.58 → $0.0069) closed at its printed dust price for
++$293,018.45 of unrealisable paper P&L. Excluding that single
+print, this run's realised is −$152.72 (desk realised −$232.52,
+equity ≈ $9,556.55). The entry stands — append-only ledger, locked
+rules — and the guard decision is the owner's.
+
+### The permanent gate
+
+`tests/test_staleness.py` asserts over the REAL exports + store:
+(a) every open position's pool is in the latest snapshot's scored
+set; (b) no open position is frozen at entry
+(`last_price_at == entry_at`, or never marked) while its entry
+predates the latest snapshot — a position opened in the latest
+cycle is legitimately at entry. Pre-run it failed on the frozen
+desk (both assertions, first offender Eurchest / SOL, frozen since
+2026-12-02T21:33:16Z); post-run it passes, and the per-cycle audit
+now trips on any recurrence. Fixture coverage for the fallback
+chain and the 3-cycle close lives in `tests/test_held_coverage.py`
+(11 tests). Suite: 186 → **199 tests, all green** (incl. strict
+matrix findings=0 over the new exports); `node --check` clean;
+smoke 200s on /, assets, all API JSONs, README, and a held pool's
+verdict + history files.
+
+## Round 15 — realisability guard (price-use layer + ledger corrections)
+
+### The decision (owner, verbatim intent)
+
+Combine the last-liquid price with $0: in a rug, liquidity slides
+from thin to 0, so the realisable exit slides from the last liquid
+price down to $0 with it. Implemented exactly as specified.
+
+### The guard
+
+One shared point — `tailscope/agent.py: realisable_price()` — sits
+where the agent consumes a pool price for exits and for unrealised
+marking. Nothing else about the desk changed: the locked OPEN/CLOSE
+triggers still fire on prints, at the same priority, for the same
+$100 stake; the scoring formula is untouched. The guard only
+decides what a fired trigger settles at and what an open position
+is marked at:
+
+- `LIQUIDITY_FLOOR_USD = $1,000` (named constant in agent.py and in
+  the exported `rules`).
+- Current reserve >= floor (or reserve unknown — illiquidity
+  unprovable) -> the print is honoured in full, unchanged.
+- Current reserve < floor -> realisable price =
+  `last_liquid_price × (current_reserve / last_liquid_reserve)`,
+  where `last_liquid` is the pool's most recent snapshot (history
+  searched latest-first) with reserve >= floor AND a usable cached
+  price. A liquid verdict without a cached price cannot anchor a
+  settlement and is skipped — the MONKEY pattern (its re-scored
+  20:52 verdict repeated reserve $12,792.58 but its fetch was never
+  cached; the anchor is its entry verdict, price $0.0000500293).
+- No liquid snapshot in the pool's history -> realisable price $0.
+
+Guarded closes record `guard_applied`, `printed_price`,
+`settled_price`, `reserve_usd`, `last_liquid_price`,
+`last_liquid_reserve_usd` on the entry; guarded marks store the
+settled price plus the print in the ledger's price cache, and the
+derived open position shows both. A mark of exactly 0.0 is a real
+mark now (the round-14 missing-pool fallback settles at it too,
+instead of falling back to the entry price).
+
+### Ledger corrections (append-only)
+
+`audit_close_settlements()` runs inside `run_agent` after snapshot
+processing: every pre-guard CLOSE whose pool reserve AT CLOSE TIME
+was below the floor gets a CORRECTION entry adjusting realised
+P&L / cash by (guard-settled P&L − booked P&L), referencing the
+original seq. Originals stand; the derived closed record shows
+`pnl_as_booked_usd` beside the corrected `pnl_usd`, and
+`printed_exit_price` beside the settled `exit_price`. Idempotent —
+a corrected or already-exact close is skipped on later runs.
+
+11 closes had been settled below the floor; 10 needed corrections
+(seq 93's booked −$100.00 already equalled its settlement to the
+cent). The MONKEY settlement, exactly: last liquid $0.0000500293
+(reserve $12,792.58) × ($0.0069 / $12,792.58) = **$2.698e-11**,
+settled P&L **−$100.00**, correction **−$293,118.45** against the
+booked +$293,018.45. The other corrections: MAPLE −$964.09
+(booked +$864.09 at reserve $0.0015), IDOLS −$154.27, NIO −$134.82,
+ishoespeed −$102.41 (reserve exactly $0 -> settled $0), Eurchest
+−$44.51, Datacat −$0.36, S-CLAUDIA −$0.01, and two small credits
+where the dust print was even worse than the slide (LIANG +$0.09,
+GEMINI +$0.02). Total adjustment **−$294,518.81**.
+
+### Before / after
+
+| | pre-guard (round-14 end) | after corrections only | after the re-run cycle |
+|---|---|---|---|
+| open / closed | 43 / 28 | 43 / 28 | 41 / 34 |
+| realised P&L | +$292,785.93 ⚠ | −$1,732.88 | −$1,809.11 |
+| unrealised P&L | −$210.93 | −$210.93 | −$296.30 |
+| equity | $302,575.00 ⚠ | $8,056.19 | $7,894.59 |
+| cash | $298,485.93 ⚠ | $3,967.12 | $4,090.89 |
+
+The re-run cycle (snapshot 20261203T055112Z, 65 wire verdicts,
+310 history files, 31 autopsies) traded on top of the corrected
+desk: 6 closes by real triggers (none needed the guard), 4 opens,
+and one open position (USSDC / SOL) now honestly marked at $0.00
+under the guard. Ledger: 119 entries (99 + 10 trading + 10
+corrections), reconciles to the cent.
+
+### The permanent gate
+
+`tests/test_realisability.py` (10 tests): fixture settlements
+(liquid at print; collapsed to $0; mid-thin proportional slide,
+reserve $250 -> settled $0.005 on a $2.00 last-liquid; no liquid
+history -> $0, incl. ledger reload of a zero-price CLOSE), guarded
+unrealised marking, the anchor-skips-unpriced-verdict case,
+correction reconciliation to the cent + idempotency, and a
+real-data class asserting every close's effective P&L (booked +
+corrections) equals its guard settlement — it failed on the
+pre-correction ledger (first offender Eurchest / SOL) and passes
+now. Suite: 199 -> **209 tests, all green** (incl. strict matrix
+findings=0 and the round-14 staleness gate over the new exports);
+`node --check` clean; smoke 200s on /, assets, all API JSONs,
+README, and the MONKEY history file (its current-verdict file is
+correctly gone — the pool left the wire when its position closed;
+the archived path serves it).

@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
+    "base_token_address": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
+    "name": "ishoespeed / SOL",
+    "score": 78.04,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 95.03,
+      "liquidity": 80.4,
+      "momentum_sanity": 32.0
+    },
+    "bull_reasons": [
+      "5,829 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 5,146 : 4,414 (24h)",
+      "Volume per trader $195 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Price already +213% in 24h \u2014 late entries chase the top"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-03T05:51:08.497370+00:00",
+    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "pool_created_at": "2026-12-02T16:46:53+00:00",
+    "reserve_in_usd": 21864.4217,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

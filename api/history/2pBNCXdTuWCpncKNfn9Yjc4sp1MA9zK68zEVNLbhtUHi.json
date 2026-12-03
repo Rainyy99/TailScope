@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T03:33:29.728536+00:00",
-  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
   "empty": false,
   "pool_address": "2pBNCXdTuWCpncKNfn9Yjc4sp1MA9zK68zEVNLbhtUHi",
-  "count": 2,
+  "count": 3,
   "history": [
     {
       "pool_address": "2pBNCXdTuWCpncKNfn9Yjc4sp1MA9zK68zEVNLbhtUHi",
@@ -70,6 +70,39 @@
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-02T20:52:30.237609+00:00"
+    },
+    {
+      "pool_address": "2pBNCXdTuWCpncKNfn9Yjc4sp1MA9zK68zEVNLbhtUHi",
+      "base_token_address": "3cZgQemzN8QqXQ3SeRmfiFgXTcdCbvfNV4US5gADtQ1W",
+      "name": "AIWRLDOS / SOL",
+      "score": 47.08,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 62.26,
+        "liquidity": 59.15,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "159 unique traders in 24h",
+        "Buyers lead sellers 152 : 149 (24h)",
+        "Volume per trader $100 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Liquidity only $1,558 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-03T05:42:43.015181+00:00",
+      "verdict_at": "2026-12-03T05:42:45.119491+00:00",
+      "pool_created_at": "2026-12-02T19:32:15+00:00",
+      "reserve_in_usd": 1557.6985,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
     }
   ]
 }

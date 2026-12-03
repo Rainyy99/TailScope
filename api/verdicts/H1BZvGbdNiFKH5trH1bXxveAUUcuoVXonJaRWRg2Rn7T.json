@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "H1BZvGbdNiFKH5trH1bXxveAUUcuoVXonJaRWRg2Rn7T",
+    "base_token_address": "2N77HykHS29mfj8v6f4pVk7H2My7TS64whu71jqbiNWH",
+    "name": "STOQ / SOL",
+    "score": 56.3,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 86.62,
+      "liquidity": 71.96,
+      "momentum_sanity": 32.0
+    },
+    "bull_reasons": [
+      "257 unique traders in 24h",
+      "Buyers lead sellers 252 : 174 (24h)",
+      "Volume per trader $112 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst"
+    ],
+    "bear_points": [
+      "Price already +202% in 24h \u2014 late entries chase the top",
+      "Pool is 10 minutes old \u2014 no track record, highest rug window",
+      "RED FLAG: INFANT_PUMP"
+    ],
+    "red_flags": [
+      "INFANT_PUMP"
+    ],
+    "data_timestamp": "2026-12-03T05:51:09.525145+00:00",
+    "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+    "pool_created_at": "2026-12-03T05:41:03+00:00",
+    "reserve_in_usd": 7657.2442,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

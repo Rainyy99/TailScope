@@ -82,7 +82,11 @@ whose reserve is exactly $0 never enters the wire, and each
 (base, quote) pair appears once — the highest-reserve pool wins (the
 same pair can trade on several DEXes at once). Pools the selection
 drops are not deleted: their full history stays under
-`history/<pool_address>.json`. Token names come from GeckoTerminal;
+`history/<pool_address>.json`. Pools with an open paper position are
+re-fetched by address and re-scored every cycle (see the agent
+section below), so their verdicts join the same snapshot and pass
+through the same selection — the wire shows every market the bureau
+currently stands behind, not only this cycle's discoveries. Token names come from GeckoTerminal;
 when its metadata for a token is a bracketed placeholder (e.g.
 "[invalid]"), the name's base side falls back to the token's symbol
 when the payload carries one, else its truncated mint — never an
@@ -113,8 +117,26 @@ their own wallet. Rules (also embedded in the payload as `rules`):
 - CLOSE when a red flag appears, the verdict decays (WEAK / AVOID /
   INSUFFICIENT_DATA or score < 50), take-profit at +50%, or stop-loss
   at −30% from the entry price.
-- A pool that disappears from the feed stays open at its last known
-  price (`price_stale: true`) — never a fake exit.
+- Every pool with an open position is re-fetched by address and
+  re-scored every cycle, so held positions are marked — and can
+  exit — on fresh verdicts even after they rotate out of the
+  discovery feeds. A pool that cannot be fetched or scored at all
+  for 3 consecutive cycles is closed as INSUFFICIENT_DATA at its
+  last known price; below that threshold it stays open at its last
+  known price (`price_stale: true`) — never a fake exit at an
+  invented price.
+- Realisability guard: a price print is honoured in full only while
+  the pool's reserve is at least $1,000. Below that floor the
+  realisable price — for exits and for open-position marks alike —
+  is the pool's last liquid price scaled by current / last-liquid
+  reserve, sliding to $0 as the pool drains: a rugged pool's dust
+  print is a residual ratio, not an exit anyone could take. Guarded
+  settlements record `guard_applied` with the printed price, the
+  settled price and the reserve figures on the entry itself.
+  Closes booked before the guard existed at below-floor prints are
+  corrected by append-only `CORRECTION` entries (the originals
+  stand), and the affected closed positions show
+  `pnl_as_booked_usd` next to their corrected `pnl_usd`.
 
 The payload carries `summary` (cash, equity, realised/unrealised P&L,
 trades, win rate), `open_positions`, `closed_positions` (entry/exit
@@ -158,7 +180,8 @@ yet.
 ## Data source
 
 CoinGecko / GeckoTerminal public API (Solana `new_pools` + `trending_pools`
-feeds), scored by TailScope's demand-proof doctrine: unique traders,
+feeds, plus a by-address re-fetch of every pool with an open paper
+position each cycle), scored by TailScope's demand-proof doctrine: unique traders,
 volume-per-trader sanity, buyer/seller balance, cross-window consistency,
 liquidity, and explicit wash-trading / sell-pressure red flags.
 """

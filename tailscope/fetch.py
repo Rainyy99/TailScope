@@ -159,3 +159,108 @@ def fetch_all(raw_dir: Optional[Path] = None) -> list:
         for snap in fetch_pools(endpoint, raw_dir=raw_dir):
             seen.setdefault(snap.pool_address, snap)
     return list(seen.values())
+
+
+# ---------------------------------------------------------------------------
+# Held-pool coverage (fix round 14)
+#
+# The discovery feeds rotate: a pool the paper desk holds can vanish
+# from new/trending while remaining perfectly alive on-chain.  Before
+# this fix such a pool was never re-fetched, never re-scored and never
+# repriced — its position froze at the entry price forever, because
+# every close trigger needs either a fresh price or a fresh verdict.
+# The desk therefore re-fetches every pool it holds, by address, on
+# every cycle, through GeckoTerminal's pool-by-address endpoints:
+# the multi-pool endpoint in chunks (one call per 30 addresses),
+# falling back to the single-pool endpoint per address when a chunk
+# request fails.  Pools GeckoTerminal does not return are reported
+# as missing — the agent counts consecutive misses and, at the
+# threshold, closes the position as INSUFFICIENT_DATA (see
+# tailscope.agent).  A cycle in which NOT ONE held pool could be
+# fetched is treated as an outage and raises FetchError: ageing every
+# held position toward a forced close because the API is sick would
+# be a lie in the track record.
+# ---------------------------------------------------------------------------
+
+POOL_PATH = f"/networks/{NETWORK}/pools"
+MULTI_CHUNK = 30           # multi-pool endpoint address cap
+
+
+def _merge_included(payloads: list) -> list:
+    included = []
+    for payload in payloads:
+        extra = payload.get("included")
+        if isinstance(extra, list):
+            included.extend(e for e in extra if isinstance(e, dict))
+    return included
+
+
+def fetch_pools_by_addresses(addresses, raw_dir: Optional[Path] = None,
+                             timeout: float = DEFAULT_TIMEOUT):
+    """Fetch specific pools by address; returns (snapshots, missing).
+
+    ``snapshots`` are PoolSnapshots for the pools GeckoTerminal
+    returned (de-duplicated, restricted to the requested set);
+    ``missing`` lists the requested addresses it did not return, in
+    request order.  Successful responses are cached under the name
+    ``held_pools`` with one shared batch timestamp, so the agent's
+    price index resolves held verdicts exactly like discovery ones.
+    Raises FetchError when addresses were requested but not one pool
+    could be fetched (outage doctrine, above).
+    """
+    unique = list(dict.fromkeys(a for a in addresses if a))
+    if not unique:
+        return [], []
+    fetched_at = datetime.now(timezone.utc)
+    snapshots: list = []
+    for start in range(0, len(unique), MULTI_CHUNK):
+        chunk = unique[start:start + MULTI_CHUNK]
+        url = BASE_URL + POOL_PATH + "/multi/" + ",".join(chunk)
+        try:
+            payload = fetch_json(url, timeout=timeout)
+        except FetchError:
+            payload = None
+        if payload is not None:
+            if raw_dir is not None:
+                cache_raw(payload, "held_pools", Path(raw_dir), fetched_at)
+            snapshots.extend(pools_from_payload(
+                payload, fetched_at, source="geckoterminal:held_pools"))
+            continue
+        # Chunk-level failure: fall back to per-address fetches so one
+        # bad chunk cannot mark thirty healthy pools missing.
+        singles = []
+        for address in chunk:
+            try:
+                singles.append(fetch_json(
+                    BASE_URL + POOL_PATH + "/" + address, timeout=timeout))
+            except FetchError:
+                continue
+        pool_dicts = []
+        for single in singles:
+            data = single.get("data")
+            if isinstance(data, dict):
+                pool_dicts.append(data)
+            elif isinstance(data, list):
+                pool_dicts.extend(p for p in data if isinstance(p, dict))
+        if pool_dicts:
+            wrapped = {"data": pool_dicts}
+            included = _merge_included(singles)
+            if included:
+                wrapped["included"] = included
+            if raw_dir is not None:
+                cache_raw(wrapped, "held_pools", Path(raw_dir), fetched_at)
+            snapshots.extend(pools_from_payload(
+                wrapped, fetched_at, source="geckoterminal:held_pools"))
+    requested = set(unique)
+    seen = set()
+    kept = []
+    for snap in snapshots:
+        if snap.pool_address in requested and snap.pool_address not in seen:
+            seen.add(snap.pool_address)
+            kept.append(snap)
+    missing = [a for a in unique if a not in seen]
+    if not kept:
+        raise FetchError(
+            f"Held-pool fetch returned none of {len(unique)} pool(s); "
+            "treating as an outage, not as missing pools")
+    return kept, missing

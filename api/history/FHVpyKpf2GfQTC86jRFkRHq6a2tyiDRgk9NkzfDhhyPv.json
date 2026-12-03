@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T03:33:29.728536+00:00",
-  "snapshot_at": "2026-12-03T03:33:11.263975+00:00",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
   "empty": false,
   "pool_address": "FHVpyKpf2GfQTC86jRFkRHq6a2tyiDRgk9NkzfDhhyPv",
-  "count": 2,
+  "count": 5,
   "history": [
     {
       "pool_address": "FHVpyKpf2GfQTC86jRFkRHq6a2tyiDRgk9NkzfDhhyPv",
@@ -64,10 +64,114 @@
       "verdict_at": "2026-12-03T03:33:11.263975+00:00",
       "pool_created_at": "2026-12-02T03:05:48+00:00",
       "reserve_in_usd": 5638.113,
-      "age_status": "fresh",
+      "age_status": "stale",
       "quote_token_address": "XsaBXg8dU5cPM6ehmVctMkVqoiRG2ZjMo1cyBJ3AykQ",
       "quote_symbol": "KOx",
       "snapshot_at": "2026-12-03T03:33:11.263975+00:00"
+    },
+    {
+      "pool_address": "FHVpyKpf2GfQTC86jRFkRHq6a2tyiDRgk9NkzfDhhyPv",
+      "base_token_address": "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump",
+      "name": "CAN / KOx",
+      "score": 54.33,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 91.27,
+        "liquidity": 68.31,
+        "momentum_sanity": 16.0
+      },
+      "bull_reasons": [
+        "2,153 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $144 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,834 : 1,523 (24h) \u2014 exit pressure",
+        "Liquidity only $4,868 \u2014 any real position moves the price",
+        "Price -97% in 24h \u2014 demand is not holding the price",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-03T05:33:10.571906+00:00",
+      "verdict_at": "2026-12-03T05:33:11.272007+00:00",
+      "pool_created_at": "2026-12-02T03:05:48+00:00",
+      "reserve_in_usd": 4867.6962,
+      "age_status": "aging",
+      "quote_token_address": "XsaBXg8dU5cPM6ehmVctMkVqoiRG2ZjMo1cyBJ3AykQ",
+      "quote_symbol": "KOx",
+      "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
+    },
+    {
+      "pool_address": "FHVpyKpf2GfQTC86jRFkRHq6a2tyiDRgk9NkzfDhhyPv",
+      "base_token_address": "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump",
+      "name": "CAN / KOx",
+      "score": 54.33,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 91.27,
+        "liquidity": 68.31,
+        "momentum_sanity": 16.0
+      },
+      "bull_reasons": [
+        "2,153 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $144 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,834 : 1,523 (24h) \u2014 exit pressure",
+        "Liquidity only $4,868 \u2014 any real position moves the price",
+        "Price -97% in 24h \u2014 demand is not holding the price",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-03T05:42:42.091541+00:00",
+      "verdict_at": "2026-12-03T05:42:45.119491+00:00",
+      "pool_created_at": "2026-12-02T03:05:48+00:00",
+      "reserve_in_usd": 4867.6962,
+      "age_status": "fresh",
+      "quote_token_address": "XsaBXg8dU5cPM6ehmVctMkVqoiRG2ZjMo1cyBJ3AykQ",
+      "quote_symbol": "KOx",
+      "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
+    },
+    {
+      "pool_address": "FHVpyKpf2GfQTC86jRFkRHq6a2tyiDRgk9NkzfDhhyPv",
+      "base_token_address": "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump",
+      "name": "CAN / KOx",
+      "score": 51.82,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 86.31,
+        "liquidity": 68.21,
+        "momentum_sanity": 16.0
+      },
+      "bull_reasons": [
+        "1,913 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $131 \u2014 inside the organic band",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,661 : 1,290 (24h) \u2014 exit pressure",
+        "Liquidity only $4,805 \u2014 any real position moves the price",
+        "Price -96% in 24h \u2014 demand is not holding the price",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-03T05:51:08.497370+00:00",
+      "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+      "pool_created_at": "2026-12-02T03:05:48+00:00",
+      "reserve_in_usd": 4804.5012,
+      "age_status": "fresh",
+      "quote_token_address": "XsaBXg8dU5cPM6ehmVctMkVqoiRG2ZjMo1cyBJ3AykQ",
+      "quote_symbol": "KOx",
+      "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
     }
   ]
 }

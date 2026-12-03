@@ -7,6 +7,16 @@ Usage:
 Verdicts are appended to data/verdicts/<timestamp>.json — an append-only
 history that later units (track record, autopsy) build on.  With --no-fetch
 the most recent cached raw payloads in data/raw/ are re-scored instead.
+
+Held-pool coverage (fix round 14): the discovery feeds rotate, so a
+pool the paper desk holds can drop out of new/trending while still
+trading.  Every live run therefore ALSO re-fetches every pool with an
+open paper position, by address, outside the discovery quota, and
+scores those snapshots into the same verdict file — a held pool's
+verdict is indistinguishable in kind from a discovery verdict, joins
+the wire under the same selection, and gives the agent the fresh
+price + verdict its close triggers need.  With --no-fetch the newest
+cached held-pool payloads are re-scored the same way.
 """
 
 from __future__ import annotations
@@ -17,6 +27,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import agent as agent_mod
 from . import fetch as fetch_mod
 from .scoring import score_pools
 
@@ -37,6 +48,23 @@ def persist_verdicts(verdicts, verdicts_dir: Path, stamp: datetime) -> Path:
     return path
 
 
+def held_pool_addresses(data_dir: Path) -> list:
+    """Pool addresses with an open paper position (the desk's held set).
+
+    Read from the agent ledger via the agent's own loader/derivation,
+    so the definition of "held" can never drift from the track record.
+    No ledger yet -> no held pools.  A corrupt ledger raises
+    LedgerError: the run refuses rather than silently persisting a
+    discovery-only snapshot the desk would misread as coverage.
+    """
+    ledger_path = data_dir / "agent" / "ledger.json"
+    if not ledger_path.is_file():
+        return []
+    ledger = agent_mod.load_ledger(ledger_path)
+    portfolio = agent_mod.derive_portfolio(ledger)
+    return [p["pool_address"] for p in portfolio["open_positions"]]
+
+
 def load_cached_snapshots(raw_dir: Path):
     """Rebuild snapshots from the newest cached payload per endpoint."""
     snapshots = []
@@ -52,6 +80,21 @@ def load_cached_snapshots(raw_dir: Path):
             if snap.pool_address not in seen:
                 seen.add(snap.pool_address)
                 snapshots.append(snap)
+    # Held-pool caches: one live fetch writes several chunk files
+    # under a single batch stamp; rebuild from the newest stamp group.
+    held_files = sorted(raw_dir.glob("*-held_pools*.json"))
+    if held_files:
+        newest_stamp = max(p.name.split("-", 1)[0] for p in held_files)
+        fetched_at = datetime.now(timezone.utc)
+        for path in held_files:
+            if not path.name.startswith(newest_stamp):
+                continue
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            for snap in fetch_mod.pools_from_payload(
+                    payload, fetched_at, source="cache:held_pools"):
+                if snap.pool_address not in seen:
+                    seen.add(snap.pool_address)
+                    snapshots.append(snap)
     return snapshots
 
 
@@ -80,8 +123,30 @@ def main(argv=None) -> int:
             snapshots = fetch_mod.fetch_all(raw_dir=raw_dir)
         else:
             snapshots = fetch_mod.fetch_pools(args.endpoint, raw_dir=raw_dir)
+        if not args.no_fetch:
+            # Held-pool coverage: re-fetch every pool the desk holds,
+            # by address, in addition to the discovery quota.  A held
+            # pool that is also in the discovery fetch keeps the
+            # discovery snapshot (fetch_all's precedence doctrine).
+            held = held_pool_addresses(data_dir)
+            if held:
+                held_snaps, missing = fetch_mod.fetch_pools_by_addresses(
+                    held, raw_dir=raw_dir)
+                seen = {s.pool_address for s in snapshots}
+                added = 0
+                for snap in held_snaps:
+                    if snap.pool_address not in seen:
+                        seen.add(snap.pool_address)
+                        snapshots.append(snap)
+                        added += 1
+                print(f"Held-pool coverage: {len(held)} held, "
+                      f"{len(held_snaps)} fetched, {added} beyond "
+                      f"discovery, {len(missing)} not returned")
     except fetch_mod.FetchError as exc:
         print(f"FETCH FAILED: {exc}", file=sys.stderr)
+        return 1
+    except agent_mod.LedgerError as exc:
+        print(f"LEDGER ERROR: {exc}", file=sys.stderr)
         return 1
 
     now = datetime.now(timezone.utc)

@@ -28,6 +28,37 @@ Rules (locked here; mirrored in the exported track record + site README):
   open position whose pool disappears from a snapshot (or loses its
   price) stays open, marked at its last known price with price_stale —
   never a fake exit at an invented price.
+- Realisability guard (fix round 15): a price print is honoured in
+  full only while its pool is liquid — reserve >= LIQUIDITY_FLOOR_USD.
+  Below the floor the realisable price is the pool's last liquid
+  price (the most recent snapshot, searching the pool's history
+  latest-first, with reserve >= the floor AND a usable price) scaled
+  by current_reserve / last_liquid_reserve — as a draining pool's
+  liquidity slides from thin to zero, the realisable exit slides
+  from the last liquid price down to $0 with it; a pool with no
+  liquid snapshot in its history settles at $0.  The guard lives at
+  the single price-use layer (``realisable_price``): it adjusts the
+  price a close trigger SETTLES at and the price an open position is
+  MARKED at, and nothing else — the locked open/close triggers,
+  their priority, the stake and the scoring formula are untouched,
+  and every guarded settlement records the print, the settled price
+  and the reserve figures in its ledger entry.  Closes booked before
+  the guard existed at prints from pools already below the floor are
+  corrected by append-only CORRECTION entries (see
+  ``audit_close_settlements``): the original entries stand, the
+  correction adjusts realised P&L and cash by the difference, and
+  the derived closed record shows both the booked and the settled
+  exit.  One exception, riding the
+  existing decay semantics (fix round 14): held pools are re-fetched
+  by address every cycle (see tailscope.run), so a pool ABSENT from a
+  snapshot was genuinely not scored that cycle.  Absences are counted
+  per pool in the ledger (``missing_cycles``); at
+  MISSING_CLOSE_CYCLES consecutive absences the position closes as
+  verdict_decay with label INSUFFICIENT_DATA at its last known price —
+  the price is the real last mark, never invented; the exit is the
+  desk admitting it can no longer see the pool.  A pool that IS
+  scored but has no usable price is not an absence: the streak resets
+  and the position holds stale, exactly as before.
 
 Accounting: the ledger (data/agent/ledger.json) is append-only.  Every
 action is an entry; portfolio state is DERIVED by replaying entries, so
@@ -73,6 +104,13 @@ CLOSE_SCORE_FLOOR = 50.0       # below WATCH = the verdict has rotted
 CLOSE_LABELS = ("WEAK", "AVOID", "INSUFFICIENT_DATA")
 TAKE_PROFIT_PCT = 50.0         # close at +50% from entry price
 STOP_LOSS_PCT = -30.0          # close at -30% from entry price
+MISSING_CLOSE_CYCLES = 3       # consecutive unscored cycles -> the
+                               # INSUFFICIENT_DATA fallback close below
+LIQUIDITY_FLOOR_USD = 1_000.0  # realisability guard (fix round 15):
+                               # a price print is honoured in full only
+                               # while the pool's reserve is at least
+                               # this; below it the realisable price
+                               # slides toward $0 with the reserve
 
 LEDGER_VERSION = 1
 RULES = {
@@ -83,6 +121,23 @@ RULES = {
     "close_verdict_decay": "label WEAK/AVOID/INSUFFICIENT_DATA or score < 50",
     "take_profit_pct": TAKE_PROFIT_PCT,
     "stop_loss_pct": STOP_LOSS_PCT,
+    "held_pool_coverage": "every pool with an open position is fetched "
+                          "by address and re-scored every cycle, in "
+                          "addition to the discovery feeds",
+    "close_missing_pool": "held pool not scored for 3 consecutive "
+                          "cycles closes as INSUFFICIENT_DATA "
+                          "(verdict_decay) at its last known price",
+    "liquidity_floor_usd": LIQUIDITY_FLOOR_USD,
+    "realisability_guard": "an exit or mark price is honoured in full "
+                           "only while the pool's reserve is >= the "
+                           "liquidity floor; below the floor the "
+                           "realisable price is the last liquid price "
+                           "scaled by current / last-liquid reserve, "
+                           "sliding to $0 as the pool drains (no "
+                           "liquid snapshot in history: $0). Pre-guard "
+                           "closes settled below the floor are "
+                           "corrected by append-only CORRECTION "
+                           "entries; original entries stand",
     "custody": "none — paper only; real execution is a user-signed "
                "Jupiter deep-link",
 }
@@ -173,6 +228,85 @@ def price_for(price_index: dict, verdict: dict) -> Optional[float]:
 
 
 # ---------------------------------------------------------------------------
+# Realisability guard (fix round 15): the price-use layer
+# ---------------------------------------------------------------------------
+
+def realisable_price(price_index: dict, history: list, verdict: dict,
+                     printed_price: Optional[float]):
+    """The price a close may settle at / a position may be marked at.
+
+    ``history`` is the pool's verdicts in chronological order up to and
+    including ``verdict`` (its current snapshot).  Returns
+    ``(price, info)``: ``info`` is None when the print is honoured in
+    full (pool liquid — reserve >= LIQUIDITY_FLOOR_USD — or reserve
+    unknown, where illiquidity cannot be proven), else a dict with
+    the guard's workings:
+
+    - ``last_liquid`` = the most recent verdict in ``history``
+      (searched latest-first) whose reserve is >= the floor AND which
+      carries a usable price in the raw cache.  A liquid verdict
+      without a cached price cannot anchor a settlement — the search
+      continues past it (observed live: a re-scored MONKEY verdict
+      repeated the reserve but its fetch was never cached).
+    - current reserve >= floor -> the print itself (info None).
+    - current reserve < floor -> ``last_liquid_price *
+      current_reserve / last_liquid_reserve``: the realisable exit
+      slides from the last liquid price toward $0 exactly as the
+      pool's remaining liquidity does.
+    - no liquid verdict in history -> 0.0: nothing realisable was
+      ever recorded for this pool.
+
+    This is the ONLY place pool prices are adjusted.  Triggers still
+    fire on prints (the locked rules); the guard decides what a
+    fired trigger settles at, and what an open position is marked at.
+    """
+    if printed_price is None:
+        return None, None
+    reserve = _to_float(verdict.get("reserve_in_usd"))
+    if reserve is None or reserve >= LIQUIDITY_FLOOR_USD:
+        return printed_price, None
+    last_liquid_price = None
+    last_liquid_reserve = None
+    for past in reversed(history):
+        past_reserve = _to_float(past.get("reserve_in_usd"))
+        if past_reserve is None or past_reserve < LIQUIDITY_FLOOR_USD:
+            continue
+        past_price = price_for(price_index, past)
+        if past_price is None:
+            continue
+        last_liquid_price = past_price
+        last_liquid_reserve = past_reserve
+        break
+    if last_liquid_price is None:
+        settled = 0.0
+    else:
+        settled = last_liquid_price * (reserve / last_liquid_reserve)
+    info = {
+        "guard_applied": True,
+        "printed_price": printed_price,
+        "settled_price": settled,
+        "reserve_usd": reserve,
+        "last_liquid_price": last_liquid_price,
+        "last_liquid_reserve_usd": last_liquid_reserve,
+        "liquidity_floor_usd": LIQUIDITY_FLOOR_USD,
+    }
+    return settled, info
+
+
+def _mark_price(mark) -> Optional[float]:
+    """A stored last-price mark as a number: finite and >= 0.
+
+    Unlike ``_valid_price`` this accepts exactly 0.0 — under the
+    realisability guard a drained pool's honest mark IS zero, and the
+    fallback close must settle there rather than at the entry price.
+    """
+    price = _to_float((mark or {}).get("price"))
+    if price is None or not math.isfinite(price) or price < 0:
+        return None
+    return price
+
+
+# ---------------------------------------------------------------------------
 # Ledger: append-only actions; portfolio is derived, never stored as truth
 # ---------------------------------------------------------------------------
 
@@ -184,6 +318,7 @@ def fresh_ledger() -> dict:
         "stake_usd": STAKE_USD,
         "processed_snapshots": [],
         "last_prices": {},   # pool -> {"price", "at", "stale"} observation cache
+        "missing_cycles": {},  # pool -> consecutive snapshots not scored
         "entries": [],
     }
 
@@ -207,12 +342,27 @@ def load_ledger(path) -> dict:
                           "processed_snapshots lists")
     for i, entry in enumerate(doc["entries"]):
         if not isinstance(entry, dict) \
-                or entry.get("action") not in ("OPEN", "CLOSE") \
+                or entry.get("action") not in ("OPEN", "CLOSE", "CORRECTION") \
                 or not entry.get("pool_address") \
-                or _valid_price(entry.get("price")) is None \
-                or _to_float(entry.get("stake_usd")) is None \
-                or (entry["action"] == "CLOSE"
-                    and _to_float(entry.get("pnl_usd")) is None):
+                or _to_float(entry.get("stake_usd")) is None:
+            raise LedgerError(f"ledger {path} is malformed: entry {i} "
+                              "fails validation")
+        action = entry["action"]
+        price = _to_float(entry.get("price"))
+        if action == "OPEN":
+            price_ok = _valid_price(entry.get("price")) is not None
+        else:
+            # A CLOSE settles at its realisable price, which under the
+            # guard can be exactly 0.0 (a drained pool); a CORRECTION
+            # carries the settled price it corrects to.  Both must be
+            # finite and >= 0 — never negative, never invented.
+            price_ok = price is not None and math.isfinite(price) \
+                and price >= 0
+        if not price_ok \
+                or (action in ("CLOSE", "CORRECTION")
+                    and _to_float(entry.get("pnl_usd")) is None) \
+                or (action == "CORRECTION"
+                    and entry.get("corrects_seq") is None):
             raise LedgerError(f"ledger {path} is malformed: entry {i} "
                               "fails validation")
     for key, default in fresh_ledger().items():
@@ -240,6 +390,7 @@ def derive_portfolio(ledger: dict) -> dict:
     cash = starting
     open_positions: dict = {}
     closed: list = []
+    closed_by_seq: dict = {}
     realised = 0.0
     for entry in ledger.get("entries", []):
         action = entry.get("action")
@@ -266,7 +417,7 @@ def derive_portfolio(ledger: dict) -> dict:
             pnl = _money(entry["pnl_usd"])
             realised = _money(realised + pnl)
             cash = _money(cash + pos["stake_usd"] + pnl)
-            closed.append({
+            record = {
                 **pos,
                 "exit_price": entry["price"],
                 "exit_at": entry["at"],
@@ -275,7 +426,37 @@ def derive_portfolio(ledger: dict) -> dict:
                 "exit_reason": entry.get("reason"),
                 "return_pct": entry.get("return_pct"),
                 "pnl_usd": pnl,
-            })
+            }
+            if entry.get("guard_applied"):
+                # Settled under the realisability guard at close time:
+                # the entry itself carries the print and the workings.
+                record["guard_applied"] = True
+                record["printed_exit_price"] = entry.get("printed_price")
+                record["settled_exit_price"] = entry.get("settled_price")
+            closed.append(record)
+            if entry.get("seq") is not None:
+                closed_by_seq[entry["seq"]] = record
+        elif action == "CORRECTION":
+            # Append-only compensation for a pre-guard close (fix
+            # round 15): the original CLOSE stands; this entry moves
+            # realised P&L and cash by the difference between what
+            # was booked at the print and what the guard settles, and
+            # annotates the derived closed record so the public track
+            # record shows both numbers.
+            delta = _money(entry["pnl_usd"])
+            realised = _money(realised + delta)
+            cash = _money(cash + delta)
+            record = closed_by_seq.get(entry.get("corrects_seq"))
+            if record is not None and not record.get("guard_applied"):
+                record["pnl_as_booked_usd"] = record["pnl_usd"]
+                record["pnl_usd"] = _money(record["pnl_usd"] + delta)
+                record["printed_exit_price"] = record["exit_price"]
+                record["exit_price"] = entry["price"]
+                record["settled_exit_price"] = entry["price"]
+                record["booked_return_pct"] = record["return_pct"]
+                record["return_pct"] = entry.get("settled_return_pct")
+                record["guard_applied"] = True
+                record["guard_correction_seq"] = entry.get("seq")
         else:
             raise LedgerError(f"unknown ledger action {action!r}")
 
@@ -286,12 +467,19 @@ def derive_portfolio(ledger: dict) -> dict:
     for address in sorted(open_positions):
         pos = dict(open_positions[address])
         mark = last_prices.get(address) or {}
-        last_price = _valid_price(mark.get("price"))
+        # Marks are stored guard-settled (fix round 15): a mark of
+        # exactly 0.0 is a real mark — the pool drained — not a
+        # missing price, so accept any finite mark >= 0 here.
+        last_price = _mark_price(mark)
         if last_price is None:
             last_price = pos["entry_price"]  # never marked since entry
         pos["last_price"] = last_price
         pos["last_price_at"] = mark.get("at")
         pos["price_stale"] = bool(mark.get("stale", False))
+        if mark.get("printed_price") is not None:
+            pos["printed_price"] = mark["printed_price"]
+        if mark.get("guard_applied"):
+            pos["guard_applied"] = True
         pos["unrealised_pnl_usd"] = _money(
             pos["stake_usd"] * (last_price - pos["entry_price"]) / pos["entry_price"])
         unrealised = _money(unrealised + pos["unrealised_pnl_usd"])
@@ -340,7 +528,21 @@ def process_snapshots(store: VerdictStore, price_index: dict,
     open_map = {p["pool_address"]: p for p in portfolio["open_positions"]}
     processed = set(ledger["processed_snapshots"])
     last_prices = ledger.setdefault("last_prices", {})
+    missing = ledger.setdefault("missing_cycles", {})
     new_entries: list = []
+
+    # Per-pool verdict history across ALL snapshots (processed ones
+    # included), for the realisability guard's last-liquid search:
+    # address -> [(snapshot position, verdict), ...] chronological.
+    history_by_pool: dict = {}
+    for position, snap in enumerate(store._snapshots):
+        for verdict in snap["verdicts"]:
+            history_by_pool.setdefault(
+                verdict["pool_address"], []).append((position, verdict))
+
+    def pool_history(address: str, upto: int) -> list:
+        """The pool's verdicts from snapshots 0..upto, chronological."""
+        return [v for j, v in history_by_pool.get(address, []) if j <= upto]
 
     def record(entry: dict) -> None:
         entry = {"seq": len(ledger["entries"]) + len(new_entries) + 1, **entry}
@@ -348,7 +550,7 @@ def process_snapshots(store: VerdictStore, price_index: dict,
 
     # VerdictStore is the canonical reader of the snapshot directory; its
     # snapshot list is chronological and already skips corrupt files.
-    for snapshot in store._snapshots:
+    for snap_position, snapshot in enumerate(store._snapshots):
         snap_id = snapshot["path"].name
         if snap_id in processed:
             continue
@@ -363,16 +565,76 @@ def process_snapshots(store: VerdictStore, price_index: dict,
             pos = open_map[address]
             verdict = view.get(address)
             if verdict is None:
-                # Pool vanished from this snapshot: hold, mark stale.
+                # Pool not scored in this snapshot.  Since fix round
+                # 14 every held pool is re-fetched by address each
+                # cycle, an absence means the pool could not be
+                # fetched/scored at all — count it.  Below the
+                # threshold the position holds, marked stale; at
+                # MISSING_CLOSE_CYCLES consecutive absences it closes
+                # through the existing verdict_decay path, labelled
+                # INSUFFICIENT_DATA, at its last known price.
                 if address in last_prices:
                     last_prices[address]["stale"] = True
+                try:
+                    streak = int(missing.get(address, 0)) + 1
+                except (TypeError, ValueError):
+                    streak = 1
+                missing[address] = streak
+                if streak < MISSING_CLOSE_CYCLES:
+                    continue
+                # The last mark is stored guard-settled (round 15):
+                # _mark_price accepts its honest 0.0 for a drained
+                # pool, where _valid_price would have invented an
+                # exit at the entry price.
+                mark = last_prices.get(address) or {}
+                exit_price = _mark_price(mark)
+                if exit_price is None:
+                    exit_price = pos["entry_price"]
+                return_pct = (exit_price - pos["entry_price"]) \
+                    / pos["entry_price"] * 100.0
+                pnl = _money(pos["stake_usd"]
+                             * (exit_price - pos["entry_price"])
+                             / pos["entry_price"])
+                fallback_entry = {
+                    "action": "CLOSE", "at": at, "snapshot": snap_id,
+                    "pool_address": address,
+                    "base_token_address": pos["base_token_address"],
+                    "name": pos["name"], "price": exit_price,
+                    "stake_usd": pos["stake_usd"], "pnl_usd": pnl,
+                    "return_pct": round(return_pct, 2),
+                    "score": 0.0, "label": "INSUFFICIENT_DATA",
+                    "reason": "verdict_decay",
+                }
+                if mark.get("guard_applied"):
+                    fallback_entry["guard_applied"] = True
+                    fallback_entry["printed_price"] = mark.get("printed_price")
+                    fallback_entry["settled_price"] = exit_price
+                record(fallback_entry)
+                cash = _money(cash + pos["stake_usd"] + pnl)
+                closed_here.add(address)
+                del open_map[address]
+                missing.pop(address, None)
                 continue
+            # Scored this cycle: any absence streak is broken, whether
+            # or not the verdict carries a usable price.
+            missing.pop(address, None)
             price = price_for(price_index, verdict)
             if price is None:
                 if address in last_prices:
                     last_prices[address]["stale"] = True
                 continue
-            last_prices[address] = {"price": price, "at": at, "stale": False}
+            # Realisability guard (round 15): triggers below still
+            # fire on the PRINT — the locked rules — but the position
+            # is marked at, and a fired trigger settles at, the
+            # realisable price: full print while the pool is liquid,
+            # sliding to $0 as its reserve drains below the floor.
+            settled, guard_info = realisable_price(
+                price_index, pool_history(address, snap_position),
+                verdict, price)
+            mark = {"price": settled, "at": at, "stale": False,
+                    "printed_price": price,
+                    "guard_applied": guard_info is not None}
+            last_prices[address] = mark
             score = verdict.get("score")
             label = verdict.get("label")
             flags = verdict.get("red_flags") or []
@@ -389,20 +651,26 @@ def process_snapshots(store: VerdictStore, price_index: dict,
                 reason = "stop_loss"
             if reason is None:
                 continue
-            pnl = _money(pos["stake_usd"] * (price - pos["entry_price"])
+            settled_return_pct = (settled - pos["entry_price"]) \
+                / pos["entry_price"] * 100.0
+            pnl = _money(pos["stake_usd"] * (settled - pos["entry_price"])
                          / pos["entry_price"])
-            record({
+            close_entry = {
                 "action": "CLOSE", "at": at, "snapshot": snap_id,
                 "pool_address": address,
                 "base_token_address": pos["base_token_address"],
-                "name": pos["name"], "price": price,
+                "name": pos["name"], "price": settled,
                 "stake_usd": pos["stake_usd"], "pnl_usd": pnl,
-                "return_pct": round(return_pct, 2),
+                "return_pct": round(settled_return_pct, 2),
                 "score": score, "label": label, "reason": reason,
-            })
+            }
+            if guard_info is not None:
+                close_entry.update(guard_info)
+            record(close_entry)
             cash = _money(cash + pos["stake_usd"] + pnl)
             closed_here.add(address)
             del open_map[address]
+            missing.pop(address, None)
 
         # -- opens: strongest clean verdicts first -----------------------
         candidates = []
@@ -443,6 +711,7 @@ def process_snapshots(store: VerdictStore, price_index: dict,
                 "entry_score": score, "entry_label": verdict.get("label"),
             }
             last_prices[address] = {"price": price, "at": at, "stale": False}
+            missing.pop(address, None)
 
         processed.add(snap_id)
 
@@ -451,11 +720,104 @@ def process_snapshots(store: VerdictStore, price_index: dict,
     return new_entries
 
 
-def run_agent(data_dir) -> dict:
+def audit_close_settlements(store: VerdictStore, price_index: dict,
+                            ledger: dict, now: datetime = None) -> list:
+    """Correct pre-guard closes settled at unrealisable prints.
+
+    Scans every CLOSE in the ledger that was booked WITHOUT the
+    realisability guard (closes booked since round 15 carry
+    ``guard_applied`` when the guard settled them, and liquid closes
+    need nothing).  For each close whose pool reserve AT CLOSE TIME
+    (the verdict in the close's own snapshot) was already below
+    LIQUIDITY_FLOOR_USD, the guard settlement is recomputed from the
+    pool's history and a CORRECTION entry is appended adjusting
+    realised P&L / cash by (guard-settled P&L - booked P&L).  The
+    original entry is never edited.  Idempotent: a close already
+    corrected (a CORRECTION naming its seq) or already equal to its
+    guard settlement to the cent is skipped, so re-running the agent
+    appends nothing.  Returns the new CORRECTION entries.
+    """
+    now = now or datetime.now(timezone.utc)
+    corrected = {e.get("corrects_seq") for e in ledger.get("entries", [])
+                 if e.get("action") == "CORRECTION"}
+    snap_position = {s["path"].name: i
+                     for i, s in enumerate(store._snapshots)}
+    history_by_pool: dict = {}
+    for position, snap in enumerate(store._snapshots):
+        for verdict in snap["verdicts"]:
+            history_by_pool.setdefault(
+                verdict["pool_address"], []).append((position, verdict))
+
+    opens: dict = {}
+    corrections: list = []
+    for entry in ledger.get("entries", []):
+        if entry.get("action") == "OPEN":
+            opens[entry["pool_address"]] = entry
+            continue
+        if entry.get("action") != "CLOSE":
+            continue
+        if entry.get("guard_applied") or entry.get("seq") in corrected:
+            continue
+        position = snap_position.get(entry.get("snapshot"))
+        if position is None:
+            continue  # close snapshot not in the store: cannot verify
+        address = entry["pool_address"]
+        verdict = next((v for v in store._snapshots[position]["verdicts"]
+                        if v["pool_address"] == address), None)
+        if verdict is None:
+            continue
+        reserve = _to_float(verdict.get("reserve_in_usd"))
+        if reserve is None or reserve >= LIQUIDITY_FLOOR_USD:
+            continue  # the print was honoured legitimately
+        open_entry = opens.get(address)
+        if open_entry is None:
+            continue
+        history = [v for j, v in history_by_pool.get(address, [])
+                   if j <= position]
+        settled, info = realisable_price(
+            price_index, history, verdict, entry["price"])
+        entry_price = open_entry["price"]
+        stake = _money(entry["stake_usd"])
+        settled_pnl = _money(stake * (settled - entry_price) / entry_price)
+        delta = _money(settled_pnl - _money(entry["pnl_usd"]))
+        if delta == 0:
+            continue  # booked == settled to the cent; nothing to adjust
+        settled_return_pct = (settled - entry_price) / entry_price * 100.0
+        correction = {
+            "seq": len(ledger["entries"]) + len(corrections) + 1,
+            "action": "CORRECTION", "at": now.isoformat(),
+            "snapshot": entry.get("snapshot"),
+            "pool_address": address,
+            "base_token_address": entry.get("base_token_address"),
+            "name": entry.get("name") or "",
+            "price": settled,
+            "stake_usd": stake, "pnl_usd": delta,
+            "return_pct": round(settled_return_pct, 2),
+            "settled_return_pct": round(settled_return_pct, 2),
+            "score": entry.get("score"), "label": entry.get("label"),
+            "reason": "realisability_guard",
+            "corrects_seq": entry.get("seq"),
+            "booked_pnl_usd": _money(entry["pnl_usd"]),
+            "settled_pnl_usd": settled_pnl,
+            "printed_price": entry["price"],
+            "settled_price": settled,
+            "reserve_usd": reserve,
+            "last_liquid_price": info["last_liquid_price"],
+            "last_liquid_reserve_usd": info["last_liquid_reserve_usd"],
+            "liquidity_floor_usd": LIQUIDITY_FLOOR_USD,
+            "guard_applied": True,
+        }
+        corrections.append(correction)
+    ledger["entries"].extend(corrections)
+    return corrections
+
+
+def run_agent(data_dir, now: datetime = None) -> dict:
     """Load store + prices + ledger, process new snapshots, persist.
 
-    Returns a summary dict (new entries, portfolio).  Raises LedgerError
-    on a corrupt ledger — the caller must surface that, not reset it.
+    Returns a summary dict (new entries, corrections, portfolio).
+    Raises LedgerError on a corrupt ledger — the caller must surface
+    that, not reset it.
     """
     data_dir = Path(data_dir)
     store = VerdictStore(data_dir / "verdicts")
@@ -463,12 +825,15 @@ def run_agent(data_dir) -> dict:
     ledger_path = data_dir / "agent" / "ledger.json"
     ledger = load_ledger(ledger_path)
     new_entries = process_snapshots(store, price_index, ledger)
-    if new_entries or not ledger_path.is_file():
+    corrections = audit_close_settlements(store, price_index, ledger,
+                                          now=now)
+    if new_entries or corrections or not ledger_path.is_file():
         save_ledger(ledger_path, ledger)
     return {
         "ledger_path": str(ledger_path),
         "snapshots_processed_total": len(ledger["processed_snapshots"]),
         "new_entries": new_entries,
+        "corrections": corrections,
         "warnings": list(store.warnings),
         "portfolio": derive_portfolio(ledger),
         "ledger": ledger,
@@ -564,6 +929,12 @@ def main(argv=None) -> int:
         if entry["action"] == "CLOSE":
             line += f", P&L {entry['pnl_usd']:+.2f}"
         print(line + ")")
+    for entry in result.get("corrections", []):
+        print(f"  CORRECTION {entry['name'] or entry['pool_address']}: "
+              f"close #{entry['corrects_seq']} booked P&L "
+              f"{entry['booked_pnl_usd']:+.2f} -> guard-settled "
+              f"{entry['settled_pnl_usd']:+.2f} "
+              f"(adjustment {entry['pnl_usd']:+.2f})")
     print(f"Portfolio: cash ${portfolio['cash_usd']:,.2f} · "
           f"equity ${portfolio['equity_usd']:,.2f} · "
           f"realised P&L ${portfolio['realised_pnl_usd']:+,.2f} · "

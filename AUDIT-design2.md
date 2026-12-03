@@ -997,3 +997,117 @@ all 39 positions resolve. Suite 170 → **186, all green** (strict
 matrix findings=0 over the new exports); `node --check` clean;
 smoke 200s incl. both loser history files, loser verdict files
 correctly 404.
+
+## Fix round 14 — held-pool coverage + missing-pool fallback
+
+Owner-ordered from the main chat. Diagnosis (verified there from the
+live API, snapshot 2026-12-03T03:33:11Z): of 57 open paper positions,
+38 were stale and 34 sat frozen exactly at entry
+(`last_price_at == entry_at`, the oldest from 2 Dec 17:31 UTC), with
+only 2 CLOSEs ever. Root cause: each cycle scored only the 40
+discovery pools; a held pool that rotated out of the feeds received
+no fresh price and no fresh verdict, so NO close trigger could ever
+fire — TP/SL need a price, red-flag/decay closes need a verdict, and
+rotated pools were never re-scored into INSUFFICIENT_DATA either.
+Desk math was clean; this was a coverage/lifecycle gap.
+
+**Fix 1 — held pools are always scored** (`tailscope/fetch.py`,
+`tailscope/run.py`). Every live run now re-fetches every pool with
+an open position, by address, IN ADDITION TO the discovery quota:
+`fetch_pools_by_addresses` uses GeckoTerminal's multi-pool endpoint
+in 30-address chunks, falls back to the single-pool endpoint per
+address when a chunk fails, caches under the name `held_pools` with
+one batch timestamp (so the agent's price index resolves held
+verdicts exactly like discovery ones), and reports the addresses
+GeckoTerminal did not return. A cycle in which NOT ONE held pool
+could be fetched raises FetchError — an outage must not age every
+position toward a forced close. The held set comes from the agent
+ledger itself (`run.held_pool_addresses`, via the agent's own
+loader/derivation); a corrupt ledger fails the run loudly. Held
+snapshots are scored into the SAME verdict file as discovery
+(discovery wins address collisions, per fetch_all precedence).
+`--no-fetch` rebuilds held coverage from the newest cached
+held-pool stamp group.
+
+**Index-semantics decision.** Held verdicts are full citizens of
+the snapshot and of the wire: they pass through the existing
+`_wire_select` (zero-reserve drop + pair dedupe), so the screener
+cannot gain duplicate pairs, the agent reads them from the snapshot
+directly, and a held pool's detail page serves its CURRENT verdict
+instead of the archived fallback. The index is every market the
+bureau currently stands behind, not only this cycle's discoveries;
+the export README states this.
+
+**Fix 2 — missing-pool fallback** (`tailscope/agent.py`). The
+ledger gains a persistent `missing_cycles` counter per pool. A held
+pool ABSENT from a snapshot was — under coverage — genuinely not
+fetched/scored that cycle, so the streak increments; a pool that IS
+scored resets it (a scored-but-priceless verdict is not an absence:
+the position still holds stale, as before). At 3 consecutive
+absences the position closes through the existing verdict_decay
+path — label INSUFFICIENT_DATA, score 0.0 — at its last known price.
+No new close path was invented; the locked OPEN/CLOSE rules, the
+priority order, the $100 stake and the scoring formula are
+untouched.
+
+**First run under the new rules** (2026-12-03 05:42 UTC; full
+record in AUDIT-matrix.md "Round 14"): coverage fetched 60/60 held
+pools (45 beyond discovery, 0 missing); the snapshot scored 85
+pools. Before: 60 open / 5 closed, realised −$79.80, equity
+$9,864.10. After: 43 open / 28 closed, realised +$292,785.93,
+equity $302,575.00 — with one artifact flagged below. 23 positions
+closed by real triggers on fresh verdicts (16 red_flags, 7
+stop_loss), 37 held positions were repriced and remain open, 6 new
+positions opened under the locked rules, 0 closes needed the
+missing-pool fallback, and `missing_cycles` stands empty.
+
+**⚠ Artifact the owner must see.** MONKEY / SOL (FyW3vsud…) closed
+on red_flags at GeckoTerminal's printed price $0.146645 for a
++$293,018.45 paper P&L. The print is genuine — cross-checked on the
+single-pool endpoint — but the pool had RUGGED: reserve
+$12,792.58 → $0.0069, verdict 81.24 STRONG → 25.66 AVOID
+(THIN_LIQUIDITY_CHURN + EXTREME_PRICE_MOVE). $0.146645 is the
+residual ratio of a drained pool, not a realisable exit: nobody
+could sell $100 into a pool holding less than a cent. The close
+followed the locked rules at the snapshot's own price, the ledger
+entry stands (append-only), and the verdict history showing the
+collapse is exported alongside it. Excluding that one print, this
+run's realised is −$152.72 and the desk's honest equity is
+≈ $9,556.55. Whether a future round adds a realisability guard
+(e.g. settling reserve-collapsed closes at the last liquid mark)
+is a rules decision for the owner — it was NOT improvised here.
+
+**Gate.** `tests/test_staleness.py` (see AUDIT-matrix.md) asserts
+over the real exports that no open position is absent from the
+latest snapshot's scored set and none is frozen at entry past its
+opening cycle; `tests/test_held_coverage.py` pins the fetch
+fallback chain and the 3-cycle INSUFFICIENT_DATA close in fixtures.
+Suite 186 → **199, all green** (the staleness gate failed on the
+frozen exports before the run and passes after); `node --check`
+clean; smoke 200s incl. a held pool's verdict + history files.
+
+## Fix round 15 — realisability guard
+
+Owner decision (Musa): combine the last-liquid price with $0 — in
+a rug, liquidity slides from thin to 0, so the realisable exit
+slides from the last liquid price down to $0 with it. The guard
+lives at the agent's single price-use layer
+(`tailscope/agent.py: realisable_price()`): with reserve >= the
+$1,000 floor a print is honoured in full; below the floor, exits
+and open-position marks settle at `last_liquid_price ×
+current_reserve / last_liquid_reserve` (last liquid = most recent
+snapshot with reserve >= floor and a usable cached price), or $0
+when the pool has no liquid snapshot in its history. Locked
+triggers, priority, stake and scoring are untouched — triggers
+still fire on prints; the guard only prices the settlement.
+
+Pre-guard damage is corrected append-only: 11 closes had settled
+below the floor, 10 received CORRECTION entries (total
+−$294,518.81). MONKEY / SOL settles at $2.698e-11 — corrected P&L
+−$100.00 against the booked +$293,018.45 (correction
+−$293,118.45); its closed record now shows `pnl_as_booked_usd`
+and `printed_exit_price` beside the settled figures. Desk after
+corrections + one re-run cycle: 41 open / 34 closed, realised
+−$1,809.11, equity $7,894.59 — the $302,575.00 phantom is gone.
+Full narrative + before/after table: AUDIT-matrix.md "Round 15".
+Gate: `tests/test_realisability.py`; suite 199 -> 209, all green.

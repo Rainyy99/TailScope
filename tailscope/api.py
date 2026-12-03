@@ -177,6 +177,12 @@ class VerdictStore:
         each (base, quote) pair reduced to its highest-reserve pool.
         This selection is the ONLY view of "current" the API serves;
         :meth:`history` still returns every stored verdict.
+
+        Since fix round 14 a snapshot also carries verdicts for pools
+        with open paper positions, re-fetched by address in the same
+        run (see tailscope.run); they pass through this same selection
+        — the wire is every current verdict, not only the discovery
+        feeds'.
         """
         if not self._snapshots:
             return []

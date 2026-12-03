@@ -1,0 +1,107 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-03T05:51:24.555046+00:00",
+  "snapshot_at": "2026-12-03T05:51:12.089495+00:00",
+  "empty": false,
+  "pool_address": "3NGby3bMFieKLnFFK4qe4xLXjFg3oLw4DqRDGTCrERfE",
+  "count": 3,
+  "history": [
+    {
+      "pool_address": "3NGby3bMFieKLnFFK4qe4xLXjFg3oLw4DqRDGTCrERfE",
+      "base_token_address": "FdHJR9pyVMvdC2AUAvQzMVX2egRoSMuRJsxCQ32Gpump",
+      "name": "TESLA SI / SOL",
+      "score": 75.52,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 75.0,
+        "liquidity": 60.06,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 8 : 3 (24h)",
+        "Volume per trader $46 \u2014 inside the organic band",
+        "Price +7.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 8 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,744 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T05:33:09.386453+00:00",
+      "verdict_at": "2026-12-03T05:33:11.272007+00:00",
+      "pool_created_at": "2026-12-03T05:30:18+00:00",
+      "reserve_in_usd": 1744.0931,
+      "age_status": "aging",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
+    },
+    {
+      "pool_address": "3NGby3bMFieKLnFFK4qe4xLXjFg3oLw4DqRDGTCrERfE",
+      "base_token_address": "FdHJR9pyVMvdC2AUAvQzMVX2egRoSMuRJsxCQ32Gpump",
+      "name": "TESLA SI / SOL",
+      "score": 75.11,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 74.5,
+        "liquidity": 59.55,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 9 : 4 (24h)",
+        "Volume per trader $37 \u2014 inside the organic band",
+        "Price +0.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 10 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,637 \u2014 any real position moves the price",
+        "Pool is 12 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T05:42:43.015181+00:00",
+      "verdict_at": "2026-12-03T05:42:45.119491+00:00",
+      "pool_created_at": "2026-12-03T05:30:18+00:00",
+      "reserve_in_usd": 1637.4084,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
+    },
+    {
+      "pool_address": "3NGby3bMFieKLnFFK4qe4xLXjFg3oLw4DqRDGTCrERfE",
+      "base_token_address": "FdHJR9pyVMvdC2AUAvQzMVX2egRoSMuRJsxCQ32Gpump",
+      "name": "TESLA SI / SOL",
+      "score": 63.47,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 68.85,
+        "liquidity": 59.48,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 9 : 6 (24h)",
+        "Volume per trader $39 \u2014 inside the organic band",
+        "Activity present in 5/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 11 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,622 \u2014 any real position moves the price",
+        "Pool is 21 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T05:51:09.525145+00:00",
+      "verdict_at": "2026-12-03T05:51:12.089495+00:00",
+      "pool_created_at": "2026-12-03T05:30:18+00:00",
+      "reserve_in_usd": 1622.4817,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
+    }
+  ]
+}
