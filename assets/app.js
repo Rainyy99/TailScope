@@ -1039,7 +1039,7 @@ function initApp() {
       var pos = stance.position;
       var held = el("div", "slip-held");
       held.appendChild(el("div", null,
-        "HELD BY THE DESK — stake " + fmtMoney(pos.stake_usd) + " paper" +
+        "HELD BY THE DESK — notional " + fmtMoney(pos.stake_usd) + " paper" +
         " · entry " + fmtPrice(pos.entry_price) +
         " · opened " + fmtUtc(pos.entry_at) +
         " on a " + fmtScore(pos.entry_score) + " " +

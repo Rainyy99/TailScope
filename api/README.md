@@ -73,7 +73,7 @@ prices — verdicts proven by outcomes, in the open. It holds no keys and
 signs nothing; real execution is a Jupiter deep-link the user signs in
 their own wallet. Rules (also embedded in the payload as `rules`):
 
-- Start: $10,000 paper balance, fixed $100 paper stake per position.
+- Start: $10,000 paper balance, fixed $100 paper notional per position.
 - OPEN when a verdict is STRONG (score ≥ 70) with zero red flags and a
   known price; at most one open position per pool.
 - CLOSE when a red flag appears, the verdict decays (WEAK / AVOID /
