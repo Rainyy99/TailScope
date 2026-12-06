@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "Bg6txRABjqt1jo776QKWexCTfpFXV128cWPGTVce8vhg",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "Bg6txRABjqt1jo776QKWexCTfpFXV128cWPGTVce8vhg",
+      "base_token_address": "8GtQqrbw7qknvWb2GMrgQaUA45Xd1Dkwjgkafgycpump",
+      "name": "I=nu / DOGE",
+      "score": 78.3,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 78.23,
+        "liquidity": 63.96,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 8 : 2 (24h)",
+        "Volume per trader $133 \u2014 inside the organic band",
+        "Price +28.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 8 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,834 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:09.919025+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-12-05T01:31:07+00:00",
+      "reserve_in_usd": 2833.85343827955,
+      "age_status": "dead",
+      "quote_token_address": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+      "quote_symbol": "DOGE",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    }
+  ]
+}

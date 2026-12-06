@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "5JGnnoguLFFwb6CquSxNjYUD95Gt8sqfs1WqzT6Dc9TB",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "5JGnnoguLFFwb6CquSxNjYUD95Gt8sqfs1WqzT6Dc9TB",
+      "base_token_address": "CrP36WxhcaLLZFcQYauA3msQrWaLssVC1KTbyAG2pump",
+      "name": "BANI / SOL",
+      "score": 74.08,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 71.61,
+        "liquidity": 60.92,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 18 : 14 (24h)",
+        "Volume per trader $30 \u2014 inside the organic band",
+        "Price +26.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 18 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,943 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:13.075947+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-05T19:31:44+00:00",
+      "reserve_in_usd": 1942.8723,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    }
+  ]
+}

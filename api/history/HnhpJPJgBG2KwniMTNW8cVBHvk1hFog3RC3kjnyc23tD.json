@@ -1,0 +1,700 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+  "count": 22,
+  "history": [
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 87.71,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.02,
+        "liquidity": 100.0,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "2,875 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $613 \u2014 inside the organic band",
+        "Liquidity $2,905,963 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,521 : 2,451 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:21.670674+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2905963.3721,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 85.2,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.79,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "2,917 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $609 \u2014 inside the organic band",
+        "Liquidity $2,754,965 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,591 : 2,467 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:01.552214+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2754964.8581,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 85.15,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.71,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "3,909 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $605 \u2014 inside the organic band",
+        "Liquidity $2,770,159 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,552 : 3,359 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2770159.329,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 82.05,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.51,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "3,983 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $637 \u2014 inside the organic band",
+        "Liquidity $2,666,984 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,630 : 3,371 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:11.912451+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2666984.0916,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 86.84,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.56,
+        "liquidity": 100.0,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "4,083 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $612 \u2014 inside the organic band",
+        "Liquidity $2,704,686 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,694 : 3,445 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.060305+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2704686.0317,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 86.9,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.68,
+        "liquidity": 100.0,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "4,111 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $610 \u2014 inside the organic band",
+        "Liquidity $2,749,347 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,698 : 3,486 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:11.977294+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2749346.6623,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 87.78,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.68,
+        "liquidity": 100.0,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "4,089 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $609 \u2014 inside the organic band",
+        "Liquidity $2,762,444 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,675 : 3,464 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:27.914782+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2762444.1503,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 89.57,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.73,
+        "liquidity": 100.0,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "4,089 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $570 \u2014 inside the organic band",
+        "Liquidity $2,731,518 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,662 : 3,468 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:17.174220+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2731518.1681,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 86.9,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.68,
+        "liquidity": 100.0,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "4,108 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $571 \u2014 inside the organic band",
+        "Liquidity $2,736,138 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,682 : 3,472 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:13.455988+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2736138.328,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 86.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.41,
+        "liquidity": 100.0,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "3,496 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $652 \u2014 inside the organic band",
+        "Liquidity $2,581,958 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,124 : 2,875 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:31.077012+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2581957.5987,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 85.03,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.46,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "2,964 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $754 \u2014 inside the organic band",
+        "Liquidity $2,566,387 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,610 : 2,412 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:03.742176+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2566386.6427,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 89.14,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.36,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "2,737 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $813 \u2014 inside the organic band",
+        "Liquidity $2,573,836 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 462.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,398 : 2,196 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:07.960332+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2573835.5845,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 84.64,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.67,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "2,255 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $932 \u2014 inside the organic band",
+        "Liquidity $2,561,446 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,964 : 1,691 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:17.738264+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2561445.9289,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 91.66,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.13,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "2,075 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $944 \u2014 inside the organic band",
+        "Liquidity $2,578,890 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,797 : 1,612 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:02.883342+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2578890.1733,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 84.83,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.26,
+        "liquidity": 100.0,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "856 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,603 \u2014 inside the organic band",
+        "Liquidity $2,579,895 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 621 : 537 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:59.409237+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2579895.3628,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 94.16,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 88.32,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "789 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,394 \u2014 inside the organic band",
+        "Liquidity $2,618,715 \u2014 exits are feasible",
+        "Price +2.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 543 : 537 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:28.238383+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2618714.9384,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 93.87,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.73,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "698 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,479 \u2014 inside the organic band",
+        "Liquidity $2,642,737 \u2014 exits are feasible",
+        "Price +2.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 464 : 461 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.869356+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2642736.5669,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 86.95,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.22,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "547 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,797 \u2014 inside the organic band",
+        "Liquidity $2,637,919 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 345 : 336 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:07.363260+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2637918.536,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 84.11,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.81,
+        "liquidity": 100.0,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "530 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,870 \u2014 inside the organic band",
+        "Liquidity $2,594,017 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 337 : 321 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:05.148840+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2594017.0779,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 82.35,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.3,
+        "liquidity": 100.0,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "518 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 321 : 319 (24h)",
+        "Volume per trader $1,943 \u2014 inside the organic band",
+        "Liquidity $2,593,206 \u2014 exits are feasible",
+        "Pool has survived 463.6 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:08.289587+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2593206.2291,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 89.12,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.03,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "489 unique traders in 24h",
+        "Buyers lead sellers 319 : 289 (24h)",
+        "Volume per trader $1,997 \u2014 inside the organic band",
+        "Liquidity $2,672,500 \u2014 exits are feasible",
+        "Price +1.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.893111+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2672499.6046,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+      "base_token_address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "name": "CARDS / USDC",
+      "score": 94.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 88.68,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "479 unique traders in 24h",
+        "Buyers lead sellers 325 : 251 (24h)",
+        "Volume per trader $1,957 \u2014 inside the organic band",
+        "Liquidity $2,692,789 \u2014 exits are feasible",
+        "Price +8.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 463.8 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2025-08-29T18:54:46+00:00",
+      "reserve_in_usd": 2692788.8538,
+      "age_status": "fresh",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

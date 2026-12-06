@@ -1,0 +1,200 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+  "count": 6,
+  "history": [
+    {
+      "pool_address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+      "base_token_address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "name": "OPCAT / WBTC",
+      "score": 81.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.89,
+        "liquidity": 88.56,
+        "momentum_sanity": 33.6
+      },
+      "bull_reasons": [
+        "3,191 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,850 : 2,261 (24h)",
+        "Volume per trader $405 \u2014 inside the organic band",
+        "Liquidity $60,349 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.7 days"
+      ],
+      "bear_points": [
+        "Price already +919% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:30.250852+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-12-03T21:46:48+00:00",
+      "reserve_in_usd": 60349.1739,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+      "base_token_address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "name": "OPCAT / WBTC",
+      "score": 83.02,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.63,
+        "liquidity": 82.43,
+        "momentum_sanity": 52.4
+      },
+      "bull_reasons": [
+        "3,235 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,841 : 2,308 (24h)",
+        "Volume per trader $419 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.8 days"
+      ],
+      "bear_points": [
+        "Price already +246% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-03T21:46:48+00:00",
+      "reserve_in_usd": 28145.1444,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+      "base_token_address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "name": "OPCAT / WBTC",
+      "score": 84.26,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.37,
+        "liquidity": 87.24,
+        "momentum_sanity": 52.0
+      },
+      "bull_reasons": [
+        "3,090 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,682 : 2,232 (24h)",
+        "Volume per trader $416 \u2014 inside the organic band",
+        "Liquidity $51,203 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-03T21:46:48+00:00",
+      "reserve_in_usd": 51203.3146,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+      "base_token_address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "name": "OPCAT / WBTC",
+      "score": 81.17,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.73,
+        "liquidity": 82.28,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "2,771 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,296 : 2,025 (24h)",
+        "Volume per trader $381 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.0 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:02.883342+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-12-03T21:46:48+00:00",
+      "reserve_in_usd": 27641.4035,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+      "base_token_address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "name": "OPCAT / WBTC",
+      "score": 78.76,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.05,
+        "liquidity": 81.26,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "2,020 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,564 : 1,466 (24h)",
+        "Volume per trader $343 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:59.409237+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-12-03T21:46:48+00:00",
+      "reserve_in_usd": 24331.6683,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+      "base_token_address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "name": "OPCAT / WBTC",
+      "score": 81.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.68,
+        "liquidity": 85.66,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "1,817 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,428 : 1,323 (24h)",
+        "Volume per trader $343 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:28.238383+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-03T21:46:48+00:00",
+      "reserve_in_usd": 42063.2275,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    }
+  ]
+}

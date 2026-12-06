@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "9KtdBjD2YLN2z1a4kznvfZEkCVXSyiewSRYepQwjtHXF",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "9KtdBjD2YLN2z1a4kznvfZEkCVXSyiewSRYepQwjtHXF",
+      "base_token_address": "4DX92u4fPjLBkMoqPF7oBaSPBNhW9X4TUeKAxTmDu7dx",
+      "name": "BIKINSEM / WBTC",
+      "score": 38.14,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 56.98,
+        "liquidity": 61.51,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $112 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,091 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-05T17:33:05.956232+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-05T17:30:14+00:00",
+      "reserve_in_usd": 2090.6476,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    }
+  ]
+}

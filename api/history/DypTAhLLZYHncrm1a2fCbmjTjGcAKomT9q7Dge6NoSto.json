@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "DypTAhLLZYHncrm1a2fCbmjTjGcAKomT9q7Dge6NoSto",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "DypTAhLLZYHncrm1a2fCbmjTjGcAKomT9q7Dge6NoSto",
+      "base_token_address": "FpJ3K9tvMXDQ9Bigm5FuT3xd9vTwx3V4DchPXS1a1BJQ",
+      "name": "TURB / SOL",
+      "score": 32.17,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 72.28,
+        "liquidity": 36.78,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 22 : 18 (24h)",
+        "Volume per trader $92 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 23 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $96 \u2014 any real position moves the price",
+        "Price -99% in 24h \u2014 demand is not holding the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-05T15:33:01.565301+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-12-05T15:30:34+00:00",
+      "reserve_in_usd": 95.7408,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "prjB7ktCijKoX2NScig3g39VCgPgq1aPUnuaAPqQJsj",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "prjB7ktCijKoX2NScig3g39VCgPgq1aPUnuaAPqQJsj",
+      "base_token_address": "5JpnBansg6rLeJuo7t6GCctuvkaTbq1XTMqNMZQXpump",
+      "name": "pissy / SOL",
+      "score": 47.89,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 72.3,
+        "liquidity": 67.8,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 8 : 4 (24h)",
+        "Volume per trader $380 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 8 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $4,567 \u2014 any real position moves the price",
+        "Price already +398% in 24h \u2014 late entries chase the top",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-05T01:33:09.919025+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-12-05T01:31:08+00:00",
+      "reserve_in_usd": 4567.4761,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "Byy3T4JVWeJRB2TN6EMYuSnokNdeJWXMZjsVjTb6BynA",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "Byy3T4JVWeJRB2TN6EMYuSnokNdeJWXMZjsVjTb6BynA",
+      "base_token_address": "9CAQmvsrmAwwAFMzteFJScWeTu3GkzKXuPh2RPRkpump",
+      "name": "DOOB / SOL",
+      "score": 27.26,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 65.95,
+        "liquidity": 30.94,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 16 : 8 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 17 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $46 \u2014 any real position moves the price",
+        "Price -100% in 24h \u2014 demand is not holding the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-04T23:33:02.999798+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-12-04T23:30:28+00:00",
+      "reserve_in_usd": 45.8023,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+  "count": 11,
+  "history": [
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 93.01,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.52,
+        "liquidity": 95.02,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "3,308 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $286 \u2014 inside the organic band",
+        "Liquidity $134,613 \u2014 exits are feasible",
+        "Price +19.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,490 : 2,314 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:01.552214+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 134612.6888,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 92.19,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.84,
+        "liquidity": 95.24,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "3,572 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $308 \u2014 inside the organic band",
+        "Liquidity $138,423 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,644 : 2,530 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 138422.7736,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 88.82,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.72,
+        "liquidity": 94.32,
+        "momentum_sanity": 70.8
+      },
+      "bull_reasons": [
+        "3,673 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $321 \u2014 inside the organic band",
+        "Liquidity $123,351 \u2014 exits are feasible",
+        "Price +25.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,756 : 2,607 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:14.283136+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 123350.545,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 90.58,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.71,
+        "liquidity": 94.35,
+        "momentum_sanity": 79.6
+      },
+      "bull_reasons": [
+        "3,674 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $326 \u2014 inside the organic band",
+        "Liquidity $123,885 \u2014 exits are feasible",
+        "Price +28.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,772 : 2,620 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.758311+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 123885.3741,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 88.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.69,
+        "liquidity": 94.22,
+        "momentum_sanity": 70.8
+      },
+      "bull_reasons": [
+        "3,590 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $333 \u2014 inside the organic band",
+        "Liquidity $121,817 \u2014 exits are feasible",
+        "Price +13.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,723 : 2,569 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:13.755820+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 121817.3746,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 90.2,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.6,
+        "liquidity": 94.34,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "3,558 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $332 \u2014 inside the organic band",
+        "Liquidity $123,642 \u2014 exits are feasible",
+        "Price +17.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,714 : 2,541 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:27.914782+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 123641.7298,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 82.1,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.2,
+        "liquidity": 93.8,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "3,614 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $314 \u2014 inside the organic band",
+        "Liquidity $115,642 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,672 : 2,639 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:17.174220+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 115641.81,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 85.98,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.24,
+        "liquidity": 93.87,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "3,581 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $310 \u2014 inside the organic band",
+        "Liquidity $116,763 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,640 : 2,618 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:13.455988+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 116763.0004,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 85.36,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.37,
+        "liquidity": 93.7,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "3,527 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,590 : 2,581 (24h)",
+        "Volume per trader $309 \u2014 inside the organic band",
+        "Liquidity $114,190 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 44.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:31.077012+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 114189.5448,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 85.35,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.37,
+        "liquidity": 93.69,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "3,469 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,555 : 2,546 (24h)",
+        "Volume per trader $303 \u2014 inside the organic band",
+        "Liquidity $114,165 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 45.0 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:03.742176+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 114164.9655,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+      "base_token_address": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "name": "NIO / SOL",
+      "score": 82.07,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.46,
+        "liquidity": 93.28,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "3,279 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,429 : 2,401 (24h)",
+        "Volume per trader $287 \u2014 inside the organic band",
+        "Liquidity $108,467 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 45.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:07.960332+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-10-21T15:58:26+00:00",
+      "reserve_in_usd": 108467.397,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    }
+  ]
+}

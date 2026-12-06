@@ -1,0 +1,336 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+  "count": 11,
+  "history": [
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 85.32,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.02,
+        "liquidity": 77.71,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 4 : 0 (24h)",
+        "Volume per trader $134 \u2014 inside the organic band",
+        "Price +0.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:05.956232+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15650.1602,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.82,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 64.17,
+        "liquidity": 77.38,
+        "momentum_sanity": 77.6
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:17.738264+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15020.9471,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.84,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 64.17,
+        "liquidity": 77.44,
+        "momentum_sanity": 77.6
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:02.883342+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15141.0734,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.82,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 64.17,
+        "liquidity": 77.38,
+        "momentum_sanity": 77.6
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:59.409237+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15025.5294,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.55,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 60.17,
+        "liquidity": 77.56,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:28.238383+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15359.7697,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.63,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 60.17,
+        "liquidity": 77.83,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.869356+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15897.27,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.6,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 60.17,
+        "liquidity": 77.73,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:07.363260+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15688.1762,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.6,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 60.17,
+        "liquidity": 77.72,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:05.148840+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15670.9836,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.61,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 60.17,
+        "liquidity": 77.76,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:08.289587+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 15759.3414,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.67,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 60.17,
+        "liquidity": 77.95,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.893111+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 16125.6571,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+      "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+      "name": "LAURA / SOL",
+      "score": 70.7,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 60.17,
+        "liquidity": 78.05,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 97 : 91 (24h)",
+        "Volume per trader $22 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-12-05T17:30:35+00:00",
+      "reserve_in_usd": 16339.6906,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

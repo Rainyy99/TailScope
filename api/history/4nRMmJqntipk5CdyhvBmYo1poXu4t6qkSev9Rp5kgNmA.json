@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "4nRMmJqntipk5CdyhvBmYo1poXu4t6qkSev9Rp5kgNmA",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "4nRMmJqntipk5CdyhvBmYo1poXu4t6qkSev9Rp5kgNmA",
+      "base_token_address": "6pL3rsi4fkhpgb5JPGaA5ZyL44mLenxvfzWLcdSBjcAL",
+      "name": "Schr\u00f6dinger / QUANTUM",
+      "score": 80.26,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.85,
+        "liquidity": 62.78,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 3 : 0 (24h)",
+        "Volume per trader $140 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,447 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:00.455717+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-12-04T21:30:14+00:00",
+      "reserve_in_usd": 2447.0926,
+      "age_status": "dead",
+      "quote_token_address": "QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
+      "quote_symbol": "QUANTUM",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "7RkeLoykcZ5TzeSfMg5uTgw6598aVgcF6TsK1HYmpyEa",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "7RkeLoykcZ5TzeSfMg5uTgw6598aVgcF6TsK1HYmpyEa",
+      "base_token_address": "CCacKxgKhkSTDCU41QcnTKTbJMzMfi5QGppNN1i3vWcA",
+      "name": "AUREUS / SOL",
+      "score": 58.87,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 81.34,
+        "liquidity": 60.67,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 2 : 0 (24h)",
+        "Volume per trader $186 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,883 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-04T21:33:00.455717+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-12-04T21:30:06+00:00",
+      "reserve_in_usd": 1882.7485,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    }
+  ]
+}

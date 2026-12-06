@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "G8BxoTCsLSYbs8viXPkcmrukyCS5yCb9tZYW1bVSd2Dg",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "G8BxoTCsLSYbs8viXPkcmrukyCS5yCb9tZYW1bVSd2Dg",
+      "base_token_address": "9Uc9kGpUx1orRH3YdoS6zw5RR1kyt5WRP7qQ1QTMpump",
+      "name": "FOMOCAT / SOL",
+      "score": 66.48,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 65.45,
+        "liquidity": 64.52,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $50 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $3,037 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:05.162290+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-12-05T03:31:13+00:00",
+      "reserve_in_usd": 3037.4194,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    }
+  ]
+}

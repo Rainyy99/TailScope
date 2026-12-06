@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "FmRgDVxbpWNkH5fTpPYckk12mcceCrJou67ypPbUNBQD",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "FmRgDVxbpWNkH5fTpPYckk12mcceCrJou67ypPbUNBQD",
+      "base_token_address": "FxpVKHRYVdPd1r9UZMfF6fxTk5XbG2uesCERpuJdpump",
+      "name": "WAGIE / MCDx",
+      "score": 76.58,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 75.14,
+        "liquidity": 63.35,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 4 : 1 (24h)",
+        "Volume per trader $44 \u2014 inside the organic band",
+        "Price +3.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,628 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:05.956232+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-05T17:30:31+00:00",
+      "reserve_in_usd": 2628.2429,
+      "age_status": "dead",
+      "quote_token_address": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
+      "quote_symbol": "MCDx",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    }
+  ]
+}

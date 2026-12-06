@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "9RKTtZk9yjjGiEAYr8oVAbJeDkDWgZVv99P8ncGjWTXF",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "9RKTtZk9yjjGiEAYr8oVAbJeDkDWgZVv99P8ncGjWTXF",
+      "base_token_address": "DK3xbukVKjP4pgaQ7FggKaxumAyxpc8RrnWD9asgEYuU",
+      "name": "CI / BABA",
+      "score": 67.59,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 74.68,
+        "liquidity": 63.51,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 6 : 2 (24h)",
+        "Volume per trader $129 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,678 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:10.447110+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-12-05T05:31:03+00:00",
+      "reserve_in_usd": 2678.3221,
+      "age_status": "dead",
+      "quote_token_address": "BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp",
+      "quote_symbol": "BABA",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    }
+  ]
+}

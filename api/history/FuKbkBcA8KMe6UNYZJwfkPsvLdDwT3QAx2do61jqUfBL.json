@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "FuKbkBcA8KMe6UNYZJwfkPsvLdDwT3QAx2do61jqUfBL",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "FuKbkBcA8KMe6UNYZJwfkPsvLdDwT3QAx2do61jqUfBL",
+      "base_token_address": "37c57byq8yLcL87GkhLdyDcHGBN7JAcHx4ifRJ75x7tq",
+      "name": "peg / SOL",
+      "score": 29.19,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 68.38,
+        "liquidity": 0.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "98 unique traders in 24h",
+        "Buyers lead sellers 80 : 74 (24h)",
+        "Price +16.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Reserve is $0 \u2014 no exit liquidity",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: NO_LIQUIDITY"
+      ],
+      "red_flags": [
+        "NO_LIQUIDITY"
+      ],
+      "data_timestamp": "2026-12-04T23:33:02.999798+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-12-04T23:30:49+00:00",
+      "reserve_in_usd": 0.0,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    }
+  ]
+}

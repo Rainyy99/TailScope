@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "DLc5pMZw7YWjx8zdPxyNabQt2U6YTquxmYGErHTfr2tN",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "DLc5pMZw7YWjx8zdPxyNabQt2U6YTquxmYGErHTfr2tN",
+      "base_token_address": "72L7tGUycQ6gEQWN8K5DVBVqb17g22SWUHdaW1gentei",
+      "name": "ORANGE / WBTC",
+      "score": 59.91,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 60.63,
+        "liquidity": 61.3,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $289 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,036 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:01.565301+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-12-05T15:30:53+00:00",
+      "reserve_in_usd": 2036.1174,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    }
+  ]
+}

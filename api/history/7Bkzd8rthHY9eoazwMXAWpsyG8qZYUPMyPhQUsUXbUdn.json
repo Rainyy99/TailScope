@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "7Bkzd8rthHY9eoazwMXAWpsyG8qZYUPMyPhQUsUXbUdn",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "7Bkzd8rthHY9eoazwMXAWpsyG8qZYUPMyPhQUsUXbUdn",
+      "base_token_address": "7snbRS4R7eYbWvFrthUNCgQsbJ3zxsGhmYnwi92wpump",
+      "name": "teeth / SOL",
+      "score": 29.32,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 40.98,
+        "liquidity": 58.77,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $3.23 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $1,486 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-05T23:32:57.010260+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-12-05T23:31:45+00:00",
+      "reserve_in_usd": 1485.7669,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+  "count": 10,
+  "history": [
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 78.83,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.09,
+        "liquidity": 82.96,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "5,530 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,072 : 4,328 (24h)",
+        "Volume per trader $364 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 30081.6034,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 81.92,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.01,
+        "liquidity": 84.31,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "5,629 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,160 : 4,435 (24h)",
+        "Volume per trader $368 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:11.912451+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 35552.3921,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 85.79,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.92,
+        "liquidity": 83.78,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "5,700 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,226 : 4,531 (24h)",
+        "Volume per trader $369 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.060305+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 33308.0771,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 86.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.81,
+        "liquidity": 84.81,
+        "momentum_sanity": 69.6
+      },
+      "bull_reasons": [
+        "5,762 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,276 : 4,617 (24h)",
+        "Volume per trader $371 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:11.977294+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 37848.0084,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 78.96,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.76,
+        "liquidity": 83.93,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "5,801 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,311 : 4,670 (24h)",
+        "Volume per trader $371 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:26.150413+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 33923.1634,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 84.13,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.72,
+        "liquidity": 84.44,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "5,853 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,361 : 4,733 (24h)",
+        "Volume per trader $371 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:15.652299+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 36155.8927,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 78.72,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.67,
+        "liquidity": 83.27,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "5,955 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,456 : 4,836 (24h)",
+        "Volume per trader $377 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:10.869273+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 31257.2368,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 80.3,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.06,
+        "liquidity": 83.22,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "4,167 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $265 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,320 : 3,239 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:30.250852+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 31049.233,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 80.41,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.31,
+        "liquidity": 83.77,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "3,120 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $239 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,461 : 2,245 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:02.693472+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 33263.3345,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "base_token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "name": "Suzy / SOL",
+      "score": 79.61,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.84,
+        "liquidity": 82.98,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "2,412 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $233 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,904 : 1,664 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:07.960332+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-04T12:30:50+00:00",
+      "reserve_in_usd": 30158.7752,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    }
+  ]
+}

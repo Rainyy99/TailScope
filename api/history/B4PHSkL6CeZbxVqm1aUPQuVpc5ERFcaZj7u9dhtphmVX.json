@@ -1,0 +1,781 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+  "count": 24,
+  "history": [
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 86.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.03,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "321 unique traders in 24h",
+        "Volume per trader $3,755 \u2014 inside the organic band",
+        "Liquidity $1,002,662 \u2014 exits are feasible",
+        "Price +12.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 248 : 213 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:08.783149+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1002661.8192,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 86.8,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.4,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "334 unique traders in 24h",
+        "Volume per trader $3,746 \u2014 inside the organic band",
+        "Liquidity $994,065 \u2014 exits are feasible",
+        "Price +11.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 256 : 223 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:04.520938+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 994065.0239,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 91.24,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.48,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "343 unique traders in 24h",
+        "Volume per trader $3,840 \u2014 inside the organic band",
+        "Liquidity $1,011,350 \u2014 exits are feasible",
+        "Price +20.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 263 : 228 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:21.670674+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1011349.8633,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 91.76,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.52,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "392 unique traders in 24h",
+        "Volume per trader $3,802 \u2014 inside the organic band",
+        "Liquidity $1,011,190 \u2014 exits are feasible",
+        "Price +23.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 292 : 261 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:01.552214+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1011190.0679,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 86.89,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.49,
+        "liquidity": 100.0,
+        "momentum_sanity": 73.2
+      },
+      "bull_reasons": [
+        "454 unique traders in 24h",
+        "Volume per trader $4,044 \u2014 inside the organic band",
+        "Liquidity $909,873 \u2014 exits are feasible",
+        "Price +6.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 332 : 302 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 909872.9194,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 92.48,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.96,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "495 unique traders in 24h",
+        "Volume per trader $4,227 \u2014 inside the organic band",
+        "Liquidity $958,682 \u2014 exits are feasible",
+        "Price +24.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 360 : 328 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:11.912451+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 958682.0592,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 90.11,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.51,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "541 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $4,114 \u2014 inside the organic band",
+        "Liquidity $980,810 \u2014 exits are feasible",
+        "Price +24.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 389 : 357 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.060305+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 980810.4799,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 93.19,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.38,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "611 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $4,103 \u2014 inside the organic band",
+        "Liquidity $1,052,874 \u2014 exits are feasible",
+        "Price +44.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 430 : 403 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:11.977294+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1052874.3307,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 93.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.46,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "611 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,726 \u2014 inside the organic band",
+        "Liquidity $1,045,959 \u2014 exits are feasible",
+        "Price +18.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 430 : 406 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:26.150413+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1045959.4149,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 91.68,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.88,
+        "liquidity": 100.0,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "586 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $3,536 \u2014 inside the organic band",
+        "Liquidity $1,028,974 \u2014 exits are feasible",
+        "Price +14.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 776.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:15.652299+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1028973.9642,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 90.36,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.0,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "558 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,536 \u2014 inside the organic band",
+        "Liquidity $1,046,591 \u2014 exits are feasible",
+        "Price +23.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 384 : 363 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:10.869273+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1046590.9553,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 90.3,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.89,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "556 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,482 \u2014 inside the organic band",
+        "Liquidity $1,012,553 \u2014 exits are feasible",
+        "Price +16.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 384 : 360 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:30.250852+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1012553.2788,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 92.97,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.94,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "573 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,382 \u2014 inside the organic band",
+        "Liquidity $1,024,204 \u2014 exits are feasible",
+        "Price +21.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 394 : 366 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:02.693472+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1024204.0421,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 93.02,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.04,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "585 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,406 \u2014 inside the organic band",
+        "Liquidity $1,053,329 \u2014 exits are feasible",
+        "Price +26.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 400 : 371 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1053328.5954,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 93.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.25,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "697 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,841 \u2014 inside the organic band",
+        "Liquidity $1,038,133 \u2014 exits are feasible",
+        "Price +19.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 503 : 479 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1038133.3191,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 93.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.68,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "671 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,717 \u2014 inside the organic band",
+        "Liquidity $1,063,553 \u2014 exits are feasible",
+        "Price +16.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 494 : 455 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:01.232256+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1063552.8907,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 91.13,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.78,
+        "liquidity": 100.0,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "617 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,408 \u2014 inside the organic band",
+        "Liquidity $1,047,145 \u2014 exits are feasible",
+        "Price +33.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 464 : 410 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:58.427376+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1047145.3362,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 92.84,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.67,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "590 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,122 \u2014 inside the organic band",
+        "Liquidity $1,077,115 \u2014 exits are feasible",
+        "Price +20.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 444 : 397 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:25.263253+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1077114.5626,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 92.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.99,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "575 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,083 \u2014 inside the organic band",
+        "Liquidity $1,131,961 \u2014 exits are feasible",
+        "Price +26.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 443 : 377 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.059523+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1131960.682,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 92.3,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.6,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "526 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,961 \u2014 inside the organic band",
+        "Liquidity $1,104,199 \u2014 exits are feasible",
+        "Price +7.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 406 : 348 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:05.740709+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1104198.8585,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 91.78,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.56,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "494 unique traders in 24h",
+        "Volume per trader $1,801 \u2014 inside the organic band",
+        "Liquidity $1,122,286 \u2014 exits are feasible",
+        "Price +14.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 391 : 314 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:04.262834+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1122285.9248,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 90.16,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.84,
+        "liquidity": 100.0,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "492 unique traders in 24h",
+        "Volume per trader $1,807 \u2014 inside the organic band",
+        "Liquidity $1,126,458 \u2014 exits are feasible",
+        "Price +15.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 777.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 385 : 318 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:07.537277+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1126458.3903,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 91.95,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.9,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "474 unique traders in 24h",
+        "Volume per trader $1,803 \u2014 inside the organic band",
+        "Liquidity $1,136,081 \u2014 exits are feasible",
+        "Price +12.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 778.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 368 : 311 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.160551+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1136081.2223,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "base_token_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "name": "ACT / SOL",
+      "score": 87.51,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.82,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "461 unique traders in 24h",
+        "Volume per trader $1,819 \u2014 inside the organic band",
+        "Liquidity $1,145,673 \u2014 exits are feasible",
+        "Price +19.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 778.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 360 : 306 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2024-10-19T11:36:39+00:00",
+      "reserve_in_usd": 1145672.8996,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

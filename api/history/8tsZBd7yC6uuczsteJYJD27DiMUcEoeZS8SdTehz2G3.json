@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "8tsZBd7yC6uuczsteJYJD27DiMUcEoeZS8SdTehz2G3",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "8tsZBd7yC6uuczsteJYJD27DiMUcEoeZS8SdTehz2G3",
+      "base_token_address": "5D29Vcvi38UtqsSj599hgRd7yhicg1Ng5DNKmMcfpump",
+      "name": "SOLANACULT / SOL",
+      "score": 37.01,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 80.27,
+        "liquidity": 67.6,
+        "momentum_sanity": 8.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 45 : 25 (24h)",
+        "Volume per trader $257 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 49 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $4,454 \u2014 any real position moves the price",
+        "Price already +1,031% in 24h \u2014 late entries chase the top",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "INFANT_PUMP",
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-04T17:33:03.319139+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-12-04T17:32:09+00:00",
+      "reserve_in_usd": 4453.6297,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    }
+  ]
+}

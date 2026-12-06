@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "3hpuiyxLJVL9z9dYtJoHk3iZXHEeSTUQEW5WbQRiGCgN",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "3hpuiyxLJVL9z9dYtJoHk3iZXHEeSTUQEW5WbQRiGCgN",
+      "base_token_address": "7KUD12pmy7ZEMordy3LhFNMaAuVVaU1ZJzKQPNgwpump",
+      "name": "AUREUS / GLDx",
+      "score": 81.75,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.02,
+        "liquidity": 65.79,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 4 : 0 (24h)",
+        "Volume per trader $201 \u2014 inside the organic band",
+        "Price +38.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $3,558 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:00.455717+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-12-04T21:30:13+00:00",
+      "reserve_in_usd": 3557.9294,
+      "age_status": "dead",
+      "quote_token_address": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+      "quote_symbol": "GLDx",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    }
+  ]
+}

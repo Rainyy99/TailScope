@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "Ga7RL36a4U3dnximZy3ZU1Z8g9o7Pqsq7nE5q8HKshzv",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "Ga7RL36a4U3dnximZy3ZU1Z8g9o7Pqsq7nE5q8HKshzv",
+      "base_token_address": "4yGqVop4b5bmsyLS3opWD5c6V5hfSGhDdYq3oQmwDmYC",
+      "name": "DOLLAR / SOL",
+      "score": 91.42,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.85,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 3 : 0 (24h)",
+        "Volume per trader $34 \u2014 inside the organic band",
+        "Liquidity $489,362 \u2014 exits are feasible",
+        "Price +2.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:13.075947+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-05T19:31:49+00:00",
+      "reserve_in_usd": 489362.2447,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "Ga7RL36a4U3dnximZy3ZU1Z8g9o7Pqsq7nE5q8HKshzv",
+      "base_token_address": "4yGqVop4b5bmsyLS3opWD5c6V5hfSGhDdYq3oQmwDmYC",
+      "name": "DOLLAR / SOL",
+      "score": 24.43,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 58.86,
+        "liquidity": 0.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 8 : 4 (24h)",
+        "Volume per trader $120 \u2014 inside the organic band",
+        "Price +17.2% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Reserve is $0 \u2014 no exit liquidity",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped",
+        "RED FLAG: NO_LIQUIDITY"
+      ],
+      "red_flags": [
+        "NO_LIQUIDITY"
+      ],
+      "data_timestamp": "2026-12-05T21:33:02.883342+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-12-05T19:31:49+00:00",
+      "reserve_in_usd": 0.0,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    }
+  ]
+}

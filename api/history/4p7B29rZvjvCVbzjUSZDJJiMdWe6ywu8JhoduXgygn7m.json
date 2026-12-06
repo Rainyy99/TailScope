@@ -1,0 +1,365 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+  "count": 11,
+  "history": [
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 72.7,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 92.47,
+        "momentum_sanity": 24.8
+      },
+      "bull_reasons": [
+        "13,971 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 13,942 : 5,530 (24h)",
+        "Volume per trader $232 \u2014 inside the organic band",
+        "Liquidity $98,077 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +2,633% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 98077.0955,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 71.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 92.31,
+        "momentum_sanity": 20.0
+      },
+      "bull_reasons": [
+        "14,538 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 14,480 : 5,764 (24h)",
+        "Volume per trader $250 \u2014 inside the organic band",
+        "Liquidity $96,175 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +2,512% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 96175.019,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 76.2,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 90.28,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "14,565 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 14,504 : 5,868 (24h)",
+        "Volume per trader $260 \u2014 inside the organic band",
+        "Liquidity $74,652 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +1,447% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T21:33:01.232256+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 74652.3697,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 68.78,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 89.01,
+        "momentum_sanity": 10.4
+      },
+      "bull_reasons": [
+        "14,766 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 14,699 : 6,160 (24h)",
+        "Volume per trader $275 \u2014 inside the organic band",
+        "Liquidity $63,806 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +1,035% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T23:32:58.427376+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 63805.7189,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 81.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 88.1,
+        "momentum_sanity": 24.0
+      },
+      "bull_reasons": [
+        "14,966 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 14,895 : 6,391 (24h)",
+        "Volume per trader $284 \u2014 inside the organic band",
+        "Liquidity $56,930 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +763% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:25.263253+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 56929.6775,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 77.14,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 86.2,
+        "momentum_sanity": 6.4
+      },
+      "bull_reasons": [
+        "14,578 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 14,195 : 6,371 (24h)",
+        "Volume per trader $224 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "Price -79% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.059523+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 44954.0795,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 77.26,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 99.09,
+        "liquidity": 84.93,
+        "momentum_sanity": 11.2
+      },
+      "bull_reasons": [
+        "11,243 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,812 : 6,361 (24h)",
+        "Volume per trader $248 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Price -89% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:05.740709+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 38407.5754,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 78.44,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 98.72,
+        "liquidity": 83.61,
+        "momentum_sanity": 20.0
+      },
+      "bull_reasons": [
+        "10,840 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,351 : 6,310 (24h)",
+        "Volume per trader $237 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "Price -92% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:04.262834+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 32598.9333,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 77.0,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.52,
+        "liquidity": 83.59,
+        "momentum_sanity": 20.8
+      },
+      "bull_reasons": [
+        "8,259 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,720 : 6,337 (24h)",
+        "Volume per trader $273 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.3 days"
+      ],
+      "bear_points": [
+        "Price -93% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:07.537277+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 32499.9308,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 74.31,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.84,
+        "liquidity": 80.02,
+        "momentum_sanity": 14.4
+      },
+      "bull_reasons": [
+        "8,185 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,572 : 6,611 (24h)",
+        "Volume per trader $258 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.4 days"
+      ],
+      "bear_points": [
+        "Price -97% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.160551+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 20871.7344,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+      "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+      "name": "QAURA / SOL",
+      "score": 70.25,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.42,
+        "liquidity": 76.8,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "8,171 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,551 : 6,850 (24h)",
+        "Volume per trader $245 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.5 days"
+      ],
+      "bear_points": [
+        "Price -98% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-12-05T02:40:38+00:00",
+      "reserve_in_usd": 13974.8902,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

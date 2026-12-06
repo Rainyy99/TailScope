@@ -1,0 +1,325 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+  "count": 10,
+  "history": [
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 71.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.73,
+        "liquidity": 83.34,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,644 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,472 : 894 (24h)",
+        "Volume per trader $189 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Price already +1,427% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 31516.4112,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 78.01,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 98.61,
+        "liquidity": 80.74,
+        "momentum_sanity": 22.4
+      },
+      "bull_reasons": [
+        "1,910 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,714 : 1,032 (24h)",
+        "Volume per trader $191 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "Price already +417% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:01.232256+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 22826.4642,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 77.51,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 98.45,
+        "liquidity": 80.95,
+        "momentum_sanity": 20.0
+      },
+      "bull_reasons": [
+        "2,068 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,867 : 1,168 (24h)",
+        "Volume per trader $196 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.3 days"
+      ],
+      "bear_points": [
+        "Price already +799% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:58.427376+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 23413.6317,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 80.3,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 98.21,
+        "liquidity": 81.58,
+        "momentum_sanity": 33.6
+      },
+      "bull_reasons": [
+        "2,170 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,956 : 1,252 (24h)",
+        "Volume per trader $199 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.3 days"
+      ],
+      "bear_points": [
+        "Price already +888% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:25.263253+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 25316.9855,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 82.65,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.95,
+        "liquidity": 82.1,
+        "momentum_sanity": 45.2
+      },
+      "bull_reasons": [
+        "2,230 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,007 : 1,317 (24h)",
+        "Volume per trader $202 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.4 days"
+      ],
+      "bear_points": [
+        "Price already +911% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.059523+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 27014.901,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 83.13,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.63,
+        "liquidity": 83.99,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "2,303 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,074 : 1,402 (24h)",
+        "Volume per trader $209 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.5 days"
+      ],
+      "bear_points": [
+        "Price already +772% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:05.740709+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 34177.9155,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 82.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.69,
+        "liquidity": 82.94,
+        "momentum_sanity": 45.2
+      },
+      "bull_reasons": [
+        "2,360 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,127 : 1,430 (24h)",
+        "Volume per trader $211 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.6 days"
+      ],
+      "bear_points": [
+        "Price already +579% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:04.262834+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 29980.8105,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 84.06,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.43,
+        "liquidity": 82.88,
+        "momentum_sanity": 52.4
+      },
+      "bull_reasons": [
+        "2,378 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,115 : 1,456 (24h)",
+        "Volume per trader $209 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.7 days"
+      ],
+      "bear_points": [
+        "Price already +217% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:07.537277+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 29788.056,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 84.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.21,
+        "liquidity": 82.42,
+        "momentum_sanity": 56.8
+      },
+      "bull_reasons": [
+        "2,344 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,060 : 1,448 (24h)",
+        "Volume per trader $207 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.8 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.160551+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 28105.2216,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "base_token_address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "name": "FEPE / SOL",
+      "score": 81.8,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 96.91,
+        "liquidity": 81.81,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "2,241 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,932 : 1,396 (24h)",
+        "Volume per trader $204 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.8 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-12-04T17:17:35+00:00",
+      "reserve_in_usd": 26059.4752,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

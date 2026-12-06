@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "9JsVmpwjwzue2x3r8joyf6PmjXPd2Y2oQoutNCFy8hzr",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "9JsVmpwjwzue2x3r8joyf6PmjXPd2Y2oQoutNCFy8hzr",
+      "base_token_address": "H9n6m4pfUy4SHLCw7yftfwwasXWcDz38rRQLuqoj3Mue",
+      "name": "Democat / SOL",
+      "score": 89.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.47,
+        "liquidity": 79.62,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "245 unique traders in 24h",
+        "Buyers lead sellers 244 : 18 (24h)",
+        "Price +17.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:05.956232+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-05T17:30:42+00:00",
+      "reserve_in_usd": 19851.3873,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "9JsVmpwjwzue2x3r8joyf6PmjXPd2Y2oQoutNCFy8hzr",
+      "base_token_address": "H9n6m4pfUy4SHLCw7yftfwwasXWcDz38rRQLuqoj3Mue",
+      "name": "Democat / SOL",
+      "score": 81.08,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 99.38,
+        "liquidity": 87.02,
+        "momentum_sanity": 26.4
+      },
+      "bull_reasons": [
+        "2,097 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,096 : 108 (24h)",
+        "Volume per trader $69 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Price already +607% in 24h \u2014 late entries chase the top",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:17.738264+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-05T17:30:42+00:00",
+      "reserve_in_usd": 49798.0053,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    }
+  ]
+}

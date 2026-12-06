@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "6ak4R2ueJaUPb6zhT4eLsNwYiuf2ZofWox88GTrFEUNX",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "6ak4R2ueJaUPb6zhT4eLsNwYiuf2ZofWox88GTrFEUNX",
+      "base_token_address": "9HbVsTtAHezktYNFRC81wBgGrMdHTHJ65mHH3N4Epump",
+      "name": "FUD / MSTRx",
+      "score": 62.16,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 65.23,
+        "liquidity": 61.15,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 5 : 4 (24h)",
+        "Volume per trader $239 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 5 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,998 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:01.565301+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-12-05T15:30:30+00:00",
+      "reserve_in_usd": 1998.3327,
+      "age_status": "dead",
+      "quote_token_address": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+      "quote_symbol": "MSTRx",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    }
+  ]
+}

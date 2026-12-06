@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "DJDguPiVa4F62szTm1VUoNUVpqmxKQU2rzhtxqcStb5V",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "DJDguPiVa4F62szTm1VUoNUVpqmxKQU2rzhtxqcStb5V",
+      "base_token_address": "5bEB2B5qtF68E3597q4RsVSb7XKs7vE5qB3MVG3xpump",
+      "name": "Quantum G / SOL",
+      "score": 38.02,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 68.04,
+        "liquidity": 30.0,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 2 : 1 (24h)",
+        "Volume per trader $31 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity unknown \u2014 reserve not yet reported for this pool",
+        "Price -78% in 24h \u2014 demand is not holding the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: UNKNOWN_LIQUIDITY"
+      ],
+      "red_flags": [
+        "UNKNOWN_LIQUIDITY"
+      ],
+      "data_timestamp": "2026-12-04T19:33:20.408815+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-12-04T19:29:58+00:00",
+      "reserve_in_usd": null,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    }
+  ]
+}

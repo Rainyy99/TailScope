@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "DaMP1RyoTrTNYz9FBY16sWtLsuQYUk4AUrMESBdAnNnd",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "DaMP1RyoTrTNYz9FBY16sWtLsuQYUk4AUrMESBdAnNnd",
+      "base_token_address": "DvAj25DxNCuPwi8Pg2PS61fDKwsc1Mk2WoWBHBWN555",
+      "name": "JSN / SOL",
+      "score": 55.43,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 62.41,
+        "liquidity": 80.74,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "113 unique traders in 24h",
+        "Buyers lead sellers 72 : 71 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Volume per trader only $2.09 \u2014 dust-sized trades, no real size behind demand",
+        "Price -100% in 24h \u2014 demand is not holding the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:07.731073+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-12-05T11:31:00+00:00",
+      "reserve_in_usd": 22820.2526,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    }
+  ]
+}

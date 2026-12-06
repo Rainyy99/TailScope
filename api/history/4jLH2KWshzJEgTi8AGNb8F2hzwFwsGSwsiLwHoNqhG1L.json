@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "4jLH2KWshzJEgTi8AGNb8F2hzwFwsGSwsiLwHoNqhG1L",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "4jLH2KWshzJEgTi8AGNb8F2hzwFwsGSwsiLwHoNqhG1L",
+      "base_token_address": "2ejR85Dfy4Ye7Y6atVDmE8rRoJ63q4krwFotArJYpump",
+      "name": "ElonBTC / SOL",
+      "score": 47.81,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 70.01,
+        "liquidity": 42.69,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 12 : 9 (24h)",
+        "Volume per trader $31 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 12 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $200 \u2014 any real position moves the price",
+        "Price -84% in 24h \u2014 demand is not holding the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:10.447110+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-12-05T05:31:13+00:00",
+      "reserve_in_usd": 200.4415,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    }
+  ]
+}

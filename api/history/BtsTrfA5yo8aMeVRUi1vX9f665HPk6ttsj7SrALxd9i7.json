@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "BtsTrfA5yo8aMeVRUi1vX9f665HPk6ttsj7SrALxd9i7",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "BtsTrfA5yo8aMeVRUi1vX9f665HPk6ttsj7SrALxd9i7",
+      "base_token_address": "HXU9kEBiVZB19RFJLi1zFs8CucWzafYUzv9JrVbnVS1",
+      "name": "ACR / SOL",
+      "score": 87.61,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 80.74,
+        "liquidity": 90.79,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 28 : 11 (24h)",
+        "Volume per trader $869 \u2014 inside the organic band",
+        "Liquidity $79,568 \u2014 exits are feasible",
+        "Price +0.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 28 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:23.408266+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-06T01:32:04+00:00",
+      "reserve_in_usd": 79567.767,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "BtsTrfA5yo8aMeVRUi1vX9f665HPk6ttsj7SrALxd9i7",
+      "base_token_address": "HXU9kEBiVZB19RFJLi1zFs8CucWzafYUzv9JrVbnVS1",
+      "name": "ACR / SOL",
+      "score": 50.52,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 100.0,
+        "liquidity": 0.01,
+        "momentum_sanity": 77.6
+      },
+      "bull_reasons": [
+        "2,010 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,010 : 24 (24h)",
+        "Volume per trader $2,787 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Liquidity only $0 \u2014 any real position moves the price",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-06T03:33:06.869356+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-12-06T01:32:04+00:00",
+      "reserve_in_usd": 0.000762887624,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    }
+  ]
+}

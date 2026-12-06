@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "E7HKS7v3zVcndpd3nZXjCob8Dz4c7xWZhWBLEnN1fRft",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "E7HKS7v3zVcndpd3nZXjCob8Dz4c7xWZhWBLEnN1fRft",
+      "base_token_address": "B3Tth49SCErpoKiytxQQ2MHon73XPhD7YUHtd9vmpump",
+      "name": "Qarkal / QUBT",
+      "score": 77.84,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.65,
+        "liquidity": 67.05,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "67 unique traders in 24h",
+        "Buyers lead sellers 66 : 22 (24h)",
+        "Volume per trader $94 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $4,161 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:05.162290+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-12-05T03:31:26+00:00",
+      "reserve_in_usd": 4160.7336,
+      "age_status": "dead",
+      "quote_token_address": "QUBTAD8C9bMU9LvmMNgKPhrmBGbHvxpu6vfWQtThxxw",
+      "quote_symbol": "QUBT",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    }
+  ]
+}

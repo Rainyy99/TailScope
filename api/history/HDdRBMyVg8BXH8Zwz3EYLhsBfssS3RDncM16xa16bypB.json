@@ -1,0 +1,573 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+  "count": 17,
+  "history": [
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 63.76,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 89.96,
+        "liquidity": 87.41,
+        "momentum_sanity": 12.8
+      },
+      "bull_reasons": [
+        "13,146 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 12,029 : 9,490 (24h)",
+        "Volume per trader $444 \u2014 inside the organic band",
+        "Liquidity $52,268 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +1,899% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T05:33:11.977294+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 52267.8751,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 68.99,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 95.79,
+        "liquidity": 87.66,
+        "momentum_sanity": 24.0
+      },
+      "bull_reasons": [
+        "14,104 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 12,839 : 10,287 (24h)",
+        "Volume per trader $444 \u2014 inside the organic band",
+        "Liquidity $53,928 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +1,981% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T07:33:26.150413+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 53928.2318,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 68.23,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 95.78,
+        "liquidity": 87.81,
+        "momentum_sanity": 20.0
+      },
+      "bull_reasons": [
+        "14,607 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 13,267 : 10,635 (24h)",
+        "Volume per trader $442 \u2014 inside the organic band",
+        "Liquidity $54,959 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +2,019% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T09:33:15.652299+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 54959.3128,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 74.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.7,
+        "liquidity": 90.85,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "15,796 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 14,271 : 11,520 (24h)",
+        "Volume per trader $445 \u2014 inside the organic band",
+        "Liquidity $80,195 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +4,201% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T11:33:10.869273+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 80194.9739,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 74.17,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.62,
+        "liquidity": 90.81,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "16,612 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 14,954 : 12,165 (24h)",
+        "Volume per trader $442 \u2014 inside the organic band",
+        "Liquidity $79,796 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +4,149% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T14:03:30.250852+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 79795.5018,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 71.09,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.55,
+        "liquidity": 89.72,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "16,916 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,199 : 12,446 (24h)",
+        "Volume per trader $442 \u2014 inside the organic band",
+        "Liquidity $69,697 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +3,162% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T15:33:02.693472+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 69697.4352,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 71.7,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.53,
+        "liquidity": 90.72,
+        "momentum_sanity": 33.6
+      },
+      "bull_reasons": [
+        "17,347 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,559 : 12,759 (24h)",
+        "Volume per trader $440 \u2014 inside the organic band",
+        "Liquidity $78,901 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +4,004% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 78901.473,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 71.24,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.48,
+        "liquidity": 89.26,
+        "momentum_sanity": 33.6
+      },
+      "bull_reasons": [
+        "17,713 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,862 : 13,069 (24h)",
+        "Volume per trader $440 \u2014 inside the organic band",
+        "Liquidity $65,806 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +2,718% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 65805.983,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 69.2,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 95.42,
+        "liquidity": 88.42,
+        "momentum_sanity": 24.8
+      },
+      "bull_reasons": [
+        "18,039 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 16,121 : 13,353 (24h)",
+        "Volume per trader $440 \u2014 inside the organic band",
+        "Liquidity $59,296 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +2,170% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T21:33:01.232256+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 59295.622,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 66.98,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 95.33,
+        "liquidity": 87.58,
+        "momentum_sanity": 15.2
+      },
+      "bull_reasons": [
+        "18,391 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 16,395 : 13,696 (24h)",
+        "Volume per trader $439 \u2014 inside the organic band",
+        "Liquidity $53,363 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +1,725% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-05T23:32:58.427376+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 53363.1237,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 79.78,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.71,
+        "liquidity": 88.34,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "15,446 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 12,715 : 11,234 (24h)",
+        "Volume per trader $350 \u2014 inside the organic band",
+        "Liquidity $58,691 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "Price -59% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:25.263253+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 58690.6965,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 84.27,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.37,
+        "liquidity": 88.43,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "10,064 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,854 : 7,152 (24h)",
+        "Volume per trader $272 \u2014 inside the organic band",
+        "Liquidity $59,321 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.059523+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 59321.0456,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 81.1,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.04,
+        "liquidity": 87.46,
+        "momentum_sanity": 39.2
+      },
+      "bull_reasons": [
+        "9,225 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,074 : 6,636 (24h)",
+        "Volume per trader $269 \u2014 inside the organic band",
+        "Liquidity $52,605 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:05.740709+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 52605.3835,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 79.44,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.91,
+        "liquidity": 87.07,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "8,370 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,287 : 5,967 (24h)",
+        "Volume per trader $254 \u2014 inside the organic band",
+        "Liquidity $50,094 \u2014 exits are feasible",
+        "Activity present in 5/6 windows \u2014 not a single burst",
+        "Pool has survived 1.3 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:04.262834+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 50094.2518,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 79.96,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.7,
+        "liquidity": 85.82,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "8,035 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,962 : 5,769 (24h)",
+        "Volume per trader $249 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.4 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:07.537277+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 42903.4611,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 78.33,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.08,
+        "liquidity": 86.25,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "6,937 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $209 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 5,000 : 4,889 (24h) \u2014 exit pressure",
+        "Price -74% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.160551+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 45281.1958,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "base_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "name": "P=NIS / SOL",
+      "score": 76.41,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.79,
+        "liquidity": 86.2,
+        "momentum_sanity": 20.8
+      },
+      "bull_reasons": [
+        "6,093 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $204 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 4,426 : 4,216 (24h) \u2014 exit pressure",
+        "Price -73% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-12-05T00:35:16+00:00",
+      "reserve_in_usd": 44959.349,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

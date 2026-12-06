@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "HFFiRwMMisxiH8nkvPF8DAYMSBohbcN4AJShrscYNva2",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "HFFiRwMMisxiH8nkvPF8DAYMSBohbcN4AJShrscYNva2",
+      "base_token_address": "7aH1egFababSpr2PqR4sQXSKt3PmFyhjn9azAPhDpump",
+      "name": "BFB / SOL",
+      "score": 51.59,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 71.51,
+        "liquidity": 52.77,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 10 : 6 (24h)",
+        "Volume per trader $26 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 10 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $705 \u2014 any real position moves the price",
+        "Price -74% in 24h \u2014 demand is not holding the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:03.319139+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-12-04T17:32:06+00:00",
+      "reserve_in_usd": 704.5331,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    }
+  ]
+}

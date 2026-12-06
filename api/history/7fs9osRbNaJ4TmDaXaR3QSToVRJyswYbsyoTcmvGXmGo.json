@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "7fs9osRbNaJ4TmDaXaR3QSToVRJyswYbsyoTcmvGXmGo",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "7fs9osRbNaJ4TmDaXaR3QSToVRJyswYbsyoTcmvGXmGo",
+      "base_token_address": "p9RsiG3nrkhPxWeidMZXMQFvwAv88FyQT1MT8Tqpump",
+      "name": "BELIEVE / WBTC",
+      "score": 75.73,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 73.16,
+        "liquidity": 63.82,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 7 : 3 (24h)",
+        "Volume per trader $132 \u2014 inside the organic band",
+        "Price +18.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 7 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,786 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:07.731073+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-12-05T11:32:11+00:00",
+      "reserve_in_usd": 2785.6141,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    }
+  ]
+}

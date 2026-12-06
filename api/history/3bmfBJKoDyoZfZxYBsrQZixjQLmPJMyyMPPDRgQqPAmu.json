@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "3bmfBJKoDyoZfZxYBsrQZixjQLmPJMyyMPPDRgQqPAmu",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "3bmfBJKoDyoZfZxYBsrQZixjQLmPJMyyMPPDRgQqPAmu",
+      "base_token_address": "C2TtvkN7m9VV1mNQUJ4HGX1g3ECkWt2kMA8vtD68Ro3W",
+      "name": "Homer\u00b3 / SOL",
+      "score": 61.78,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 75.79,
+        "liquidity": 58.29,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "55 unique traders in 24h",
+        "Buyers lead sellers 46 : 41 (24h)",
+        "Volume per trader $74 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $1,401 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:09.919025+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-12-05T01:30:43+00:00",
+      "reserve_in_usd": 1400.7859,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    }
+  ]
+}

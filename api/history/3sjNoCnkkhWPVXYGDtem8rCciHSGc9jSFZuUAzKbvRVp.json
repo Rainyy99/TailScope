@@ -1,0 +1,392 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+  "count": 12,
+  "history": [
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 87.67,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.14,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "678 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,733 \u2014 inside the organic band",
+        "Liquidity $2,033,986 \u2014 exits are feasible",
+        "Price +20.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 767.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 495 : 360 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:02.693472+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2033986.0121,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 89.8,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.87,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "734 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,720 \u2014 inside the organic band",
+        "Liquidity $2,048,144 \u2014 exits are feasible",
+        "Price +18.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 767.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 525 : 393 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2048143.6491,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 89.88,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.04,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "759 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,723 \u2014 inside the organic band",
+        "Liquidity $2,012,840 \u2014 exits are feasible",
+        "Price +17.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 541 : 405 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2012839.6483,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 89.89,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.05,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "785 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,653 \u2014 inside the organic band",
+        "Liquidity $2,037,312 \u2014 exits are feasible",
+        "Price +21.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 566 : 417 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:01.232256+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2037311.565,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 90.52,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.32,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "884 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,979 \u2014 inside the organic band",
+        "Liquidity $2,012,497 \u2014 exits are feasible",
+        "Price +35.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 641 : 501 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:58.427376+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2012497.4957,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 90.55,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.39,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "900 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,930 \u2014 inside the organic band",
+        "Liquidity $2,047,999 \u2014 exits are feasible",
+        "Price +34.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 659 : 514 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:25.263253+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2047998.6644,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 90.68,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.64,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "900 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,884 \u2014 inside the organic band",
+        "Liquidity $2,067,991 \u2014 exits are feasible",
+        "Price +17.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 658 : 525 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.059523+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2067990.7812,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 90.71,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.71,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "863 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,720 \u2014 inside the organic band",
+        "Liquidity $2,058,004 \u2014 exits are feasible",
+        "Price +0.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 631 : 517 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:05.740709+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2058004.2434,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 84.52,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.64,
+        "liquidity": 100.0,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "834 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,447 \u2014 inside the organic band",
+        "Liquidity $2,047,084 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 605 : 501 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:04.262834+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2047084.1512,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 84.79,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.18,
+        "liquidity": 100.0,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "790 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,336 \u2014 inside the organic band",
+        "Liquidity $2,042,427 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 555 : 495 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:07.537277+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2042427.1812,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 82.45,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.31,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "731 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $2,168 \u2014 inside the organic band",
+        "Liquidity $2,064,536 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 504 : 472 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.160551+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2064535.6738,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+      "base_token_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "name": "ZEREBRO / SOL",
+      "score": 87.56,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.45,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "656 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $1,804 \u2014 inside the organic band",
+        "Liquidity $2,093,701 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 768.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 444 : 443 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2024-10-28T19:08:28+00:00",
+      "reserve_in_usd": 2093700.7785,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

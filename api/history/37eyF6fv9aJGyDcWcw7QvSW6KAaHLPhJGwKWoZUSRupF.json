@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "37eyF6fv9aJGyDcWcw7QvSW6KAaHLPhJGwKWoZUSRupF",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "37eyF6fv9aJGyDcWcw7QvSW6KAaHLPhJGwKWoZUSRupF",
+      "base_token_address": "Cm3XBLUjDEi42Cv3jxwXCg4Tm3u5oDHCvgmrCaCspump",
+      "name": "kingBird / SOL",
+      "score": 35.44,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 56.04,
+        "liquidity": 24.74,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 5 : 4 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 6 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $21 \u2014 any real position moves the price",
+        "Price -98% in 24h \u2014 demand is not holding the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:02.999798+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-12-04T23:30:36+00:00",
+      "reserve_in_usd": 20.6616,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    }
+  ]
+}

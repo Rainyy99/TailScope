@@ -1,0 +1,252 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+  "count": 8,
+  "history": [
+    {
+      "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+      "base_token_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "name": "Blep / SOL",
+      "score": 79.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 88.53,
+        "liquidity": 79.72,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "6,444 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,881 : 5,281 (24h)",
+        "Volume per trader $227 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +314% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:58.427376+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-12-05T16:51:03+00:00",
+      "reserve_in_usd": 20099.4461,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+      "base_token_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "name": "Blep / SOL",
+      "score": 81.89,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.54,
+        "liquidity": 83.14,
+        "momentum_sanity": 48.4
+      },
+      "bull_reasons": [
+        "6,868 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,261 : 5,614 (24h)",
+        "Volume per trader $229 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +810% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:25.263253+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-05T16:51:03+00:00",
+      "reserve_in_usd": 30748.4464,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+      "base_token_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "name": "Blep / SOL",
+      "score": 79.65,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.45,
+        "liquidity": 83.54,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "7,223 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,565 : 5,938 (24h)",
+        "Volume per trader $237 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +837% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.059523+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-12-05T16:51:03+00:00",
+      "reserve_in_usd": 32314.3438,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+      "base_token_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "name": "Blep / SOL",
+      "score": 78.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.39,
+        "liquidity": 83.66,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "7,543 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,824 : 6,205 (24h)",
+        "Volume per trader $240 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +883% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:05.740709+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-12-05T16:51:03+00:00",
+      "reserve_in_usd": 32816.1228,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+      "base_token_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "name": "Blep / SOL",
+      "score": 80.27,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.39,
+        "liquidity": 83.3,
+        "momentum_sanity": 40.4
+      },
+      "bull_reasons": [
+        "7,736 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,985 : 6,352 (24h)",
+        "Volume per trader $240 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +739% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:04.262834+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-05T16:51:03+00:00",
+      "reserve_in_usd": 31383.3521,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+      "base_token_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "name": "Blep / SOL",
+      "score": 76.7,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.38,
+        "liquidity": 81.83,
+        "momentum_sanity": 24.8
+      },
+      "bull_reasons": [
+        "7,879 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,105 : 6,464 (24h)",
+        "Volume per trader $240 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +520% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:07.537277+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-12-05T16:51:03+00:00",
+      "reserve_in_usd": 26131.58,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+      "base_token_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "name": "Blep / SOL",
+      "score": 76.72,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.36,
+        "liquidity": 81.93,
+        "momentum_sanity": 24.8
+      },
+      "bull_reasons": [
+        "7,965 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,178 : 6,546 (24h)",
+        "Volume per trader $240 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +514% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.160551+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-12-05T16:51:03+00:00",
+      "reserve_in_usd": 26459.5973,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+      "base_token_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "name": "Blep / SOL",
+      "score": 78.02,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.32,
+        "liquidity": 81.52,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "8,059 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,255 : 6,640 (24h)",
+        "Volume per trader $240 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +454% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-12-05T16:51:03+00:00",
+      "reserve_in_usd": 25136.7082,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

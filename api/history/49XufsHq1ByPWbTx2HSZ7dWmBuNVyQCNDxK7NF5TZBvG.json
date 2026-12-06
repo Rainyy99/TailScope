@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "49XufsHq1ByPWbTx2HSZ7dWmBuNVyQCNDxK7NF5TZBvG",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "49XufsHq1ByPWbTx2HSZ7dWmBuNVyQCNDxK7NF5TZBvG",
+      "base_token_address": "6M5SzZmFryAS6BdKEx1MPccAfWPAzu7hd6mcpChzbLGx",
+      "name": "QRL / SOL",
+      "score": 68.86,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 71.38,
+        "liquidity": 73.22,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "451 unique traders in 24h",
+        "Buyers lead sellers 443 : 374 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Volume per trader only $2.96 \u2014 dust-sized trades, no real size behind demand",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:01.565301+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-12-05T15:30:39+00:00",
+      "reserve_in_usd": 8963.7718,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    }
+  ]
+}

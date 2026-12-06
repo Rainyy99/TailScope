@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "BmkmsAFmYaksBUZmHMk8t57wM7yNi188VMs45G1tmdqe",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "BmkmsAFmYaksBUZmHMk8t57wM7yNi188VMs45G1tmdqe",
+      "base_token_address": "EMKBvP4xNxZYL7eQDbk2mWLuu6FZGr1tzLVbzToqGQjA",
+      "name": "Privacy / STRK",
+      "score": 58.18,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 91.58,
+        "liquidity": 69.98,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "243 unique traders in 24h",
+        "Buyers lead sellers 242 : 99 (24h)",
+        "Volume per trader $51 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +346% in 24h \u2014 late entries chase the top",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-06T01:33:23.408266+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-06T01:31:38+00:00",
+      "reserve_in_usd": 5986.8558,
+      "age_status": "dead",
+      "quote_token_address": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+      "quote_symbol": "STRK",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    }
+  ]
+}

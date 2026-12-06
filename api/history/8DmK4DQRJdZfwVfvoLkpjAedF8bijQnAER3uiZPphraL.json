@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "8DmK4DQRJdZfwVfvoLkpjAedF8bijQnAER3uiZPphraL",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "8DmK4DQRJdZfwVfvoLkpjAedF8bijQnAER3uiZPphraL",
+      "base_token_address": "6kQWEC74U3V2YbpGEHLAaat7A3EdQvYnFARpgVC3pump",
+      "name": "TRUMP / WBTC",
+      "score": 68.84,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 60.63,
+        "liquidity": 61.76,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $31 \u2014 inside the organic band",
+        "Price +0.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,155 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:10.447110+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-12-05T05:30:56+00:00",
+      "reserve_in_usd": 2154.5136,
+      "age_status": "dead",
+      "quote_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote_symbol": "WBTC",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    }
+  ]
+}

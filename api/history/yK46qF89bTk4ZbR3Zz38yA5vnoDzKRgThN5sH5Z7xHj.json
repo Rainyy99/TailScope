@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "yK46qF89bTk4ZbR3Zz38yA5vnoDzKRgThN5sH5Z7xHj",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "yK46qF89bTk4ZbR3Zz38yA5vnoDzKRgThN5sH5Z7xHj",
+      "base_token_address": "AYzRJzmeJUVUMC5GiAQbKJdW1EgqMkegZzgoA9GPmoon",
+      "name": "NETT / USDC",
+      "score": 52.16,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 63.2,
+        "liquidity": 68.54,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 1 : 0 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $1.00 \u2014 dust-sized trades, no real size behind demand",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-06T01:33:23.408266+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-06T01:31:56+00:00",
+      "reserve_in_usd": 5005.0442,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    }
+  ]
+}
