@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
-  "count": 7,
+  "count": 20,
   "history": [
     {
       "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
@@ -33,7 +33,7 @@
       "verdict_at": "2026-12-03T05:33:11.272007+00:00",
       "pool_created_at": "2026-12-02T20:57:16+00:00",
       "reserve_in_usd": 43568.2025,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "quote_symbol": "SPCXx",
       "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
@@ -63,7 +63,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-12-02T20:57:16+00:00",
       "reserve_in_usd": 43372.6095,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "quote_symbol": "SPCXx",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -96,7 +96,7 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-02T20:57:16+00:00",
       "reserve_in_usd": 43245.0327,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "quote_symbol": "SPCXx",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
@@ -126,7 +126,7 @@
       "verdict_at": "2026-12-03T07:33:03.689571+00:00",
       "pool_created_at": "2026-12-02T20:57:16+00:00",
       "reserve_in_usd": 35888.3999,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "quote_symbol": "SPCXx",
       "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
@@ -156,7 +156,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-12-02T20:57:16+00:00",
       "reserve_in_usd": 32236.2032,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "quote_symbol": "SPCXx",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -186,7 +186,7 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-12-02T20:57:16+00:00",
       "reserve_in_usd": 31251.4921,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "quote_symbol": "SPCXx",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
@@ -216,10 +216,410 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-12-02T20:57:16+00:00",
       "reserve_in_usd": 30036.8308,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "quote_symbol": "SPCXx",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 79.57,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.82,
+        "liquidity": 82.67,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "8,887 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,612 : 6,659 (24h)",
+        "Volume per trader $244 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +367% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T15:32:58.553261+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 29019.1614,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 78.46,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.77,
+        "liquidity": 82.26,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "9,003 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,705 : 6,769 (24h)",
+        "Volume per trader $245 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +318% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:16.309629+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 27554.8216,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 78.16,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.7,
+        "liquidity": 81.38,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "9,063 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,750 : 6,853 (24h)",
+        "Volume per trader $246 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +262% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T19:33:06.661905+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 24693.2537,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 75.35,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.27,
+        "liquidity": 79.11,
+        "momentum_sanity": 22.4
+      },
+      "bull_reasons": [
+        "8,004 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,481 : 5,959 (24h)",
+        "Volume per trader $239 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T21:33:04.994252+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 18629.5788,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 74.45,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.7,
+        "liquidity": 78.68,
+        "momentum_sanity": 20.0
+      },
+      "bull_reasons": [
+        "6,430 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,896 : 4,739 (24h)",
+        "Volume per trader $205 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Price -77% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:07.531720+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 17666.9342,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 75.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.14,
+        "liquidity": 79.91,
+        "momentum_sanity": 24.0
+      },
+      "bull_reasons": [
+        "5,781 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $190 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 4,248 : 4,174 (24h) \u2014 exit pressure",
+        "Price -83% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:37.346747+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 20583.0072,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 76.47,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.7,
+        "liquidity": 79.19,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "3,808 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $146 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,903 : 2,287 (24h) \u2014 exit pressure",
+        "Price -90% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:02.678923+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 18818.89,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 73.37,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.21,
+        "liquidity": 78.76,
+        "momentum_sanity": 23.2
+      },
+      "bull_reasons": [
+        "2,692 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $128 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,090 : 1,575 (24h) \u2014 exit pressure",
+        "Price -84% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:11.256935+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 17830.4657,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 74.47,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.77,
+        "liquidity": 78.88,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "2,119 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $120 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,658 : 1,200 (24h) \u2014 exit pressure",
+        "Price -75% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:12.105659+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 18110.9357,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 74.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.58,
+        "liquidity": 78.4,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "1,883 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $118 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,462 : 1,070 (24h) \u2014 exit pressure",
+        "Price -73% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:04.275304+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 17064.2944,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 75.24,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 88.86,
+        "liquidity": 78.18,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,705 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $109 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,326 : 953 (24h) \u2014 exit pressure",
+        "Price -73% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:59.116998+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 16596.7364,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 70.48,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 88.22,
+        "liquidity": 77.22,
+        "momentum_sanity": 16.0
+      },
+      "bull_reasons": [
+        "1,506 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,170 : 842 (24h) \u2014 exit pressure",
+        "Price -77% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:03.142127+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 14728.3834,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "base_token_address": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "name": "TERMINUS / SPCXx",
+      "score": 72.73,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.43,
+        "liquidity": 76.97,
+        "momentum_sanity": 29.6
+      },
+      "bull_reasons": [
+        "1,328 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $103 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,029 : 732 (24h) \u2014 exit pressure",
+        "Price -75% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:10.341586+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-12-02T20:57:16+00:00",
+      "reserve_in_usd": 14277.1915,
+      "age_status": "dead",
+      "quote_token_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote_symbol": "SPCXx",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
     }
   ]
 }

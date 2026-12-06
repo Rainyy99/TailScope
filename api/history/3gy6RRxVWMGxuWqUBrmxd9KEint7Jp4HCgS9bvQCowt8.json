@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
-  "count": 5,
+  "count": 18,
   "history": [
     {
       "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
@@ -34,7 +34,7 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-03T05:49:40+00:00",
       "reserve_in_usd": 1720.9792,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
@@ -63,7 +63,7 @@
       "verdict_at": "2026-12-03T07:33:03.689571+00:00",
       "pool_created_at": "2026-12-03T05:49:40+00:00",
       "reserve_in_usd": 1481.5714,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
@@ -92,7 +92,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-12-03T05:49:40+00:00",
       "reserve_in_usd": 1476.2618,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -123,7 +123,7 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-12-03T05:49:40+00:00",
       "reserve_in_usd": 1435.8305,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
@@ -154,10 +154,412 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-12-03T05:49:40+00:00",
       "reserve_in_usd": 1408.6047,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 62.97,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 64.25,
+        "liquidity": 58.8,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 14 : 11 (24h)",
+        "Volume per trader $21 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,492 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T15:32:59.424379+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1492.1328,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 60.33,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 62.41,
+        "liquidity": 58.96,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 14 : 13 (24h)",
+        "Volume per trader $21 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,521 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:17.442567+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1521.3637,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 58.03,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.41,
+        "liquidity": 58.76,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 14 : 13 (24h)",
+        "Volume per trader $21 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,484 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T19:33:07.647922+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1483.6314,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 55.49,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.41,
+        "liquidity": 59.07,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 14 : 13 (24h)",
+        "Volume per trader $21 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,543 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T21:33:06.038859+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1543.4781,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 56.12,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 50.41,
+        "liquidity": 59.04,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 14 : 13 (24h)",
+        "Volume per trader $21 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,538 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:08.265199+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1537.5146,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 65.1,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 63.58,
+        "liquidity": 59.04,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $21 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,537 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:38.477278+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1536.5407,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 60.09,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 53.58,
+        "liquidity": 58.99,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $21 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,528 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:03.678440+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1528.1826,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 60.05,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 53.58,
+        "liquidity": 58.85,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $21 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,502 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:11.256935+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1501.8918,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 51.09,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 26.87,
+        "liquidity": 58.85,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Price +2.9% in 24h \u2014 positive but not parabolic",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Only 7 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 6 : 3 (24h) \u2014 exit pressure",
+        "Volume per trader only $1.74 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $1,500 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:12.105659+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1500.3107,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 51.53,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 27.8,
+        "liquidity": 58.78,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Price +7.4% in 24h \u2014 positive but not parabolic",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $1.43 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $1,488 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:04.275304+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1488.099,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 51.55,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 27.8,
+        "liquidity": 58.82,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Price +7.4% in 24h \u2014 positive but not parabolic",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $1.43 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $1,495 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:59.116998+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1494.5748,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 51.48,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 27.8,
+        "liquidity": 58.6,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Price +7.4% in 24h \u2014 positive but not parabolic",
+        "Pool has survived 1.3 days"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $1.43 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $1,455 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:03.142127+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1455.1869,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "3gy6RRxVWMGxuWqUBrmxd9KEint7Jp4HCgS9bvQCowt8",
+      "base_token_address": "GaGWRzXwVgKh8BMJ4c5qKH5nW2jrKsm58RUuw972pump",
+      "name": "SpaceX / SOL",
+      "score": 42.36,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 18.47,
+        "liquidity": 58.42,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Pool has survived 1.4 days"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 4 : 0 (24h) \u2014 exit pressure",
+        "Volume per trader only $1.12 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $1,424 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:10.341586+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-12-03T05:49:40+00:00",
+      "reserve_in_usd": 1423.5063,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
     }
   ]
 }

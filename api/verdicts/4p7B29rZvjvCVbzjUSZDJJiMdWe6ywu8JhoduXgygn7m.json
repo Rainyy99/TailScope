@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+    "base_token_address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+    "name": "QAURA / SOL",
+    "score": 70.25,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 94.42,
+      "liquidity": 76.8,
+      "momentum_sanity": 0.0
+    },
+    "bull_reasons": [
+      "8,171 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 7,551 : 6,850 (24h)",
+      "Volume per trader $245 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst",
+      "Pool has survived 1.5 days"
+    ],
+    "bear_points": [
+      "Price -98% in 24h \u2014 demand is not holding the price"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+    "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+    "pool_created_at": "2026-12-05T02:40:38+00:00",
+    "reserve_in_usd": 13974.8902,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

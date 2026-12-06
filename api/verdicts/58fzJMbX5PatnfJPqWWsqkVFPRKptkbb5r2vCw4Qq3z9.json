@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+    "base_token_address": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+    "name": "VINE / SOL",
+    "score": 91.78,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 83.57,
+      "liquidity": 100.0,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "221 unique traders in 24h",
+      "Buyers lead sellers 160 : 136 (24h)",
+      "Volume per trader $1,355 \u2014 inside the organic band",
+      "Liquidity $1,214,467 \u2014 exits are feasible",
+      "Price +5.6% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst",
+      "Pool has survived 219.6 days"
+    ],
+    "bear_points": [
+      "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+    "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+    "pool_created_at": "2026-05-01T00:01:51+00:00",
+    "reserve_in_usd": 1214466.6514,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

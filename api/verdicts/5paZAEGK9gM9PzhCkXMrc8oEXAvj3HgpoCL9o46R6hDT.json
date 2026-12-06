@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
+    "base_token_address": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+    "name": "HKR / SOL",
+    "score": 65.22,
+    "label": "WATCH",
+    "sub_scores": {
+      "demand_proof": 94.1,
+      "liquidity": 80.55,
+      "momentum_sanity": 20.0
+    },
+    "bull_reasons": [
+      "1,365 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 1,285 : 1,000 (24h)",
+      "Volume per trader $344 \u2014 inside the organic band",
+      "Activity present in 6/6 windows \u2014 not a single burst",
+      "Pool has survived 29.8 days"
+    ],
+    "bear_points": [
+      "Price already +3,178% in 24h \u2014 late entries chase the top",
+      "RED FLAG: EXTREME_PRICE_MOVE"
+    ],
+    "red_flags": [
+      "EXTREME_PRICE_MOVE"
+    ],
+    "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+    "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+    "pool_created_at": "2026-11-06T18:55:27+00:00",
+    "reserve_in_usd": 22287.8197,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

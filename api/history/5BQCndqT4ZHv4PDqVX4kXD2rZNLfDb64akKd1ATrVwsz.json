@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
-  "count": 20,
+  "count": 56,
   "history": [
     {
       "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
@@ -426,7 +426,7 @@
       "verdict_at": "2026-12-03T03:33:11.263975+00:00",
       "pool_created_at": "2026-10-04T05:57:40+00:00",
       "reserve_in_usd": 258701.9685,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T03:33:11.263975+00:00"
@@ -459,7 +459,7 @@
       "verdict_at": "2026-12-03T05:33:11.272007+00:00",
       "pool_created_at": "2026-10-04T05:57:40+00:00",
       "reserve_in_usd": 123295.8174,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
@@ -492,7 +492,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-10-04T05:57:40+00:00",
       "reserve_in_usd": 121444.1436,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -525,7 +525,7 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-10-04T05:57:40+00:00",
       "reserve_in_usd": 121678.4033,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
@@ -558,7 +558,7 @@
       "verdict_at": "2026-12-03T07:33:03.689571+00:00",
       "pool_created_at": "2026-10-04T05:57:40+00:00",
       "reserve_in_usd": 113618.5233,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
@@ -591,7 +591,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-10-04T05:57:40+00:00",
       "reserve_in_usd": 115317.1528,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -624,7 +624,7 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-10-04T05:57:40+00:00",
       "reserve_in_usd": 110267.314,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
@@ -657,10 +657,1134 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-10-04T05:57:40+00:00",
       "reserve_in_usd": 137337.3568,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "quote_symbol": "USDC",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 94.65,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.46,
+        "liquidity": 97.26,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "20,411 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,123 : 13,664 (24h)",
+        "Volume per trader $345 \u2014 inside the organic band",
+        "Liquidity $177,765 \u2014 exits are feasible",
+        "Price +27.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 60.4 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T15:32:59.424379+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 177765.3678,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 94.57,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.57,
+        "liquidity": 96.83,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "20,498 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 15,293 : 13,676 (24h)",
+        "Volume per trader $341 \u2014 inside the organic band",
+        "Liquidity $168,648 \u2014 exits are feasible",
+        "Price +7.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 60.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:17.442567+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 168647.6323,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 95.48,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.7,
+        "liquidity": 93.76,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "21,757 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 16,378 : 14,485 (24h)",
+        "Volume per trader $320 \u2014 inside the organic band",
+        "Liquidity $115,045 \u2014 exits are feasible",
+        "Price +10.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 60.6 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T19:33:06.661905+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 115045.4255,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 88.15,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.1,
+        "liquidity": 93.8,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "19,855 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 14,296 : 13,345 (24h)",
+        "Volume per trader $292 \u2014 inside the organic band",
+        "Liquidity $115,719 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 60.6 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T21:33:06.038859+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 115718.9493,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 88.94,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.96,
+        "liquidity": 93.72,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "18,522 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 13,163 : 12,445 (24h)",
+        "Volume per trader $280 \u2014 inside the organic band",
+        "Liquidity $114,558 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 60.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:08.265199+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 114557.7901,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 83.57,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.59,
+        "liquidity": 93.24,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "16,111 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,999 : 10,746 (24h)",
+        "Volume per trader $259 \u2014 inside the organic band",
+        "Liquidity $107,944 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 60.8 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:38.477278+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 107944.4698,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 76.8,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.9,
+        "liquidity": 76.63,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "13,470 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $241 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 60.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 9,012 : 8,664 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:03.678440+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 13688.4638,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 80.51,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.85,
+        "liquidity": 89.07,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "12,276 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $215 \u2014 inside the organic band",
+        "Liquidity $64,229 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 8,177 : 7,830 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:11.256935+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 64229.2446,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 86.31,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.13,
+        "liquidity": 89.3,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "11,508 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $192 \u2014 inside the organic band",
+        "Liquidity $66,104 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 7,582 : 7,447 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:12.105659+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 66103.7687,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 86.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.26,
+        "liquidity": 89.17,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "11,108 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $192 \u2014 inside the organic band",
+        "Liquidity $65,039 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 7,289 : 7,244 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:04.275304+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 65038.6835,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 93.58,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.52,
+        "liquidity": 89.41,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "10,709 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 7,083 : 6,965 (24h)",
+        "Volume per trader $193 \u2014 inside the organic band",
+        "Liquidity $67,041 \u2014 exits are feasible",
+        "Price +0.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:59.116998+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 67040.7441,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 89.26,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.48,
+        "liquidity": 89.74,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "10,305 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,816 : 6,724 (24h)",
+        "Volume per trader $192 \u2014 inside the organic band",
+        "Liquidity $69,879 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.3 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:03.142127+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 69878.9155,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 82.04,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.19,
+        "liquidity": 88.83,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "9,896 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $157 \u2014 inside the organic band",
+        "Liquidity $62,373 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 6,521 : 6,440 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:10.341586+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 62373.1284,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 80.99,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.14,
+        "liquidity": 90.19,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "9,325 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $128 \u2014 inside the organic band",
+        "Liquidity $73,885 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 6,159 : 6,051 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:05.577708+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 73885.0763,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 80.26,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.94,
+        "liquidity": 89.78,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "7,334 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $114 \u2014 inside the organic band",
+        "Liquidity $70,216 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 4,835 : 4,265 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:23.118685+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 70215.9189,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 79.84,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.44,
+        "liquidity": 89.2,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "6,503 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $123 \u2014 inside the organic band",
+        "Liquidity $65,276 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 4,344 : 3,661 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:02.363978+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 65275.8546,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 79.87,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.39,
+        "liquidity": 89.37,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "6,196 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $127 \u2014 inside the organic band",
+        "Liquidity $66,713 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 4,133 : 3,468 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:07.728620+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 66713.1598,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 81.54,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.99,
+        "liquidity": 89.16,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "6,090 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $133 \u2014 inside the organic band",
+        "Liquidity $64,958 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,958 : 3,506 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:14.283136+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 64958.4974,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 86.09,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.97,
+        "liquidity": 89.68,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "5,721 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $142 \u2014 inside the organic band",
+        "Liquidity $69,288 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 61.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,699 : 3,270 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.758311+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 69288.1575,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 84.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.18,
+        "liquidity": 89.91,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "5,682 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $142 \u2014 inside the organic band",
+        "Liquidity $71,345 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,637 : 3,279 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:13.755820+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 71344.6617,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 86.31,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.2,
+        "liquidity": 90.03,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "5,509 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $137 \u2014 inside the organic band",
+        "Liquidity $72,399 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,531 : 3,188 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:27.914782+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 72399.2704,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 84.42,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.0,
+        "liquidity": 89.94,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "5,314 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $133 \u2014 inside the organic band",
+        "Liquidity $71,596 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,415 : 3,028 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:17.174220+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 71595.7068,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 83.36,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.75,
+        "liquidity": 89.76,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "5,173 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $130 \u2014 inside the organic band",
+        "Liquidity $70,013 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,344 : 2,899 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:13.455988+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 70012.9867,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 83.14,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.39,
+        "liquidity": 89.6,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "4,780 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $127 \u2014 inside the organic band",
+        "Liquidity $68,617 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,107 : 2,607 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:31.077012+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 68616.7032,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 80.22,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.24,
+        "liquidity": 86.01,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "4,556 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $119 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,973 : 2,462 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:03.742176+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 43939.978,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 87.07,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.13,
+        "liquidity": 86.34,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "4,394 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $114 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,882 : 2,362 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:07.960332+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 45796.3382,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 84.53,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.63,
+        "liquidity": 82.93,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "4,156 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,669 : 2,289 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:17.738264+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 29964.8567,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 90.82,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.79,
+        "liquidity": 83.08,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "3,691 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $106 \u2014 inside the organic band",
+        "Price +9.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,321 : 2,020 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:02.883342+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 30528.6509,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 88.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.7,
+        "liquidity": 83.26,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "3,678 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $89 \u2014 inside the organic band",
+        "Price +10.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,244 : 2,119 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:59.409237+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 31226.9326,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 91.01,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.89,
+        "liquidity": 83.54,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "3,626 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $78 \u2014 inside the organic band",
+        "Price +20.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,317 : 2,034 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:28.238383+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 32322.07,
+      "age_status": "dead",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 91.11,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.93,
+        "liquidity": 83.82,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "3,562 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $73 \u2014 inside the organic band",
+        "Price +16.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 62.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,280 : 2,009 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.869356+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 33462.8758,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 91.38,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.73,
+        "liquidity": 85.05,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "3,489 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $70 \u2014 inside the organic band",
+        "Price +15.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 63.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,262 : 1,957 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:07.363260+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 39010.7268,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 87.21,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.35,
+        "liquidity": 84.78,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "3,581 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $69 \u2014 inside the organic band",
+        "Price +6.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 63.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,259 : 2,068 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:05.148840+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 37682.1907,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 87.52,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.36,
+        "liquidity": 85.79,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "3,612 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $65 \u2014 inside the organic band",
+        "Price +8.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 63.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,283 : 2,091 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:08.289587+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 42764.796,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 92.28,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.59,
+        "liquidity": 86.63,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "3,776 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $72 \u2014 inside the organic band",
+        "Price +24.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 63.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,359 : 2,207 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.893111+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 47426.0513,
+      "age_status": "stale",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / USDC",
+      "score": 92.56,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.14,
+        "liquidity": 86.65,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "3,894 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $76 \u2014 inside the organic band",
+        "Price +30.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 63.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,387 : 2,345 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-10-04T05:57:40+00:00",
+      "reserve_in_usd": 47571.0095,
+      "age_status": "fresh",
+      "quote_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "quote_symbol": "USDC",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
     }
   ]
 }

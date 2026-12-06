@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "HKsX3xqmKm9ZojygNdvAQs9RFJRraR9CntjY5QVNMabf",
+    "base_token_address": "7D8GEh8xHCd4DE4h6K9x2pWVdkKmAmYXVcDttBE9nHrm",
+    "name": "LAURA / SOL",
+    "score": 70.7,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 60.17,
+      "liquidity": 78.05,
+      "momentum_sanity": 86.0
+    },
+    "bull_reasons": [
+      "97 unique traders in 24h",
+      "Buyers lead sellers 97 : 91 (24h)",
+      "Volume per trader $22 \u2014 inside the organic band"
+    ],
+    "bear_points": [
+      "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+    "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+    "pool_created_at": "2026-12-05T17:30:35+00:00",
+    "reserve_in_usd": 16339.6906,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

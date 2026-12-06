@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
-  "count": 1,
+  "count": 14,
   "history": [
     {
       "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
@@ -35,10 +35,413 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-12-03T13:30:56+00:00",
       "reserve_in_usd": 1857.7117,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 60.6,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 59.86,
+        "liquidity": 59.03,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "Volume per trader $97 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 12 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 12 : 11 (24h) \u2014 exit pressure",
+        "Liquidity only $1,536 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T15:32:59.424379+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1535.6229,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 64.92,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.33,
+        "liquidity": 59.19,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,566 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:17.442567+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1565.9327,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 63.86,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 52.33,
+        "liquidity": 58.97,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,523 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T19:33:07.647922+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1523.4635,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.32,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 52.33,
+        "liquidity": 59.31,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,589 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T21:33:06.038859+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1588.6951,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.95,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 48.33,
+        "liquidity": 59.27,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,581 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:08.265199+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1580.7036,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.95,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 48.33,
+        "liquidity": 59.28,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,584 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:38.477278+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1583.7046,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.94,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 48.33,
+        "liquidity": 59.25,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,577 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:03.678440+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1576.7528,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.89,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 48.33,
+        "liquidity": 59.1,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,548 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:11.256935+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1547.7338,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.89,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 48.33,
+        "liquidity": 59.09,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,546 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:12.105659+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1546.0366,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.87,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 48.33,
+        "liquidity": 59.02,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,534 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:04.275304+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1533.5197,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.88,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 48.33,
+        "liquidity": 59.05,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,539 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:59.116998+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1538.583,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 61.82,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 48.33,
+        "liquidity": 58.84,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $107 \u2014 inside the organic band",
+        "Price +0.5% in 24h \u2014 positive but not parabolic",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 13 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $1,500 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:03.142127+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1499.6033,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "4B9BzrqTWoJ8TgAe3uX1Hz7JBatmoHNz189iumKDyqAf",
+      "base_token_address": "FS8uWhGsmUL585Xb2NfqNEbWUjHYbd9gY7eZTP5vHykF",
+      "name": "qBTC / SOL",
+      "score": 47.85,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 29.29,
+        "liquidity": 58.68,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Volume per trader $38 \u2014 inside the organic band",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 3 : 0 (24h) \u2014 exit pressure",
+        "Liquidity only $1,469 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:10.341586+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-12-03T13:30:56+00:00",
+      "reserve_in_usd": 1469.0829,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
     }
   ]
 }

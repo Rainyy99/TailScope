@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "kind": "verdict",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "verdict": {
+    "pool_address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+    "base_token_address": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+    "name": "Pois / SOL",
+    "score": 93.89,
+    "label": "STRONG",
+    "sub_scores": {
+      "demand_proof": 91.54,
+      "liquidity": 93.74,
+      "momentum_sanity": 100.0
+    },
+    "bull_reasons": [
+      "2,676 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $207 \u2014 inside the organic band",
+      "Liquidity $114,829 \u2014 exits are feasible",
+      "Price +15.8% in 24h \u2014 positive but not parabolic",
+      "Activity present in 6/6 windows \u2014 not a single burst",
+      "Pool has survived 437.3 days"
+    ],
+    "bear_points": [
+      "Sellers lead buyers 1,986 : 1,690 (24h) \u2014 exit pressure"
+    ],
+    "red_flags": [],
+    "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+    "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+    "pool_created_at": "2025-09-25T05:26:21+00:00",
+    "reserve_in_usd": 114828.893,
+    "age_status": "fresh",
+    "quote_token_address": "So11111111111111111111111111111111111111112",
+    "quote_symbol": "SOL"
+  }
+}

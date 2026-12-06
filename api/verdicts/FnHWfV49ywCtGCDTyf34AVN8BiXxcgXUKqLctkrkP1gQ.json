@@ -2,34 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
     "base_token_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
     "name": "JIMMY / SOL",
-    "score": 78.93,
+    "score": 80.43,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 89.51,
-      "liquidity": 83.52,
-      "momentum_sanity": 45.6
+      "demand_proof": 90.95,
+      "liquidity": 83.98,
+      "momentum_sanity": 48.8
     },
     "bull_reasons": [
-      "1,229 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $150 \u2014 inside the organic band",
+      "1,042 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Buyers lead sellers 849 : 773 (24h)",
+      "Volume per trader $160 \u2014 inside the organic band",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 9.7 days"
+      "Pool has survived 12.7 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 903 : 806 (24h) \u2014 exit pressure"
+      "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T13:33:09.488091+00:00",
-    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+    "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+    "verdict_at": "2026-12-06T13:33:26.394312+00:00",
     "pool_created_at": "2026-11-23T21:11:11+00:00",
-    "reserve_in_usd": 32241.1681,
+    "reserve_in_usd": 34115.5949,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"

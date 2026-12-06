@@ -2,36 +2,35 @@
   "ok": true,
   "kind": "verdict",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "verdict": {
     "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
     "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
     "name": "FIONA / SOL",
-    "score": 91.83,
+    "score": 80.12,
     "label": "STRONG",
     "sub_scores": {
-      "demand_proof": 90.01,
-      "liquidity": 89.43,
-      "momentum_sanity": 100.0
+      "demand_proof": 89.22,
+      "liquidity": 89.04,
+      "momentum_sanity": 44.0
     },
     "bull_reasons": [
-      "1,236 unique traders in 24h \u2014 demand is broad, not one wallet",
-      "Volume per trader $231 \u2014 inside the organic band",
-      "Liquidity $67,237 \u2014 exits are feasible",
-      "Price +3.5% in 24h \u2014 positive but not parabolic",
+      "1,017 unique traders in 24h \u2014 demand is broad, not one wallet",
+      "Volume per trader $160 \u2014 inside the organic band",
+      "Liquidity $64,059 \u2014 exits are feasible",
       "Activity present in 6/6 windows \u2014 not a single burst",
-      "Pool has survived 13.7 days"
+      "Pool has survived 16.7 days"
     ],
     "bear_points": [
-      "Sellers lead buyers 902 : 840 (24h) \u2014 exit pressure"
+      "Sellers lead buyers 733 : 697 (24h) \u2014 exit pressure"
     ],
     "red_flags": [],
-    "data_timestamp": "2026-12-03T13:33:10.464980+00:00",
-    "verdict_at": "2026-12-03T13:33:14.526725+00:00",
+    "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+    "verdict_at": "2026-12-06T13:33:26.394312+00:00",
     "pool_created_at": "2026-11-19T20:53:29+00:00",
-    "reserve_in_usd": 67237.4592,
+    "reserve_in_usd": 64058.7989,
     "age_status": "fresh",
     "quote_token_address": "So11111111111111111111111111111111111111112",
     "quote_symbol": "SOL"
