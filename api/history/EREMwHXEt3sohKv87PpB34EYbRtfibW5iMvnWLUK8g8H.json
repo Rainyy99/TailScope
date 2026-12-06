@@ -1,0 +1,408 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+  "count": 13,
+  "history": [
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 82.62,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 85.61,
+        "liquidity": 66.05,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 31 : 7 (24h)",
+        "Volume per trader $76 \u2014 inside the organic band",
+        "Price +14.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 31 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $3,674 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:02.560106+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 3673.5967,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 57.24,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 58.61,
+        "liquidity": 62.71,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,426 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:59.116998+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2425.6391,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 57.22,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 58.61,
+        "liquidity": 62.64,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,405 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:03.142127+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2405.4453,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 57.15,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 58.61,
+        "liquidity": 62.43,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,344 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:10.341586+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2344.0378,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 59.23,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.61,
+        "liquidity": 62.41,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,337 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:05.577708+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2336.5624,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 59.17,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.61,
+        "liquidity": 62.2,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,276 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:23.118685+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2275.5011,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 59.11,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.61,
+        "liquidity": 62.0,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,220 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:02.363978+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2219.903,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 58.91,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.61,
+        "liquidity": 61.35,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,049 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:07.728620+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2048.7044,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 58.87,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.61,
+        "liquidity": 61.21,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,013 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:14.283136+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2012.6292,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 58.9,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.61,
+        "liquidity": 61.31,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,038 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.758311+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2037.8302,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 58.93,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.61,
+        "liquidity": 61.42,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,066 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:13.755820+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2066.2968,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 58.96,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 54.61,
+        "liquidity": 61.53,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $101 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,096 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:27.914782+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2095.6726,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "EREMwHXEt3sohKv87PpB34EYbRtfibW5iMvnWLUK8g8H",
+      "base_token_address": "14cPnhdAp79SFwuaTRCUHUXtWPjUQ7b8CV4h5yMEpump",
+      "name": "MURAD / PUMP",
+      "score": 49.78,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 31.52,
+        "liquidity": 61.39,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Volume per trader $119 \u2014 inside the organic band",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 3 : 1 (24h) \u2014 exit pressure",
+        "Liquidity only $2,060 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:17.174220+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-12-04T09:31:48+00:00",
+      "reserve_in_usd": 2059.7559,
+      "age_status": "dead",
+      "quote_token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "quote_symbol": "PUMP",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    }
+  ]
+}

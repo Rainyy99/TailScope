@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "722edkYWfy4u8X7JNE3tHSEuv3pTXAsBGCS9DgxWLwBm",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "722edkYWfy4u8X7JNE3tHSEuv3pTXAsBGCS9DgxWLwBm",
+      "base_token_address": "9HjNE8Xv87pUco9oRMhifdrNbfqeYk3CmLiyGWQNpump",
+      "name": "LMAO / SOL",
+      "score": 53.08,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 76.47,
+        "liquidity": 49.47,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 14 : 6 (24h)",
+        "Volume per trader $26 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $467 \u2014 any real position moves the price",
+        "Price -60% in 24h \u2014 demand is not holding the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:02.560106+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-04T09:32:19+00:00",
+      "reserve_in_usd": 466.9254,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    }
+  ]
+}

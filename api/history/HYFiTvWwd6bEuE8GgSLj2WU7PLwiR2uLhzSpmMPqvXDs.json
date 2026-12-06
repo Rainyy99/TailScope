@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "HYFiTvWwd6bEuE8GgSLj2WU7PLwiR2uLhzSpmMPqvXDs",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "HYFiTvWwd6bEuE8GgSLj2WU7PLwiR2uLhzSpmMPqvXDs",
+      "base_token_address": "2HgXgYgwZq4Td7spPZQafdnwr7rFxkwwUswYmQaJpump",
+      "name": "Totem / MSFTx",
+      "score": 68.33,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 58.63,
+        "liquidity": 63.37,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $203 \u2014 inside the organic band",
+        "Price +4.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 4 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 4 : 3 (24h) \u2014 exit pressure",
+        "Liquidity only $2,633 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:00.463774+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-04T03:31:44+00:00",
+      "reserve_in_usd": 2633.4407,
+      "age_status": "dead",
+      "quote_token_address": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+      "quote_symbol": "MSFTx",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    }
+  ]
+}

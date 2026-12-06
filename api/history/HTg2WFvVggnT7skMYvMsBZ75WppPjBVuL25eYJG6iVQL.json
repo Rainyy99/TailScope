@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "HTg2WFvVggnT7skMYvMsBZ75WppPjBVuL25eYJG6iVQL",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "HTg2WFvVggnT7skMYvMsBZ75WppPjBVuL25eYJG6iVQL",
+      "base_token_address": "2t9EUN1NeazpmWQz1ZybQuEcMuUCzQSK1fvSyjXw1Z32",
+      "name": "BANDIT / SOL",
+      "score": 54.54,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 63.2,
+        "liquidity": 76.46,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 1 : 0 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.27 \u2014 dust-sized trades, no real size behind demand",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-04T11:32:56.976502+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-04T11:32:18+00:00",
+      "reserve_in_usd": 13405.0693656057,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    }
+  ]
+}

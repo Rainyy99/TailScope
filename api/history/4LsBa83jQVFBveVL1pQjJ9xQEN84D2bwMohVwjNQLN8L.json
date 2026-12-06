@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "4LsBa83jQVFBveVL1pQjJ9xQEN84D2bwMohVwjNQLN8L",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "4LsBa83jQVFBveVL1pQjJ9xQEN84D2bwMohVwjNQLN8L",
+      "base_token_address": "4kGqHG82SK9aLQcv33WRJSjdoZzPfswkjroJ4XD1LEeU",
+      "name": "ZCOIN / SOL",
+      "score": 30.74,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 56.83,
+        "liquidity": 57.75,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "84 unique traders in 24h",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 78 : 30 (24h) \u2014 exit pressure",
+        "Liquidity only $1,309 \u2014 any real position moves the price",
+        "Price -59% in 24h \u2014 demand is not holding the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SELL_PRESSURE"
+      ],
+      "red_flags": [
+        "SELL_PRESSURE"
+      ],
+      "data_timestamp": "2026-12-04T05:33:09.529536+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-04T05:31:13+00:00",
+      "reserve_in_usd": 1308.7783,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    }
+  ]
+}

@@ -1,0 +1,867 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+  "count": 28,
+  "history": [
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 84.85,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 98.2,
+        "liquidity": 83.17,
+        "momentum_sanity": 54.0
+      },
+      "bull_reasons": [
+        "3,136 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,891 : 1,853 (24h)",
+        "Volume per trader $158 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +702% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:09.768316+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 30875.4321,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 84.7,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 98.34,
+        "liquidity": 82.45,
+        "momentum_sanity": 54.0
+      },
+      "bull_reasons": [
+        "3,408 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,141 : 1,986 (24h)",
+        "Volume per trader $157 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +590% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:03.441205+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 28230.4648,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 80.16,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 98.32,
+        "liquidity": 81.99,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "3,617 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,336 : 2,113 (24h)",
+        "Volume per trader $166 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +503% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:58.092257+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 26665.2745,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 79.99,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 98.28,
+        "liquidity": 81.5,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "3,809 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,509 : 2,232 (24h)",
+        "Volume per trader $169 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +444% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:02.348937+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 25090.7574,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 80.96,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.78,
+        "liquidity": 80.24,
+        "momentum_sanity": 40.0
+      },
+      "bull_reasons": [
+        "4,007 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,683 : 2,454 (24h)",
+        "Volume per trader $174 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +309% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:08.783149+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 21440.7643,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 76.86,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.56,
+        "liquidity": 78.65,
+        "momentum_sanity": 22.4
+      },
+      "bull_reasons": [
+        "4,142 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,790 : 2,579 (24h)",
+        "Volume per trader $180 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +168% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:04.520938+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 17593.8695,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 76.41,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.32,
+        "liquidity": 78.62,
+        "momentum_sanity": 20.8
+      },
+      "bull_reasons": [
+        "3,373 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,909 : 2,024 (24h)",
+        "Volume per trader $166 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Price -53% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:21.670674+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 17530.6204,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 82.84,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 97.06,
+        "liquidity": 79.16,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "3,009 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,524 : 1,799 (24h)",
+        "Volume per trader $167 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:01.552214+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 18739.9247,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 84.22,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 96.89,
+        "liquidity": 80.85,
+        "momentum_sanity": 57.6
+      },
+      "bull_reasons": [
+        "2,767 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,306 : 1,670 (24h)",
+        "Volume per trader $173 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 23145.1123,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 84.09,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 96.53,
+        "liquidity": 81.02,
+        "momentum_sanity": 57.6
+      },
+      "bull_reasons": [
+        "2,568 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,102 : 1,574 (24h)",
+        "Volume per trader $178 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.3 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:11.912451+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 23630.4349,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 76.45,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 96.11,
+        "liquidity": 79.17,
+        "momentum_sanity": 23.2
+      },
+      "bull_reasons": [
+        "2,476 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,990 : 1,548 (24h)",
+        "Volume per trader $183 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.4 days"
+      ],
+      "bear_points": [
+        "Price -52% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.060305+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 18776.452,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 79.43,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.9,
+        "liquidity": 80.4,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "2,396 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,919 : 1,521 (24h)",
+        "Volume per trader $189 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:11.977294+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 21867.7556,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 90.91,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.77,
+        "liquidity": 84.02,
+        "momentum_sanity": 91.6
+      },
+      "bull_reasons": [
+        "2,361 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,792 : 1,574 (24h)",
+        "Volume per trader $198 \u2014 inside the organic band",
+        "Price +36.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.6 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:26.150413+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 34311.6754,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 80.2,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.95,
+        "liquidity": 81.42,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "2,273 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,676 : 1,585 (24h)",
+        "Volume per trader $209 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:15.652299+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 24816.8479,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 81.71,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.57,
+        "liquidity": 81.48,
+        "momentum_sanity": 52.4
+      },
+      "bull_reasons": [
+        "2,129 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,537 : 1,504 (24h)",
+        "Volume per trader $200 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:10.869273+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 25024.9458,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 84.28,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.75,
+        "liquidity": 82.63,
+        "momentum_sanity": 65.6
+      },
+      "bull_reasons": [
+        "1,940 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $198 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,415 : 1,362 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:30.250852+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 28865.7234,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 85.39,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.25,
+        "liquidity": 82.75,
+        "momentum_sanity": 77.2
+      },
+      "bull_reasons": [
+        "1,755 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $203 \u2014 inside the organic band",
+        "Activity present in 5/6 windows \u2014 not a single burst",
+        "Pool has survived 1.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,283 : 1,238 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:02.693472+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 29306.5924,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 85.9,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.73,
+        "liquidity": 81.97,
+        "momentum_sanity": 77.2
+      },
+      "bull_reasons": [
+        "1,643 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $194 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,202 : 1,142 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 26601.2034,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 80.78,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.63,
+        "liquidity": 81.88,
+        "momentum_sanity": 52.0
+      },
+      "bull_reasons": [
+        "1,551 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $199 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,134 : 1,097 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 26305.7453,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 81.58,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.26,
+        "liquidity": 81.96,
+        "momentum_sanity": 56.8
+      },
+      "bull_reasons": [
+        "1,482 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $199 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,101 : 1,053 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:02.883342+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 26544.5692,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 88.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.03,
+        "liquidity": 82.49,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "1,444 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $194 \u2014 inside the organic band",
+        "Price +12.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,085 : 1,029 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:59.409237+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 28352.5349,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 90.35,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.03,
+        "liquidity": 82.79,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,411 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $190 \u2014 inside the organic band",
+        "Price +47.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,058 : 1,014 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:28.238383+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 29451.6986,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 83.6,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.94,
+        "liquidity": 83.11,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "1,336 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $179 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,001 : 977 (24h) \u2014 exit pressure",
+        "Price already +154% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.869356+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 30641.5662,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 87.36,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.65,
+        "liquidity": 82.78,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "1,294 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $169 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 973 : 939 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:07.363260+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 29391.434,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 78.38,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.62,
+        "liquidity": 82.58,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "1,137 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $139 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 862 : 806 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:05.148840+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 28693.6285,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 84.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 88.2,
+        "liquidity": 82.67,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "963 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $124 \u2014 inside the organic band",
+        "Price +28.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 730 : 650 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:08.289587+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 29001.6453,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 85.9,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.45,
+        "liquidity": 82.71,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "906 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $119 \u2014 inside the organic band",
+        "Price +28.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 690 : 591 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.893111+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 29144.1062,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "base_token_address": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "name": "SQI / SOL",
+      "score": 76.99,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.97,
+        "liquidity": 82.35,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "840 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $121 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 2.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 646 : 549 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-12-03T17:37:11+00:00",
+      "reserve_in_usd": 27883.5124,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

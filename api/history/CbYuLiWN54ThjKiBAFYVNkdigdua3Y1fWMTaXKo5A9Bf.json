@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "CbYuLiWN54ThjKiBAFYVNkdigdua3Y1fWMTaXKo5A9Bf",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "CbYuLiWN54ThjKiBAFYVNkdigdua3Y1fWMTaXKo5A9Bf",
+      "base_token_address": "8hXrqdwTzeu2drVzpjHWC8oQhiqZEK7b4ZbE1DNepump",
+      "name": "BILLI / SOL",
+      "score": 42.96,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 49.11,
+        "liquidity": 61.36,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Price +33.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,050 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-03T21:33:03.699167+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-12-03T21:30:55+00:00",
+      "reserve_in_usd": 2050.3685,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    }
+  ]
+}

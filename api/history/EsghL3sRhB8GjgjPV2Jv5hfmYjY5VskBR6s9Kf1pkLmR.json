@@ -1,0 +1,345 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+  "count": 11,
+  "history": [
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 79.19,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 96.28,
+        "liquidity": 82.15,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "10,457 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,512 : 7,284 (24h)",
+        "Volume per trader $302 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +322% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:10.416449+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 27195.9699,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 76.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.01,
+        "liquidity": 80.97,
+        "momentum_sanity": 36.0
+      },
+      "bull_reasons": [
+        "11,053 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,015 : 7,862 (24h)",
+        "Volume per trader $306 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +207% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:09.768316+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 23471.4116,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 77.53,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.93,
+        "liquidity": 80.43,
+        "momentum_sanity": 27.2
+      },
+      "bull_reasons": [
+        "11,330 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,263 : 8,114 (24h)",
+        "Volume per trader $303 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Price already +180% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:03.441205+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 21948.5063,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 82.13,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.81,
+        "liquidity": 79.41,
+        "momentum_sanity": 52.0
+      },
+      "bull_reasons": [
+        "11,477 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,386 : 8,302 (24h)",
+        "Volume per trader $302 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:58.092257+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 19344.0659,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 83.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.77,
+        "liquidity": 79.96,
+        "momentum_sanity": 56.8
+      },
+      "bull_reasons": [
+        "11,641 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,535 : 8,451 (24h)",
+        "Volume per trader $301 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:02.348937+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 20702.3794,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 81.6,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.66,
+        "liquidity": 77.91,
+        "momentum_sanity": 52.0
+      },
+      "bull_reasons": [
+        "11,810 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,679 : 8,652 (24h)",
+        "Volume per trader $300 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:08.783149+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 16054.0901,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 83.96,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.58,
+        "liquidity": 76.56,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "11,958 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,811 : 8,823 (24h)",
+        "Volume per trader $299 \u2014 inside the organic band",
+        "Price +15.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:04.520938+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 13566.5531,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 84.75,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.53,
+        "liquidity": 76.61,
+        "momentum_sanity": 70.0
+      },
+      "bull_reasons": [
+        "12,051 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,896 : 8,935 (24h)",
+        "Volume per trader $298 \u2014 inside the organic band",
+        "Price +19.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:21.670674+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 13652.7658,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 76.69,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.49,
+        "liquidity": 75.16,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "12,100 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,938 : 9,005 (24h)",
+        "Volume per trader $298 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:01.552214+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 11410.9102,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 76.44,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.43,
+        "liquidity": 74.4,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "12,154 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,982 : 9,089 (24h)",
+        "Volume per trader $297 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 10380.6034,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "base_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "name": "Jordglob / SOL",
+      "score": 70.51,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.15,
+        "liquidity": 72.17,
+        "momentum_sanity": 6.4
+      },
+      "bull_reasons": [
+        "10,924 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 9,363 : 7,950 (24h)",
+        "Volume per trader $242 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "Price -93% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:11.912451+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-12-04T01:05:27+00:00",
+      "reserve_in_usd": 7867.9736,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    }
+  ]
+}

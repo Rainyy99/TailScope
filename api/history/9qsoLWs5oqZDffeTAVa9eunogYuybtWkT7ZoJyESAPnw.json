@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "9qsoLWs5oqZDffeTAVa9eunogYuybtWkT7ZoJyESAPnw",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "9qsoLWs5oqZDffeTAVa9eunogYuybtWkT7ZoJyESAPnw",
+      "base_token_address": "Ee7TR2oxxwBfPn6iKtfgLkUgC86pe3mQWTdr8LrCRwMR",
+      "name": "LEEWAY / SOL",
+      "score": 82.11,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 74.84,
+        "liquidity": 82.31,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 7 : 3 (24h)",
+        "Volume per trader $117 \u2014 inside the organic band",
+        "Price +5.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 10 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:06.315132+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-12-03T23:30:13+00:00",
+      "reserve_in_usd": 27734.9554,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "9qsoLWs5oqZDffeTAVa9eunogYuybtWkT7ZoJyESAPnw",
+      "base_token_address": "Ee7TR2oxxwBfPn6iKtfgLkUgC86pe3mQWTdr8LrCRwMR",
+      "name": "LEEWAY / SOL",
+      "score": 24.43,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 58.86,
+        "liquidity": 0.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 11 : 7 (24h)",
+        "Volume per trader $92 \u2014 inside the organic band",
+        "Price +6.8% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 15 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Reserve is $0 \u2014 no exit liquidity",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped",
+        "RED FLAG: NO_LIQUIDITY"
+      ],
+      "red_flags": [
+        "NO_LIQUIDITY"
+      ],
+      "data_timestamp": "2026-12-04T01:35:38.477278+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-03T23:30:13+00:00",
+      "reserve_in_usd": 0.0,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    }
+  ]
+}

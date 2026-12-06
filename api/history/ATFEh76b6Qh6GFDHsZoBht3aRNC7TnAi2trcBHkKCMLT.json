@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "ATFEh76b6Qh6GFDHsZoBht3aRNC7TnAi2trcBHkKCMLT",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "ATFEh76b6Qh6GFDHsZoBht3aRNC7TnAi2trcBHkKCMLT",
+      "base_token_address": "9CZjKBe54hhHFttWwKZZgmVnavX49YaYcNXSvb7Lpump",
+      "name": "ASSCOIN / hSOL",
+      "score": 63.61,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 86.98,
+        "liquidity": 69.05,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "97 unique traders in 24h",
+        "Buyers lead sellers 95 : 38 (24h)",
+        "Volume per trader $110 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-04T09:33:02.560106+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-04T09:32:05+00:00",
+      "reserve_in_usd": 5334.476,
+      "age_status": "dead",
+      "quote_token_address": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "quote_symbol": "hSOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    }
+  ]
+}

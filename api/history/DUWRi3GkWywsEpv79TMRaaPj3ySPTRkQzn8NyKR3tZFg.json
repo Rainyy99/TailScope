@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "DUWRi3GkWywsEpv79TMRaaPj3ySPTRkQzn8NyKR3tZFg",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "DUWRi3GkWywsEpv79TMRaaPj3ySPTRkQzn8NyKR3tZFg",
+      "base_token_address": "4wggXHnDF1ERZnEKS1TRdZiYrcftY3oDGz83iwreXK38",
+      "name": "L&amp;C / SOL",
+      "score": 52.18,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 72.29,
+        "liquidity": 53.44,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "154 unique traders in 24h",
+        "Buyers lead sellers 112 : 90 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $766 \u2014 any real position moves the price",
+        "Price -79% in 24h \u2014 demand is not holding the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:36.201150+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-04T01:33:27+00:00",
+      "reserve_in_usd": 766.1634,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    }
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+  "count": 27,
+  "history": [
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 93.66,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.6,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "7,271 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,623 \u2014 inside the organic band",
+        "Liquidity $3,500,632 \u2014 exits are feasible",
+        "Price +25.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 209.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 5,980 : 5,600 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:03.441205+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 3500631.6574,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 94.52,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.55,
+        "liquidity": 100.0,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "7,230 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,844 \u2014 inside the organic band",
+        "Liquidity $3,551,239 \u2014 exits are feasible",
+        "Price +29.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 209.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 5,960 : 5,553 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:58.092257+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 3551238.8538,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 96.31,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.62,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "7,296 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,897 \u2014 inside the organic band",
+        "Liquidity $3,587,156 \u2014 exits are feasible",
+        "Price +28.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 209.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 5,988 : 5,616 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:02.348937+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 3587155.7309,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 91.59,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.99,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "5,742 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $4,067 \u2014 inside the organic band",
+        "Liquidity $3,454,149 \u2014 exits are feasible",
+        "Price +0.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 209.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 4,680 : 4,145 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:08.783149+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 3454149.1731,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 93.79,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.86,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "5,607 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $3,923 \u2014 inside the organic band",
+        "Liquidity $3,552,063 \u2014 exits are feasible",
+        "Price +2.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 209.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 4,422 : 4,236 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:04.520938+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 3552063.0911,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 96.44,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.87,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "5,253 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $4,036 \u2014 inside the organic band",
+        "Liquidity $3,521,101 \u2014 exits are feasible",
+        "Price +4.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 209.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 4,135 : 3,967 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:21.670674+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 3521101.1535,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 97.06,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.13,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "6,789 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,596 : 5,207 (24h)",
+        "Volume per trader $3,208 \u2014 inside the organic band",
+        "Liquidity $3,470,910 \u2014 exits are feasible",
+        "Price +0.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 209.8 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:01.552214+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 3470910.1422,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 90.91,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.13,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "6,823 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,586 : 5,199 (24h)",
+        "Volume per trader $3,768 \u2014 inside the organic band",
+        "Liquidity $2,252,412 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 209.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2252412.1562,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 84.54,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.36,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "6,898 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,702 : 5,200 (24h)",
+        "Volume per trader $3,869 \u2014 inside the organic band",
+        "Liquidity $2,161,064 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.0 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:11.912451+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2161064.0617,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 88.68,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.32,
+        "liquidity": 100.0,
+        "momentum_sanity": 57.6
+      },
+      "bull_reasons": [
+        "6,915 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,691 : 5,205 (24h)",
+        "Volume per trader $4,140 \u2014 inside the organic band",
+        "Liquidity $2,212,102 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.0 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.060305+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2212102.0624,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 90.15,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.38,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "6,866 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,676 : 5,164 (24h)",
+        "Volume per trader $4,241 \u2014 inside the organic band",
+        "Liquidity $2,264,783 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:11.977294+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2264782.6604,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 92.76,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.33,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "6,861 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,663 : 5,176 (24h)",
+        "Volume per trader $4,184 \u2014 inside the organic band",
+        "Liquidity $2,286,703 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:26.150413+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2286702.5269,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 85.94,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.28,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "6,722 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,521 : 5,068 (24h)",
+        "Volume per trader $4,201 \u2014 inside the organic band",
+        "Liquidity $2,215,004 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.3 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:15.652299+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2215003.6033,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 87.71,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.3,
+        "liquidity": 100.0,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "7,148 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,948 : 5,453 (24h)",
+        "Volume per trader $3,941 \u2014 inside the organic band",
+        "Liquidity $2,253,904 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.4 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:10.869273+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2253903.944,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 87.7,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.28,
+        "liquidity": 100.0,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "7,076 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,880 : 5,399 (24h)",
+        "Volume per trader $4,121 \u2014 inside the organic band",
+        "Liquidity $2,188,625 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:30.250852+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2188624.9175,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 85.92,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.23,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "7,055 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,850 : 5,397 (24h)",
+        "Volume per trader $4,148 \u2014 inside the organic band",
+        "Liquidity $2,168,721 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:02.693472+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2168721.2203,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 87.38,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.57,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "5,509 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,308 : 4,217 (24h)",
+        "Liquidity $2,456,271 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.6 days"
+      ],
+      "bear_points": [
+        "Volume per trader $5,439 is implausibly high for organic flow \u2014 wash risk"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2456270.6844,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 83.27,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.65,
+        "liquidity": 100.0,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "5,238 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,118 : 4,004 (24h)",
+        "Liquidity $2,443,528 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.7 days"
+      ],
+      "bear_points": [
+        "Volume per trader $5,531 is implausibly high for organic flow \u2014 wash risk"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2443527.6125,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 83.98,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 81.57,
+        "liquidity": 100.0,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "3,095 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Liquidity $2,495,399 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,384 : 2,034 (24h) \u2014 exit pressure",
+        "Volume per trader $8,656 is implausibly high for organic flow \u2014 wash risk"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:01.232256+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2495399.2415,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 84.9,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 82.12,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "3,759 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Liquidity $2,452,738 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 210.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,068 : 2,750 (24h) \u2014 exit pressure",
+        "Volume per trader $5,628 is implausibly high for organic flow \u2014 wash risk"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:58.427376+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2452738.1763,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 90.81,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 81.63,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "3,580 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Liquidity $2,529,382 \u2014 exits are feasible",
+        "Price +0.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 211.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,020 : 2,589 (24h) \u2014 exit pressure",
+        "Volume per trader $5,632 is implausibly high for organic flow \u2014 wash risk"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:25.263253+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2529381.6318,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 80.81,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 75.7,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "3,425 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Liquidity $2,557,118 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 211.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,896 : 2,500 (24h) \u2014 exit pressure",
+        "Volume per trader $5,255 is implausibly high for organic flow \u2014 wash risk"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.059523+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2557118.2042,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 82.12,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 81.84,
+        "liquidity": 100.0,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "3,398 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Liquidity $2,528,875 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 211.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,859 : 2,500 (24h) \u2014 exit pressure",
+        "Volume per trader $5,188 is implausibly high for organic flow \u2014 wash risk"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:05.740709+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2528874.5962,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 89.25,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.59,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "3,987 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $4,373 \u2014 inside the organic band",
+        "Liquidity $2,536,684 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 211.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,248 : 3,037 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:04.262834+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2536683.8191,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 91.79,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.39,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "4,105 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $4,187 \u2014 inside the organic band",
+        "Liquidity $2,518,429 \u2014 exits are feasible",
+        "Price +1.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 211.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,387 : 3,112 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:07.537277+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2518429.1878,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 96.01,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.02,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "3,543 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $4,657 \u2014 inside the organic band",
+        "Liquidity $2,581,886 \u2014 exits are feasible",
+        "Price +0.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 211.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,890 : 2,567 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.893111+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2581886.1821,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "name": "ZEC / SOL",
+      "score": 91.57,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.95,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "3,496 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $4,637 \u2014 inside the organic band",
+        "Liquidity $2,609,913 \u2014 exits are feasible",
+        "Price +6.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 211.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,859 : 2,525 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-05-09T02:35:31+00:00",
+      "reserve_in_usd": 2609912.8802,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
+    }
+  ]
+}

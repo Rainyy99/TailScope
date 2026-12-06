@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "HV67vfcoQA3WcBWtENC19hYduhyW55k7sdFPwQoGZbAg",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "HV67vfcoQA3WcBWtENC19hYduhyW55k7sdFPwQoGZbAg",
+      "base_token_address": "2VGPWTc7uFE8FHb4SGAQtmtApH86oLRYyyaUaJNAamZG",
+      "name": "ASSCOIN / hSOL",
+      "score": 38.46,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 56.98,
+        "liquidity": 62.56,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $193 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,381 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-04T09:33:02.560106+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-04T09:32:06+00:00",
+      "reserve_in_usd": 2380.5586,
+      "age_status": "dead",
+      "quote_token_address": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "quote_symbol": "hSOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    }
+  ]
+}

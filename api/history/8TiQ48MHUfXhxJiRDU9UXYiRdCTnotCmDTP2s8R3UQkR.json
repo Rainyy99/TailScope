@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "8TiQ48MHUfXhxJiRDU9UXYiRdCTnotCmDTP2s8R3UQkR",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "8TiQ48MHUfXhxJiRDU9UXYiRdCTnotCmDTP2s8R3UQkR",
+      "base_token_address": "4sna4Vaf4FJ7PRLymFDzmvenxh5oyP3r4HxifaxtnDkv",
+      "name": "RIMBA / SOL",
+      "score": 85.53,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.71,
+        "liquidity": 77.26,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "98 unique traders in 24h",
+        "Buyers lead sellers 94 : 48 (24h)",
+        "Volume per trader $215 \u2014 inside the organic band",
+        "Price +24.1% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:01.393990+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-04T13:29:39+00:00",
+      "reserve_in_usd": 14813.1164,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "8qrunxewkXdzFCsVWyeeHCdEJibVxsfexWZPMTYvppjo",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "8qrunxewkXdzFCsVWyeeHCdEJibVxsfexWZPMTYvppjo",
+      "base_token_address": "HFS1w43SKrw8z9KjEaZzRjsfTotJSkNXhbMvwyBxpump",
+      "name": "QBIT / SOL",
+      "score": 49.27,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 72.37,
+        "liquidity": 72.28,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 17 : 12 (24h)",
+        "Volume per trader $406 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 17 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Price already +175% in 24h \u2014 late entries chase the top",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-03T19:33:05.474955+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-12-03T19:31:41+00:00",
+      "reserve_in_usd": 7967.8391,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    }
+  ]
+}

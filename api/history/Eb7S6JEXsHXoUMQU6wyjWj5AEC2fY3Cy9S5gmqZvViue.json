@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "Eb7S6JEXsHXoUMQU6wyjWj5AEC2fY3Cy9S5gmqZvViue",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "Eb7S6JEXsHXoUMQU6wyjWj5AEC2fY3Cy9S5gmqZvViue",
+      "base_token_address": "ECSNe9bZZdA8g2TpFJyiFaibtMAn7ZjaXJDDtF1LAZZr",
+      "name": "0X10\u2070\u02e3\u1d9c / SOL",
+      "score": 0.0,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 84.97,
+        "liquidity": 0.0,
+        "momentum_sanity": 8.0
+      },
+      "bull_reasons": [
+        "79 unique traders in 24h",
+        "Buyers lead sellers 79 : 35 (24h)",
+        "Volume per trader $204 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Reserve is $0 \u2014 no exit liquidity",
+        "Price already +1,064% in 24h \u2014 late entries chase the top",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: NO_LIQUIDITY",
+        "RED FLAG: INFANT_PUMP",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "NO_LIQUIDITY",
+        "INFANT_PUMP",
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-04T05:33:09.529536+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-04T05:30:50+00:00",
+      "reserve_in_usd": 0.0,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    }
+  ]
+}

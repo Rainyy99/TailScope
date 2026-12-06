@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "8mNMA5NsRFJ5cu6eH6PLZqYEU189QML5fdogy3EaJHrU",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "8mNMA5NsRFJ5cu6eH6PLZqYEU189QML5fdogy3EaJHrU",
+      "base_token_address": "3QY3KVoSiK6D91khsLFCvSqR3oCDD5RZkM8gNXFzsbYw",
+      "name": "OPCAT / SOL",
+      "score": 73.37,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 64.28,
+        "liquidity": 70.77,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 11 : 3 (24h)",
+        "Price +0.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.47 \u2014 dust-sized trades, no real size behind demand",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:06.315132+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-12-03T23:30:15+00:00",
+      "reserve_in_usd": 6609.5938,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "8mNMA5NsRFJ5cu6eH6PLZqYEU189QML5fdogy3EaJHrU",
+      "base_token_address": "3QY3KVoSiK6D91khsLFCvSqR3oCDD5RZkM8gNXFzsbYw",
+      "name": "OPCAT / SOL",
+      "score": 24.78,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 65.5,
+        "liquidity": 10.09,
+        "momentum_sanity": 20.0
+      },
+      "bull_reasons": [
+        "108 unique traders in 24h",
+        "Buyers lead sellers 104 : 91 (24h)",
+        "Volume per trader $102 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Liquidity only $3 \u2014 any real position moves the price",
+        "Price -100% in 24h \u2014 demand is not holding the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-04T01:35:38.477278+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-03T23:30:15+00:00",
+      "reserve_in_usd": 2.5034,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    }
+  ]
+}

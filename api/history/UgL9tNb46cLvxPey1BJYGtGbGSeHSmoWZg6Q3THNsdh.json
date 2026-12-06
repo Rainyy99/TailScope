@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "UgL9tNb46cLvxPey1BJYGtGbGSeHSmoWZg6Q3THNsdh",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "UgL9tNb46cLvxPey1BJYGtGbGSeHSmoWZg6Q3THNsdh",
+      "base_token_address": "A1KkJHktCbeDTsRghv1J8B78DtLbktjFjTF3qqwwsUqL",
+      "name": "FSD / TSLAx",
+      "score": 43.31,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 66.52,
+        "liquidity": 62.83,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 2 : 1 (24h)",
+        "Volume per trader $139 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,461 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-04T03:33:00.463774+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-04T03:31:31+00:00",
+      "reserve_in_usd": 2460.8607,
+      "age_status": "dead",
+      "quote_token_address": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "quote_symbol": "TSLAx",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    }
+  ]
+}

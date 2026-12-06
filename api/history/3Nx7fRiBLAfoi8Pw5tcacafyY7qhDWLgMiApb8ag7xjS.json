@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "3Nx7fRiBLAfoi8Pw5tcacafyY7qhDWLgMiApb8ag7xjS",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "3Nx7fRiBLAfoi8Pw5tcacafyY7qhDWLgMiApb8ag7xjS",
+      "base_token_address": "GrY2wrMBVKxFSBJ6zstA8vQwhYC4SGhAC8T4aaibXmMg",
+      "name": "Jordglob / SOL",
+      "score": 77.87,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 68.22,
+        "liquidity": 79.19,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "103 unique traders in 24h",
+        "Buyers lead sellers 76 : 73 (24h)",
+        "Price +15.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:09.529536+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-04T05:31:14+00:00",
+      "reserve_in_usd": 18825.7336,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    }
+  ]
+}

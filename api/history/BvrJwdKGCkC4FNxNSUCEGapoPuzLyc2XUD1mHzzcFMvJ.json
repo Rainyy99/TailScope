@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "BvrJwdKGCkC4FNxNSUCEGapoPuzLyc2XUD1mHzzcFMvJ",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "BvrJwdKGCkC4FNxNSUCEGapoPuzLyc2XUD1mHzzcFMvJ",
+      "base_token_address": "GSLLwzDSGJx94iNKPnt8wAAS3fCmsko1fNnxPsPPpump",
+      "name": "Totem / Jordglob",
+      "score": 80.16,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.88,
+        "liquidity": 60.75,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 13 : 2 (24h)",
+        "Volume per trader $57 \u2014 inside the organic band",
+        "Price +18.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,901 \u2014 any real position moves the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:00.463774+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-04T03:31:36+00:00",
+      "reserve_in_usd": 1900.9481,
+      "age_status": "dead",
+      "quote_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "quote_symbol": "Jordglob",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "BvrJwdKGCkC4FNxNSUCEGapoPuzLyc2XUD1mHzzcFMvJ",
+      "base_token_address": "GSLLwzDSGJx94iNKPnt8wAAS3fCmsko1fNnxPsPPpump",
+      "name": "Totem / Jordglob",
+      "score": 52.73,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 52.76,
+        "liquidity": 57.44,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Volume per trader $92 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 14 : 13 (24h) \u2014 exit pressure",
+        "Liquidity only $1,259 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:11.256935+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-04T03:31:36+00:00",
+      "reserve_in_usd": 1259.0083,
+      "age_status": "dead",
+      "quote_token_address": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "quote_symbol": "Jordglob",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    }
+  ]
+}

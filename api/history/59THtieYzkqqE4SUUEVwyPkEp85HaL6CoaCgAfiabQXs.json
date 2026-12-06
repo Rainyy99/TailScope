@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "59THtieYzkqqE4SUUEVwyPkEp85HaL6CoaCgAfiabQXs",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "59THtieYzkqqE4SUUEVwyPkEp85HaL6CoaCgAfiabQXs",
+      "base_token_address": "DCcaKRJ2TtMMmtChwUZXtVH6R7AporQbHmU3iykdCig3",
+      "name": "MTC / SOL",
+      "score": 24.67,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 79.32,
+        "liquidity": 0.02,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "64 unique traders in 24h",
+        "Buyers lead sellers 62 : 43 (24h)",
+        "Volume per trader $131 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $0 \u2014 any real position moves the price",
+        "Price -100% in 24h \u2014 demand is not holding the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: THIN_LIQUIDITY_CHURN"
+      ],
+      "red_flags": [
+        "THIN_LIQUIDITY_CHURN"
+      ],
+      "data_timestamp": "2026-12-04T03:33:00.463774+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-04T03:31:28+00:00",
+      "reserve_in_usd": 0.002638201497,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    }
+  ]
+}

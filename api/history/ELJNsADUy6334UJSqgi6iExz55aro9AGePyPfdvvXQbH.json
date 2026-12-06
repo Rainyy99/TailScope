@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "ELJNsADUy6334UJSqgi6iExz55aro9AGePyPfdvvXQbH",
+  "count": 2,
+  "history": [
+    {
+      "pool_address": "ELJNsADUy6334UJSqgi6iExz55aro9AGePyPfdvvXQbH",
+      "base_token_address": "5zSNeJQCpSXfZHXtATzjnt2CzwXFnB14KuKJ3pbbpump",
+      "name": "\u9ea6 / SOL",
+      "score": 78.82,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 80.05,
+        "liquidity": 62.64,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 7 (24h)",
+        "Volume per trader $75 \u2014 inside the organic band",
+        "Price +18.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,405 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:02.560106+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-04T09:32:05+00:00",
+      "reserve_in_usd": 2405.1031,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "ELJNsADUy6334UJSqgi6iExz55aro9AGePyPfdvvXQbH",
+      "base_token_address": "5zSNeJQCpSXfZHXtATzjnt2CzwXFnB14KuKJ3pbbpump",
+      "name": "\u9ea6 / SOL",
+      "score": 59.6,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 68.83,
+        "liquidity": 59.42,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "51 unique traders in 24h",
+        "Buyers lead sellers 49 : 46 (24h)",
+        "Volume per trader $83 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Liquidity only $1,612 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:59.116998+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-04T09:32:05+00:00",
+      "reserve_in_usd": 1611.7451,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "44iHaquju7r6p7EjjAUQYdsa42i3uDjmCCMk9hSnXKbr",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "44iHaquju7r6p7EjjAUQYdsa42i3uDjmCCMk9hSnXKbr",
+      "base_token_address": "By5e2iGT3aAwyTvLazzZNy7Ampi5k1CyC3Fn79SkZt7w",
+      "name": "BCAT / SOL",
+      "score": 12.32,
+      "label": "AVOID",
+      "sub_scores": {
+        "demand_proof": 66.73,
+        "liquidity": 7.85,
+        "momentum_sanity": 8.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 8 : 1 (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Volume per trader only $0.12 \u2014 dust-sized trades, no real size behind demand",
+        "Liquidity only $2 \u2014 any real position moves the price",
+        "Price already +5,527% in 24h \u2014 late entries chase the top",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "INFANT_PUMP",
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-03T15:32:57.501773+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-12-03T15:31:04+00:00",
+      "reserve_in_usd": 1.6532,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    }
+  ]
+}

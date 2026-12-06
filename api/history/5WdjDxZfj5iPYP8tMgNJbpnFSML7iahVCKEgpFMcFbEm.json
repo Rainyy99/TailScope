@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "5WdjDxZfj5iPYP8tMgNJbpnFSML7iahVCKEgpFMcFbEm",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "5WdjDxZfj5iPYP8tMgNJbpnFSML7iahVCKEgpFMcFbEm",
+      "base_token_address": "A9X5MjRc6dLhMB1A6mgxvHsE4X37U67vAdxTGUaMcYoP",
+      "name": "SWOLF / STRK",
+      "score": 32.66,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 43.65,
+        "liquidity": 65.45,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Volume per trader $195 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 1 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 1 : 0 (24h) \u2014 exit pressure",
+        "Liquidity only $3,409 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-03T17:33:15.468354+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-12-03T17:32:27+00:00",
+      "reserve_in_usd": 3409.0684,
+      "age_status": "dead",
+      "quote_token_address": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+      "quote_symbol": "STRK",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "varH9YsS8kAxhon8zLJrZ9xa6Dpv4YPXU58VtqoQoLA",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "varH9YsS8kAxhon8zLJrZ9xa6Dpv4YPXU58VtqoQoLA",
+      "base_token_address": "8EbKv5HoeSNJGGUjWbqhpnrciyx47ErAnTNPraSwpump",
+      "name": "$BW / SOL",
+      "score": 41.18,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 68.63,
+        "liquidity": 67.54,
+        "momentum_sanity": 8.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 11 : 9 (24h)",
+        "Volume per trader $360 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 11 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $4,425 \u2014 any real position moves the price",
+        "Price already +521% in 24h \u2014 late entries chase the top",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-04T01:35:36.201150+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-04T01:33:47+00:00",
+      "reserve_in_usd": 4425.07973049562,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    }
+  ]
+}

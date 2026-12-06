@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "43wPSBPcsLR2o22G3xnMaD732w2NTmy7Ar2r7tR1DZfK",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "43wPSBPcsLR2o22G3xnMaD732w2NTmy7Ar2r7tR1DZfK",
+      "base_token_address": "DgP5Cv6TysHbRtyKHpDcAVjyGduVFXto5j8jHDWB1iHA",
+      "name": "CHICK / SOL",
+      "score": 75.48,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 84.17,
+        "liquidity": 63.32,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 38 : 12 (24h)",
+        "Volume per trader $50 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 38 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,616 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:01.393990+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-04T13:30:09+00:00",
+      "reserve_in_usd": 2615.8962,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    }
+  ]
+}

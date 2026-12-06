@@ -1,0 +1,408 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+  "count": 13,
+  "history": [
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 78.9,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 81.11,
+        "liquidity": 61.16,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 13 : 3 (24h)",
+        "Volume per trader $75 \u2014 inside the organic band",
+        "Price +7.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 13 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,001 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:06.315132+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 2000.6047,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 54.98,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 55.92,
+        "liquidity": 59.66,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,659 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:38.477278+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1659.2489,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 54.97,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 55.92,
+        "liquidity": 59.63,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,655 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:03.678440+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1654.5909,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 54.92,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 55.92,
+        "liquidity": 59.46,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,620 \u2014 any real position moves the price",
+        "Activity in only 2/6 windows \u2014 one burst, not sustained demand",
+        "No traders in the last hour despite 6h activity \u2014 momentum has stopped"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:11.256935+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1619.878,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 57.0,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.92,
+        "liquidity": 59.45,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,617 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:12.105659+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1617.269,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 56.98,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.92,
+        "liquidity": 59.39,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,605 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:04.275304+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1605.3642,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 56.98,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.92,
+        "liquidity": 59.41,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,609 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:59.116998+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1608.8347,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 56.94,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.92,
+        "liquidity": 59.27,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,582 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:03.142127+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1582.0891,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 56.9,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.92,
+        "liquidity": 59.13,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,555 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:10.341586+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1554.7706,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 56.88,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.92,
+        "liquidity": 59.08,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,545 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:05.577708+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1545.4989,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 56.83,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.92,
+        "liquidity": 58.89,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,508 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:23.118685+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1508.0014,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 56.77,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 51.92,
+        "liquidity": 58.69,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 20 : 19 (24h)",
+        "Volume per trader $112 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 20 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,472 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:02.363978+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1472.4016,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "5UR8PP4uvrcexWVcKA8wEFzCnBXfWNT3A1M95VvqEnEx",
+      "base_token_address": "32Z7rNEuNTCXsAitBVCwNv5LrmA5sBrXnBDkWEtFpump",
+      "name": "s/acc / SOL",
+      "score": 48.81,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 31.52,
+        "liquidity": 58.17,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Volume per trader $118 \u2014 inside the organic band",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "Only 3 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 3 : 1 (24h) \u2014 exit pressure",
+        "Liquidity only $1,379 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:07.728620+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-12-03T23:30:06+00:00",
+      "reserve_in_usd": 1379.228,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    }
+  ]
+}
