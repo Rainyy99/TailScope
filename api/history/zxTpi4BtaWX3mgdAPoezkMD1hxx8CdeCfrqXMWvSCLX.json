@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-  "count": 20,
+  "count": 56,
   "history": [
     {
       "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
@@ -424,7 +424,7 @@
       "verdict_at": "2026-12-03T03:33:11.263975+00:00",
       "pool_created_at": "2026-08-12T10:51:40+00:00",
       "reserve_in_usd": 668849.2204,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T03:33:11.263975+00:00"
@@ -457,7 +457,7 @@
       "verdict_at": "2026-12-03T05:33:11.272007+00:00",
       "pool_created_at": "2026-08-12T10:51:40+00:00",
       "reserve_in_usd": 596053.2705,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
@@ -490,7 +490,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-08-12T10:51:40+00:00",
       "reserve_in_usd": 594742.0086,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -523,7 +523,7 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-08-12T10:51:40+00:00",
       "reserve_in_usd": 592966.8981,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
@@ -556,7 +556,7 @@
       "verdict_at": "2026-12-03T07:33:03.689571+00:00",
       "pool_created_at": "2026-08-12T10:51:40+00:00",
       "reserve_in_usd": 562866.4849,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
@@ -589,7 +589,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-08-12T10:51:40+00:00",
       "reserve_in_usd": 560336.0317,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -622,7 +622,7 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-08-12T10:51:40+00:00",
       "reserve_in_usd": 519588.2774,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
@@ -655,10 +655,1156 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-08-12T10:51:40+00:00",
       "reserve_in_usd": 533890.0272,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 94.99,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.5,
+        "liquidity": 100.0,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "15,549 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 11,939 : 11,765 (24h)",
+        "Volume per trader $695 \u2014 inside the organic band",
+        "Liquidity $585,048 \u2014 exits are feasible",
+        "Price +27.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T15:32:58.553261+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 585047.5149,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 95.02,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.56,
+        "liquidity": 100.0,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "15,654 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 12,073 : 11,827 (24h)",
+        "Volume per trader $695 \u2014 inside the organic band",
+        "Liquidity $588,807 \u2014 exits are feasible",
+        "Price +7.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.3 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:16.309629+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 588807.3152,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 97.0,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.01,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "16,982 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 13,348 : 12,555 (24h)",
+        "Volume per trader $649 \u2014 inside the organic band",
+        "Liquidity $611,377 \u2014 exits are feasible",
+        "Price +10.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.4 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T19:33:06.661905+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 611376.7276,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 89.91,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.9,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "15,127 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 11,616 : 11,039 (24h)",
+        "Volume per trader $619 \u2014 inside the organic band",
+        "Liquidity $632,734 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.4 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T21:33:04.994252+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 632733.9084,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 90.73,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.78,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "13,542 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 10,204 : 9,806 (24h)",
+        "Volume per trader $617 \u2014 inside the organic band",
+        "Liquidity $618,606 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:07.531720+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 618605.6795,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 85.45,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.29,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "11,553 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $606 \u2014 inside the organic band",
+        "Liquidity $604,182 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 8,418 : 8,384 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:37.346747+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 604182.1196,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 84.11,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.49,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "9,407 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,722 : 6,627 (24h)",
+        "Volume per trader $627 \u2014 inside the organic band",
+        "Liquidity $593,304 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.7 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:02.678923+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 593304.0502,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 84.19,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.66,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "8,569 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,166 : 5,990 (24h)",
+        "Volume per trader $614 \u2014 inside the organic band",
+        "Liquidity $592,730 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.8 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:10.416449+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 592730.451,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 89.9,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.87,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "8,115 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,925 : 5,645 (24h)",
+        "Volume per trader $560 \u2014 inside the organic band",
+        "Liquidity $600,111 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:09.768316+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 600110.9461,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 89.99,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.05,
+        "liquidity": 100.0,
+        "momentum_sanity": 64.8
+      },
+      "bull_reasons": [
+        "7,818 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,779 : 5,419 (24h)",
+        "Volume per trader $493 \u2014 inside the organic band",
+        "Liquidity $583,581 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 113.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:03.441205+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 583581.0844,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 97.1,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.2,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "7,463 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,588 : 5,170 (24h)",
+        "Volume per trader $437 \u2014 inside the organic band",
+        "Liquidity $587,112 \u2014 exits are feasible",
+        "Price +0.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.0 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:58.092257+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 587112.0421,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 92.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.34,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "7,185 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,459 : 4,988 (24h)",
+        "Volume per trader $394 \u2014 inside the organic band",
+        "Liquidity $578,629 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:02.348937+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 578629.2822,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 86.02,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.45,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "7,062 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,416 : 4,897 (24h)",
+        "Volume per trader $388 \u2014 inside the organic band",
+        "Liquidity $540,018 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:08.783149+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 540018.2175,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 84.55,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.39,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "6,744 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,139 : 4,671 (24h)",
+        "Volume per trader $410 \u2014 inside the organic band",
+        "Liquidity $522,304 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.3 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:04.520938+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 522303.8676,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 83.83,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.94,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "5,153 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $516 \u2014 inside the organic band",
+        "Liquidity $502,727 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,692 : 3,563 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:21.670674+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 502726.5521,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 83.96,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.21,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "4,894 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $583 \u2014 inside the organic band",
+        "Liquidity $469,863 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,525 : 3,487 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:01.552214+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 469863.1584,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 83.97,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.22,
+        "liquidity": 100.0,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "4,869 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $690 \u2014 inside the organic band",
+        "Liquidity $446,966 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,486 : 3,452 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 446965.8619,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 85.48,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.37,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "4,823 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,431 : 3,419 (24h)",
+        "Volume per trader $721 \u2014 inside the organic band",
+        "Liquidity $443,338 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.6 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:11.912451+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 443337.6319,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 89.8,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.19,
+        "liquidity": 100.0,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "4,417 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $766 \u2014 inside the organic band",
+        "Liquidity $463,595 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,105 : 3,066 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.060305+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 463595.0316,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 88.06,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.25,
+        "liquidity": 100.0,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "4,495 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $772 \u2014 inside the organic band",
+        "Liquidity $463,731 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,167 : 3,142 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:11.977294+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 463731.1095,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 89.86,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.32,
+        "liquidity": 100.0,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "4,429 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $775 \u2014 inside the organic band",
+        "Liquidity $441,416 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,119 : 3,114 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:26.150413+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 441415.7756,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 88.06,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.24,
+        "liquidity": 100.0,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "4,236 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $777 \u2014 inside the organic band",
+        "Liquidity $440,737 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 114.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,976 : 2,952 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:15.652299+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 440737.4296,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 87.21,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.3,
+        "liquidity": 100.0,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "4,195 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $780 \u2014 inside the organic band",
+        "Liquidity $431,618 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,928 : 2,920 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:10.869273+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 431617.7014,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 87.23,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.34,
+        "liquidity": 100.0,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "4,031 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 2,796 : 2,794 (24h)",
+        "Volume per trader $804 \u2014 inside the organic band",
+        "Liquidity $408,512 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:30.250852+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 408512.3297,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 85.44,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.28,
+        "liquidity": 100.0,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "3,953 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $793 \u2014 inside the organic band",
+        "Liquidity $415,192 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,741 : 2,729 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:02.693472+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 415191.6547,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 92.25,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.31,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "3,988 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $729 \u2014 inside the organic band",
+        "Liquidity $427,737 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,798 : 2,792 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 427736.7022,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 90.49,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.3,
+        "liquidity": 100.0,
+        "momentum_sanity": 69.2
+      },
+      "bull_reasons": [
+        "3,788 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $685 \u2014 inside the organic band",
+        "Liquidity $413,405 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,642 : 2,635 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 413404.5347,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 96.27,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.54,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "2,833 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $734 \u2014 inside the organic band",
+        "Liquidity $414,437 \u2014 exits are feasible",
+        "Price +9.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,893 : 1,763 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:01.232256+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 414436.8325,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 94.01,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.29,
+        "liquidity": 100.0,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "2,678 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $536 \u2014 inside the organic band",
+        "Liquidity $407,314 \u2014 exits are feasible",
+        "Price +10.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,727 : 1,720 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:58.427376+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 407313.6091,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 96.4,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.79,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "2,567 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $481 \u2014 inside the organic band",
+        "Liquidity $430,228 \u2014 exits are feasible",
+        "Price +20.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,703 : 1,621 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:25.263253+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 430228.22,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 96.43,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.86,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "2,493 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $450 \u2014 inside the organic band",
+        "Liquidity $442,806 \u2014 exits are feasible",
+        "Price +16.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,657 : 1,588 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.059523+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 442805.8729,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 96.54,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.08,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "2,320 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $428 \u2014 inside the organic band",
+        "Liquidity $441,198 \u2014 exits are feasible",
+        "Price +15.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,523 : 1,488 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:07.363260+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 441197.6347,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 92.26,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.33,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "2,337 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $417 \u2014 inside the organic band",
+        "Liquidity $417,731 \u2014 exits are feasible",
+        "Price +8.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:05.148840+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 417731.1374,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 92.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.47,
+        "liquidity": 100.0,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "2,336 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 1,520 : 1,502 (24h)",
+        "Volume per trader $400 \u2014 inside the organic band",
+        "Liquidity $417,580 \u2014 exits are feasible",
+        "Price +8.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 115.9 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:08.289587+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 417580.1428,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 96.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.01,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "2,385 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $411 \u2014 inside the organic band",
+        "Liquidity $445,783 \u2014 exits are feasible",
+        "Price +25.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 116.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,572 : 1,527 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.160551+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 445783.0935,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK / SOL",
+      "score": 96.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 92.99,
+        "liquidity": 100.0,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "2,390 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $419 \u2014 inside the organic band",
+        "Liquidity $451,085 \u2014 exits are feasible",
+        "Price +29.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 116.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,579 : 1,531 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:22.188187+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-08-12T10:51:40+00:00",
+      "reserve_in_usd": 451085.4408,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
     }
   ]
 }

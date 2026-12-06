@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "HQVxCaNTZdHJwWPhBvABFheFgV1uUJT6X89k9WdttTot",
-  "count": 7,
+  "count": 12,
   "history": [
     {
       "pool_address": "HQVxCaNTZdHJwWPhBvABFheFgV1uUJT6X89k9WdttTot",
@@ -65,7 +65,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-12-02T21:31:49+00:00",
       "reserve_in_usd": 1996.0676,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_symbol": "STONK",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -95,7 +95,7 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-02T21:31:49+00:00",
       "reserve_in_usd": 1996.0676,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_symbol": "STONK",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
@@ -125,7 +125,7 @@
       "verdict_at": "2026-12-03T07:33:03.689571+00:00",
       "pool_created_at": "2026-12-02T21:31:49+00:00",
       "reserve_in_usd": 1913.0572,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_symbol": "STONK",
       "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
@@ -155,7 +155,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-12-02T21:31:49+00:00",
       "reserve_in_usd": 1922.4152,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_symbol": "STONK",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -185,7 +185,7 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-12-02T21:31:49+00:00",
       "reserve_in_usd": 1859.8008,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_symbol": "STONK",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
@@ -215,10 +215,159 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-12-02T21:31:49+00:00",
       "reserve_in_usd": 1844.8498,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_symbol": "STONK",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "HQVxCaNTZdHJwWPhBvABFheFgV1uUJT6X89k9WdttTot",
+      "base_token_address": "GiDLusqneDxNLzXCm9PrQBmKVnyNu9uAq1LN6YWfpori",
+      "name": "HEHE / STONK",
+      "score": 57.59,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.45,
+        "liquidity": 60.89,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $80 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,935 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T15:32:59.424379+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-12-02T21:31:49+00:00",
+      "reserve_in_usd": 1934.9066,
+      "age_status": "dead",
+      "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quote_symbol": "STONK",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "HQVxCaNTZdHJwWPhBvABFheFgV1uUJT6X89k9WdttTot",
+      "base_token_address": "GiDLusqneDxNLzXCm9PrQBmKVnyNu9uAq1LN6YWfpori",
+      "name": "HEHE / STONK",
+      "score": 57.63,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.45,
+        "liquidity": 61.02,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $80 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,966 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:17.442567+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-12-02T21:31:49+00:00",
+      "reserve_in_usd": 1966.3493,
+      "age_status": "dead",
+      "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quote_symbol": "STONK",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "HQVxCaNTZdHJwWPhBvABFheFgV1uUJT6X89k9WdttTot",
+      "base_token_address": "GiDLusqneDxNLzXCm9PrQBmKVnyNu9uAq1LN6YWfpori",
+      "name": "HEHE / STONK",
+      "score": 57.58,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.45,
+        "liquidity": 60.86,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $80 \u2014 inside the organic band"
+      ],
+      "bear_points": [
+        "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,926 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T19:33:07.647922+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-12-02T21:31:49+00:00",
+      "reserve_in_usd": 1926.4152,
+      "age_status": "dead",
+      "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quote_symbol": "STONK",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "HQVxCaNTZdHJwWPhBvABFheFgV1uUJT6X89k9WdttTot",
+      "base_token_address": "GiDLusqneDxNLzXCm9PrQBmKVnyNu9uAq1LN6YWfpori",
+      "name": "HEHE / STONK",
+      "score": 57.67,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.45,
+        "liquidity": 61.14,
+        "momentum_sanity": 78.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $80 \u2014 inside the organic band",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "Only 9 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,995 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T21:33:06.038859+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-12-02T21:31:49+00:00",
+      "reserve_in_usd": 1995.4987,
+      "age_status": "dead",
+      "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quote_symbol": "STONK",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "HQVxCaNTZdHJwWPhBvABFheFgV1uUJT6X89k9WdttTot",
+      "base_token_address": "GiDLusqneDxNLzXCm9PrQBmKVnyNu9uAq1LN6YWfpori",
+      "name": "HEHE / STONK",
+      "score": 0.0,
+      "label": "INSUFFICIENT_DATA",
+      "sub_scores": {
+        "demand_proof": 0.0,
+        "liquidity": 61.14,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Zero unique traders in 24h \u2014 no demand evidence at all",
+        "Liquidity only $1,995 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:08.265199+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-12-02T21:31:49+00:00",
+      "reserve_in_usd": 1994.5618,
+      "age_status": "dead",
+      "quote_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quote_symbol": "STONK",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
     }
   ]
 }
