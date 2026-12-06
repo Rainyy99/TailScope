@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-  "count": 10,
+  "count": 46,
   "history": [
     {
       "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
@@ -98,7 +98,7 @@
       "verdict_at": "2026-12-03T03:33:11.263975+00:00",
       "pool_created_at": "2026-11-19T20:53:29+00:00",
       "reserve_in_usd": 79973.4123,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T03:33:11.263975+00:00"
@@ -130,7 +130,7 @@
       "verdict_at": "2026-12-03T05:33:11.272007+00:00",
       "pool_created_at": "2026-11-19T20:53:29+00:00",
       "reserve_in_usd": 71612.5526,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:33:11.272007+00:00"
@@ -162,7 +162,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-11-19T20:53:29+00:00",
       "reserve_in_usd": 70004.4816,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -194,7 +194,7 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-11-19T20:53:29+00:00",
       "reserve_in_usd": 70451.9547,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
@@ -226,7 +226,7 @@
       "verdict_at": "2026-12-03T07:33:03.689571+00:00",
       "pool_created_at": "2026-11-19T20:53:29+00:00",
       "reserve_in_usd": 66365.1838,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
@@ -258,7 +258,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-11-19T20:53:29+00:00",
       "reserve_in_usd": 67198.4593,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -290,7 +290,7 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-11-19T20:53:29+00:00",
       "reserve_in_usd": 65326.8384,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
@@ -322,10 +322,1144 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-11-19T20:53:29+00:00",
       "reserve_in_usd": 67237.4592,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 90.03,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.72,
+        "liquidity": 89.78,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "1,196 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $228 \u2014 inside the organic band",
+        "Liquidity $70,162 \u2014 exits are feasible",
+        "Price +1.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 13.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 866 : 798 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T15:32:58.553261+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 70161.6436,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 90.65,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.39,
+        "liquidity": 90.72,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "1,314 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $229 \u2014 inside the organic band",
+        "Liquidity $78,862 \u2014 exits are feasible",
+        "Price +37.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 13.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 939 : 879 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:16.309629+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 78861.732,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 92.25,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.3,
+        "liquidity": 90.32,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,307 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $231 \u2014 inside the organic band",
+        "Liquidity $75,030 \u2014 exits are feasible",
+        "Price +33.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 13.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 942 : 877 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T19:33:06.661905+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 75029.6075,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 93.04,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.1,
+        "liquidity": 91.63,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,341 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $215 \u2014 inside the organic band",
+        "Liquidity $88,316 \u2014 exits are feasible",
+        "Price +14.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 938 : 927 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T21:33:04.994252+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 88316.4783,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 91.01,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.98,
+        "liquidity": 90.93,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "1,265 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 871 : 867 (24h)",
+        "Volume per trader $211 \u2014 inside the organic band",
+        "Liquidity $81,015 \u2014 exits are feasible",
+        "Price +12.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:07.531720+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 81014.9699,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 92.7,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.64,
+        "liquidity": 91.26,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,250 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $212 \u2014 inside the organic band",
+        "Liquidity $84,367 \u2014 exits are feasible",
+        "Price +7.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 864 : 847 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:37.346747+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 84366.6998,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 82.24,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.63,
+        "liquidity": 90.54,
+        "momentum_sanity": 48.8
+      },
+      "bull_reasons": [
+        "1,239 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $213 \u2014 inside the organic band",
+        "Liquidity $77,096 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 864 : 850 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:02.678923+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 77095.9551,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 89.47,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.67,
+        "liquidity": 90.9,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "1,223 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $204 \u2014 inside the organic band",
+        "Liquidity $80,643 \u2014 exits are feasible",
+        "Price +29.4% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 876 : 795 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:10.416449+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 80643.0358,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 89.27,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.25,
+        "liquidity": 90.95,
+        "momentum_sanity": 86.8
+      },
+      "bull_reasons": [
+        "1,195 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $200 \u2014 inside the organic band",
+        "Liquidity $81,225 \u2014 exits are feasible",
+        "Price +43.7% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 860 : 760 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:09.768316+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 81224.8862,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 87.83,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.87,
+        "liquidity": 91.52,
+        "momentum_sanity": 77.2
+      },
+      "bull_reasons": [
+        "1,255 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $221 \u2014 inside the organic band",
+        "Liquidity $87,172 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 899 : 821 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:03.441205+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 87172.4802,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 92.29,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.99,
+        "liquidity": 90.98,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,265 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $231 \u2014 inside the organic band",
+        "Liquidity $81,456 \u2014 exits are feasible",
+        "Price +44.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 908 : 835 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:58.092257+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 81455.8264,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 92.26,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.04,
+        "liquidity": 90.81,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,233 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $233 \u2014 inside the organic band",
+        "Liquidity $79,791 \u2014 exits are feasible",
+        "Price +43.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 876 : 819 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:02.348937+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 79790.7937,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 89.71,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.14,
+        "liquidity": 91.48,
+        "momentum_sanity": 86.0
+      },
+      "bull_reasons": [
+        "1,259 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $239 \u2014 inside the organic band",
+        "Liquidity $86,697 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 904 : 844 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:08.783149+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 86696.5166,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 93.01,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.76,
+        "liquidity": 92.1,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,314 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $256 \u2014 inside the organic band",
+        "Liquidity $93,691 \u2014 exits are feasible",
+        "Price +48.0% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 922 : 892 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:04.520938+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 93691.0771,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 93.06,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.08,
+        "liquidity": 91.72,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,397 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $264 \u2014 inside the organic band",
+        "Liquidity $89,366 \u2014 exits are feasible",
+        "Price +44.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 14.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 987 : 955 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:21.670674+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 89366.3782,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 91.12,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.76,
+        "liquidity": 91.66,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "1,390 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $280 \u2014 inside the organic band",
+        "Liquidity $88,701 \u2014 exits are feasible",
+        "Price +12.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 994 : 937 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:01.552214+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 88701.3783,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 85.93,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.21,
+        "liquidity": 90.43,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "1,514 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $272 \u2014 inside the organic band",
+        "Liquidity $76,114 \u2014 exits are feasible",
+        "Price +6.6% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,082 : 1,020 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:05.126984+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 76113.9776,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 81.82,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.4,
+        "liquidity": 90.01,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "1,557 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $273 \u2014 inside the organic band",
+        "Liquidity $72,191 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,127 : 1,066 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:11.912451+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 72190.7163,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 88.67,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.28,
+        "liquidity": 90.36,
+        "momentum_sanity": 79.6
+      },
+      "bull_reasons": [
+        "1,546 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $274 \u2014 inside the organic band",
+        "Liquidity $75,390 \u2014 exits are feasible",
+        "Price +14.9% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,120 : 1,052 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.060305+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 75390.3982,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 92.96,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.35,
+        "liquidity": 90.94,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "1,528 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $282 \u2014 inside the organic band",
+        "Liquidity $81,065 \u2014 exits are feasible",
+        "Price +15.8% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,105 : 1,050 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:11.977294+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 81065.1159,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 91.12,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.4,
+        "liquidity": 90.6,
+        "momentum_sanity": 91.2
+      },
+      "bull_reasons": [
+        "1,545 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $278 \u2014 inside the organic band",
+        "Liquidity $77,704 \u2014 exits are feasible",
+        "Price +6.5% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,119 : 1,062 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:26.150413+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 77704.0411,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 81.39,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.98,
+        "liquidity": 90.33,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "1,485 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $260 \u2014 inside the organic band",
+        "Liquidity $75,123 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,079 : 1,005 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:15.652299+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 75123.4404,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 79.76,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.91,
+        "liquidity": 89.82,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,467 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $255 \u2014 inside the organic band",
+        "Liquidity $70,547 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,069 : 995 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:10.869273+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 70546.9052,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 81.43,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.92,
+        "liquidity": 89.51,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "1,480 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $258 \u2014 inside the organic band",
+        "Liquidity $67,855 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,085 : 1,007 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T14:03:30.250852+00:00",
+      "verdict_at": "2026-12-05T14:03:32.219280+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 67854.7484,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T14:03:32.219280+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 79.41,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.57,
+        "liquidity": 89.21,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,429 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $250 \u2014 inside the organic band",
+        "Liquidity $65,374 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,051 : 961 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T15:33:02.693472+00:00",
+      "verdict_at": "2026-12-05T15:33:05.182044+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 65374.0181,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T15:33:05.182044+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 78.02,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.72,
+        "liquidity": 89.21,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "1,317 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $226 \u2014 inside the organic band",
+        "Liquidity $65,418 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 975 : 858 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T17:33:06.980424+00:00",
+      "verdict_at": "2026-12-05T17:33:09.927293+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 65417.9879,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T17:33:09.927293+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 83.03,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.48,
+        "liquidity": 89.5,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "1,278 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $224 \u2014 inside the organic band",
+        "Liquidity $67,776 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 15.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 958 : 837 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T19:33:15.149628+00:00",
+      "verdict_at": "2026-12-05T19:33:20.214329+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 67775.7766,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T19:33:20.214329+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 82.43,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.12,
+        "liquidity": 89.36,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "1,269 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $196 \u2014 inside the organic band",
+        "Liquidity $66,654 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 914 : 849 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T21:33:01.232256+00:00",
+      "verdict_at": "2026-12-05T21:33:07.890060+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 66653.8619,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T21:33:07.890060+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 80.27,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.55,
+        "liquidity": 88.99,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "1,122 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $179 \u2014 inside the organic band",
+        "Liquidity $63,634 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 792 : 741 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T23:32:59.409237+00:00",
+      "verdict_at": "2026-12-05T23:33:00.641905+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 63633.9932,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T23:33:00.641905+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 80.37,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.05,
+        "liquidity": 89.09,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "1,042 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $174 \u2014 inside the organic band",
+        "Liquidity $64,406 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 739 : 684 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T01:33:28.238383+00:00",
+      "verdict_at": "2026-12-06T01:33:32.865331+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 64405.967,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T01:33:32.865331+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 81.96,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.19,
+        "liquidity": 89.34,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "1,040 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $172 \u2014 inside the organic band",
+        "Liquidity $66,474 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 736 : 691 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T03:33:06.869356+00:00",
+      "verdict_at": "2026-12-06T03:33:09.692467+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 66473.8138,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T03:33:09.692467+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 79.77,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 83.08,
+        "liquidity": 89.3,
+        "momentum_sanity": 57.2
+      },
+      "bull_reasons": [
+        "1,013 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $163 \u2014 inside the organic band",
+        "Liquidity $66,104 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 714 : 672 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T05:33:07.363260+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 66103.8145,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 80.18,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.37,
+        "liquidity": 88.98,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "1,018 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $165 \u2014 inside the organic band",
+        "Liquidity $63,507 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 706 : 680 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:05.148840+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 63506.5177,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 82.27,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.0,
+        "liquidity": 89.04,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "1,074 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $171 \u2014 inside the organic band",
+        "Liquidity $63,991 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 744 : 740 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:08.289587+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 63991.3976,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 78.99,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.91,
+        "liquidity": 88.91,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,055 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $166 \u2014 inside the organic band",
+        "Liquidity $63,019 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 739 : 735 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:59.893111+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 63019.0062,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "base_token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "name": "FIONA / SOL",
+      "score": 80.12,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 89.22,
+        "liquidity": 89.04,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "1,017 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $160 \u2014 inside the organic band",
+        "Liquidity $64,059 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 16.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 733 : 697 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T13:33:24.286048+00:00",
+      "verdict_at": "2026-12-06T13:33:26.394312+00:00",
+      "pool_created_at": "2026-11-19T20:53:29+00:00",
+      "reserve_in_usd": 64058.7989,
+      "age_status": "fresh",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T13:33:26.394312+00:00"
     }
   ]
 }

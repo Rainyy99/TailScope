@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
-  "count": 7,
+  "count": 14,
   "history": [
     {
       "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
@@ -67,7 +67,7 @@
       "verdict_at": "2026-12-03T05:42:45.119491+00:00",
       "pool_created_at": "2026-12-03T01:31:42+00:00",
       "reserve_in_usd": 2472.1954,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
       "quote_symbol": "PEPE",
       "snapshot_at": "2026-12-03T05:42:45.119491+00:00"
@@ -99,7 +99,7 @@
       "verdict_at": "2026-12-03T05:51:12.089495+00:00",
       "pool_created_at": "2026-12-03T01:31:42+00:00",
       "reserve_in_usd": 2472.1954,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
       "quote_symbol": "PEPE",
       "snapshot_at": "2026-12-03T05:51:12.089495+00:00"
@@ -131,7 +131,7 @@
       "verdict_at": "2026-12-03T07:33:03.689571+00:00",
       "pool_created_at": "2026-12-03T01:31:42+00:00",
       "reserve_in_usd": 2374.0336,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
       "quote_symbol": "PEPE",
       "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
@@ -162,7 +162,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-12-03T01:31:42+00:00",
       "reserve_in_usd": 2385.6785,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
       "quote_symbol": "PEPE",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -193,7 +193,7 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-12-03T01:31:42+00:00",
       "reserve_in_usd": 2313.6746,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
       "quote_symbol": "PEPE",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
@@ -224,10 +224,225 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-12-03T01:31:42+00:00",
       "reserve_in_usd": 2290.9692,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
       "quote_symbol": "PEPE",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
+      "base_token_address": "4s6Fp95WCZjzWVmeLbSN84pWbt3mz3PhKgGF4oK9rS83",
+      "name": "mop / PEPE",
+      "score": 62.73,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.87,
+        "liquidity": 62.64,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $148 \u2014 inside the organic band",
+        "Price +1.1% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 14 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $2,405 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T15:32:59.424379+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-12-03T01:31:42+00:00",
+      "reserve_in_usd": 2404.8618,
+      "age_status": "dead",
+      "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "quote_symbol": "PEPE",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
+      "base_token_address": "4s6Fp95WCZjzWVmeLbSN84pWbt3mz3PhKgGF4oK9rS83",
+      "name": "mop / PEPE",
+      "score": 62.77,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.87,
+        "liquidity": 62.77,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $148 \u2014 inside the organic band",
+        "Price +1.1% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 14 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $2,443 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:17.442567+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-12-03T01:31:42+00:00",
+      "reserve_in_usd": 2442.9612,
+      "age_status": "dead",
+      "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "quote_symbol": "PEPE",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
+      "base_token_address": "4s6Fp95WCZjzWVmeLbSN84pWbt3mz3PhKgGF4oK9rS83",
+      "name": "mop / PEPE",
+      "score": 62.72,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.87,
+        "liquidity": 62.61,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $148 \u2014 inside the organic band",
+        "Price +1.1% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 14 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $2,395 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T19:33:07.647922+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-12-03T01:31:42+00:00",
+      "reserve_in_usd": 2394.9927,
+      "age_status": "dead",
+      "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "quote_symbol": "PEPE",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
+      "base_token_address": "4s6Fp95WCZjzWVmeLbSN84pWbt3mz3PhKgGF4oK9rS83",
+      "name": "mop / PEPE",
+      "score": 62.81,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.87,
+        "liquidity": 62.91,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $148 \u2014 inside the organic band",
+        "Price +1.1% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 14 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $2,487 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T21:33:06.038859+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-12-03T01:31:42+00:00",
+      "reserve_in_usd": 2486.715,
+      "age_status": "dead",
+      "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "quote_symbol": "PEPE",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
+      "base_token_address": "4s6Fp95WCZjzWVmeLbSN84pWbt3mz3PhKgGF4oK9rS83",
+      "name": "mop / PEPE",
+      "score": 62.8,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.87,
+        "liquidity": 62.89,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $148 \u2014 inside the organic band",
+        "Price +1.1% in 24h \u2014 positive but not parabolic"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 14 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $2,481 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:08.265199+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-12-03T01:31:42+00:00",
+      "reserve_in_usd": 2481.0326,
+      "age_status": "dead",
+      "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "quote_symbol": "PEPE",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
+      "base_token_address": "4s6Fp95WCZjzWVmeLbSN84pWbt3mz3PhKgGF4oK9rS83",
+      "name": "mop / PEPE",
+      "score": 62.8,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 47.87,
+        "liquidity": 62.88,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Volume per trader $148 \u2014 inside the organic band",
+        "Price +1.1% in 24h \u2014 positive but not parabolic",
+        "Pool has survived 1.0 days"
+      ],
+      "bear_points": [
+        "Only 14 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Sellers lead buyers 14 : 12 (24h) \u2014 exit pressure",
+        "Liquidity only $2,477 \u2014 any real position moves the price",
+        "Activity in only 1/6 windows \u2014 one burst, not sustained demand"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T01:35:38.477278+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-12-03T01:31:42+00:00",
+      "reserve_in_usd": 2477.1309,
+      "age_status": "dead",
+      "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "quote_symbol": "PEPE",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "CTXeFp7wxFWKEmxsU4zGvfJLStuEzP76uzFFxDb59uss",
+      "base_token_address": "4s6Fp95WCZjzWVmeLbSN84pWbt3mz3PhKgGF4oK9rS83",
+      "name": "mop / PEPE",
+      "score": 0.0,
+      "label": "INSUFFICIENT_DATA",
+      "sub_scores": {
+        "demand_proof": 0.0,
+        "liquidity": 62.83,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Pool has survived 1.1 days"
+      ],
+      "bear_points": [
+        "Zero unique traders in 24h \u2014 no demand evidence at all",
+        "Liquidity only $2,462 \u2014 any real position moves the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:03.678440+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-12-03T01:31:42+00:00",
+      "reserve_in_usd": 2461.6583,
+      "age_status": "dead",
+      "quote_token_address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "quote_symbol": "PEPE",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
     }
   ]
 }

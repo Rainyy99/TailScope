@@ -2,11 +2,11 @@
   "ok": true,
   "kind": "verdict_history",
   "api_version": "1",
-  "generated_at": "2026-12-03T13:33:30.949844+00:00",
-  "snapshot_at": "2026-12-03T13:33:14.526725+00:00",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
   "empty": false,
   "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
-  "count": 4,
+  "count": 27,
   "history": [
     {
       "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
@@ -38,7 +38,7 @@
       "verdict_at": "2026-12-03T07:33:03.689571+00:00",
       "pool_created_at": "2026-10-08T02:44:04+00:00",
       "reserve_in_usd": 83887.5163,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T07:33:03.689571+00:00"
@@ -73,7 +73,7 @@
       "verdict_at": "2026-12-03T09:33:10.598639+00:00",
       "pool_created_at": "2026-10-08T02:44:04+00:00",
       "reserve_in_usd": 68222.4997,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T09:33:10.598639+00:00"
@@ -108,7 +108,7 @@
       "verdict_at": "2026-12-03T11:33:01.209491+00:00",
       "pool_created_at": "2026-10-08T02:44:04+00:00",
       "reserve_in_usd": 80378.8453,
-      "age_status": "stale",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T11:33:01.209491+00:00"
@@ -140,10 +140,747 @@
       "verdict_at": "2026-12-03T13:33:14.526725+00:00",
       "pool_created_at": "2026-10-08T02:44:04+00:00",
       "reserve_in_usd": 66978.6007,
-      "age_status": "fresh",
+      "age_status": "dead",
       "quote_token_address": "So11111111111111111111111111111111111111112",
       "quote_symbol": "SOL",
       "snapshot_at": "2026-12-03T13:33:14.526725+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 74.52,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.16,
+        "liquidity": 90.87,
+        "momentum_sanity": 48.4
+      },
+      "bull_reasons": [
+        "5,024 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,375 : 3,710 (24h)",
+        "Volume per trader $471 \u2014 inside the organic band",
+        "Liquidity $80,342 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.5 days"
+      ],
+      "bear_points": [
+        "Price already +1,616% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-03T15:32:58.553261+00:00",
+      "verdict_at": "2026-12-03T15:33:02.527990+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 80341.6211,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T15:33:02.527990+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 81.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.04,
+        "liquidity": 90.32,
+        "momentum_sanity": 33.6
+      },
+      "bull_reasons": [
+        "5,287 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,590 : 3,935 (24h)",
+        "Volume per trader $470 \u2014 inside the organic band",
+        "Liquidity $75,051 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.6 days"
+      ],
+      "bear_points": [
+        "Price already +877% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T17:33:16.309629+00:00",
+      "verdict_at": "2026-12-03T17:33:19.775646+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 75050.514,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T17:33:19.775646+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 72.94,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 95.04,
+        "liquidity": 91.14,
+        "momentum_sanity": 40.4
+      },
+      "bull_reasons": [
+        "6,259 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,415 : 4,644 (24h)",
+        "Volume per trader $467 \u2014 inside the organic band",
+        "Liquidity $83,158 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.7 days"
+      ],
+      "bear_points": [
+        "Price already +1,068% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-03T19:33:06.661905+00:00",
+      "verdict_at": "2026-12-03T19:33:10.993041+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 83158.4615,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T19:33:10.993041+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 75.57,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.98,
+        "liquidity": 90.94,
+        "momentum_sanity": 54.0
+      },
+      "bull_reasons": [
+        "6,646 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,736 : 4,945 (24h)",
+        "Volume per trader $465 \u2014 inside the organic band",
+        "Liquidity $81,043 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.8 days"
+      ],
+      "bear_points": [
+        "Price already +1,239% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-03T21:33:04.994252+00:00",
+      "verdict_at": "2026-12-03T21:33:08.701249+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 81042.586,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T21:33:08.701249+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 80.92,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.91,
+        "liquidity": 90.22,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "7,019 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,042 : 5,241 (24h)",
+        "Volume per trader $464 \u2014 inside the organic band",
+        "Liquidity $74,176 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 56.9 days"
+      ],
+      "bear_points": [
+        "Price already +778% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-03T23:33:07.531720+00:00",
+      "verdict_at": "2026-12-03T23:33:11.190756+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 74176.0903,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-03T23:33:11.190756+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 75.72,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.89,
+        "liquidity": 91.58,
+        "momentum_sanity": 54.0
+      },
+      "bull_reasons": [
+        "7,259 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,245 : 5,425 (24h)",
+        "Volume per trader $466 \u2014 inside the organic band",
+        "Liquidity $87,829 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.0 days"
+      ],
+      "bear_points": [
+        "Price already +1,216% in 24h \u2014 late entries chase the top",
+        "RED FLAG: EXTREME_PRICE_MOVE"
+      ],
+      "red_flags": [
+        "EXTREME_PRICE_MOVE"
+      ],
+      "data_timestamp": "2026-12-04T01:35:37.346747+00:00",
+      "verdict_at": "2026-12-04T01:35:40.852647+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 87828.9665,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T01:35:40.852647+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 81.33,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.71,
+        "liquidity": 90.86,
+        "momentum_sanity": 33.6
+      },
+      "bull_reasons": [
+        "7,385 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 6,316 : 5,579 (24h)",
+        "Volume per trader $466 \u2014 inside the organic band",
+        "Liquidity $80,256 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.0 days"
+      ],
+      "bear_points": [
+        "Price already +798% in 24h \u2014 late entries chase the top"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T03:33:02.678923+00:00",
+      "verdict_at": "2026-12-04T03:33:07.160359+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 80256.2475,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T03:33:07.160359+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 87.6,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.3,
+        "liquidity": 90.82,
+        "momentum_sanity": 66.0
+      },
+      "bull_reasons": [
+        "6,901 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 5,687 : 5,214 (24h)",
+        "Volume per trader $432 \u2014 inside the organic band",
+        "Liquidity $79,888 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.1 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T05:33:10.416449+00:00",
+      "verdict_at": "2026-12-04T05:33:13.864123+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 79887.8852,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T05:33:13.864123+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 81.58,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.25,
+        "liquidity": 90.33,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "5,836 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,702 : 4,328 (24h)",
+        "Volume per trader $380 \u2014 inside the organic band",
+        "Liquidity $75,139 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.2 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T07:33:09.768316+00:00",
+      "verdict_at": "2026-12-04T07:33:17.460798+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 75138.5103,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T07:33:17.460798+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 90.01,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 94.15,
+        "liquidity": 90.04,
+        "momentum_sanity": 79.6
+      },
+      "bull_reasons": [
+        "5,397 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 4,266 : 3,964 (24h)",
+        "Volume per trader $351 \u2014 inside the organic band",
+        "Liquidity $72,527 \u2014 exits are feasible",
+        "Price +1.2% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.3 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T09:33:03.441205+00:00",
+      "verdict_at": "2026-12-04T09:33:07.599241+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 72526.9792,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T09:33:07.599241+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 83.0,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.71,
+        "liquidity": 90.1,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "5,086 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,899 : 3,768 (24h)",
+        "Volume per trader $325 \u2014 inside the organic band",
+        "Liquidity $73,062 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.4 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T11:32:58.092257+00:00",
+      "verdict_at": "2026-12-04T11:33:01.955726+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 73062.0431,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T11:33:01.955726+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 80.9,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.64,
+        "liquidity": 89.08,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "4,734 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Buyers lead sellers 3,623 : 3,524 (24h)",
+        "Volume per trader $319 \u2014 inside the organic band",
+        "Liquidity $64,378 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.5 days"
+      ],
+      "bear_points": [
+        "No metric-level bear case in this snapshot \u2014 residual risk is off-metric (holder concentration, dev-wallet behaviour), which unit 1 does not enrich yet"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T13:33:02.348937+00:00",
+      "verdict_at": "2026-12-04T13:33:05.811827+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 64377.9131,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T13:33:05.811827+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 82.41,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.32,
+        "liquidity": 88.78,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "4,358 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $312 \u2014 inside the organic band",
+        "Liquidity $62,021 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.5 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,272 : 3,268 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T15:33:08.783149+00:00",
+      "verdict_at": "2026-12-04T15:33:16.700152+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 62021.1714,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T15:33:16.700152+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 80.5,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 93.23,
+        "liquidity": 88.4,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "4,117 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $303 \u2014 inside the organic band",
+        "Liquidity $59,142 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.6 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 3,114 : 3,084 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T17:33:04.520938+00:00",
+      "verdict_at": "2026-12-04T17:33:08.864148+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 59142.403,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T17:33:08.864148+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 80.46,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.21,
+        "liquidity": 88.52,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "3,150 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $263 \u2014 inside the organic band",
+        "Liquidity $59,980 \u2014 exits are feasible",
+        "Activity present in 5/6 windows \u2014 not a single burst",
+        "Pool has survived 57.7 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,389 : 2,160 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T19:33:21.670674+00:00",
+      "verdict_at": "2026-12-04T19:33:25.514849+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 59980.3678,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T19:33:25.514849+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 81.25,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.87,
+        "liquidity": 88.37,
+        "momentum_sanity": 44.0
+      },
+      "bull_reasons": [
+        "2,739 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $251 \u2014 inside the organic band",
+        "Liquidity $58,911 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.8 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 2,078 : 1,822 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T21:33:02.363978+00:00",
+      "verdict_at": "2026-12-04T21:33:05.271297+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 58911.0517,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T21:33:05.271297+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 82.97,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.48,
+        "liquidity": 89.15,
+        "momentum_sanity": 52.4
+      },
+      "bull_reasons": [
+        "2,415 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $252 \u2014 inside the organic band",
+        "Liquidity $64,867 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 57.9 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,823 : 1,543 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-04T23:33:07.728620+00:00",
+      "verdict_at": "2026-12-04T23:33:13.302200+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 64867.1316,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-04T23:33:13.302200+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 79.86,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.15,
+        "liquidity": 88.14,
+        "momentum_sanity": 39.2
+      },
+      "bull_reasons": [
+        "2,146 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $243 \u2014 inside the organic band",
+        "Liquidity $57,256 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 58.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,621 : 1,331 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T01:33:14.283136+00:00",
+      "verdict_at": "2026-12-05T01:33:19.644671+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 57256.4728,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T01:33:19.644671+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 82.8,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.61,
+        "liquidity": 88.12,
+        "momentum_sanity": 52.8
+      },
+      "bull_reasons": [
+        "2,111 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $251 \u2014 inside the organic band",
+        "Liquidity $57,137 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 58.0 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,608 : 1,376 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T03:33:06.758311+00:00",
+      "verdict_at": "2026-12-05T03:33:09.648707+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 57137.0964,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T03:33:09.648707+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 78.34,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.35,
+        "liquidity": 87.54,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "1,971 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $250 \u2014 inside the organic band",
+        "Liquidity $53,139 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 58.1 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,521 : 1,281 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T05:33:13.755820+00:00",
+      "verdict_at": "2026-12-05T05:33:19.136654+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 53139.0227,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T05:33:19.136654+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 79.08,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 91.05,
+        "liquidity": 87.33,
+        "momentum_sanity": 36.8
+      },
+      "bull_reasons": [
+        "1,874 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $244 \u2014 inside the organic band",
+        "Liquidity $51,749 \u2014 exits are feasible",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 58.2 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,456 : 1,222 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T07:33:27.914782+00:00",
+      "verdict_at": "2026-12-05T07:33:31.876057+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 51748.5344,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T07:33:31.876057+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 80.54,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.61,
+        "liquidity": 87.05,
+        "momentum_sanity": 45.6
+      },
+      "bull_reasons": [
+        "1,811 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $242 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 58.3 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,428 : 1,171 (24h) \u2014 exit pressure"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T09:33:17.174220+00:00",
+      "verdict_at": "2026-12-05T09:33:22.533716+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 49993.9105,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T09:33:22.533716+00:00"
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "base_token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "name": "PQC / SOL",
+      "score": 74.56,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 90.76,
+        "liquidity": 86.59,
+        "momentum_sanity": 16.0
+      },
+      "bull_reasons": [
+        "1,749 unique traders in 24h \u2014 demand is broad, not one wallet",
+        "Volume per trader $241 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst",
+        "Pool has survived 58.4 days"
+      ],
+      "bear_points": [
+        "Sellers lead buyers 1,362 : 1,151 (24h) \u2014 exit pressure",
+        "Price -53% in 24h \u2014 demand is not holding the price"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-05T11:33:13.455988+00:00",
+      "verdict_at": "2026-12-05T11:33:19.254401+00:00",
+      "pool_created_at": "2026-10-08T02:44:04+00:00",
+      "reserve_in_usd": 47205.8639,
+      "age_status": "dead",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-05T11:33:19.254401+00:00"
     }
   ]
 }
