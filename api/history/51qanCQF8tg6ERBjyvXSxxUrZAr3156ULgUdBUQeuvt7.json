@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "51qanCQF8tg6ERBjyvXSxxUrZAr3156ULgUdBUQeuvt7",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "51qanCQF8tg6ERBjyvXSxxUrZAr3156ULgUdBUQeuvt7",
+      "base_token_address": "DMFfYJEn27XF6FxEDSsUExy4nV3i7esj8heAzBEMpump",
+      "name": "$MFRG / SOL",
+      "score": 37.37,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 49.11,
+        "liquidity": 61.4,
+        "momentum_sanity": 72.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 2 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,060 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: SINGLE_TRADER"
+      ],
+      "red_flags": [
+        "SINGLE_TRADER"
+      ],
+      "data_timestamp": "2026-12-06T07:33:03.325071+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-06T07:30:02+00:00",
+      "reserve_in_usd": 2060.2085,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    }
+  ]
+}

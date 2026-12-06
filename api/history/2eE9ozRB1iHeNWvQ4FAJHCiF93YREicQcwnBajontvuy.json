@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "2eE9ozRB1iHeNWvQ4FAJHCiF93YREicQcwnBajontvuy",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "2eE9ozRB1iHeNWvQ4FAJHCiF93YREicQcwnBajontvuy",
+      "base_token_address": "DZPhyR5SSKv39tjkb2aG6q1sgsqXUqR84rBzpLKfpump",
+      "name": "Jackat / SOL",
+      "score": 44.44,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 65.95,
+        "liquidity": 38.21,
+        "momentum_sanity": 0.0
+      },
+      "bull_reasons": [
+        "Buyers and sellers evenly matched (24h)",
+        "Volume per trader $33 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 10 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $114 \u2014 any real position moves the price",
+        "Price -92% in 24h \u2014 demand is not holding the price",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:06.335801+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-12-06T09:31:31+00:00",
+      "reserve_in_usd": 114.4436,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    }
+  ]
+}

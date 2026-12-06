@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "BL8EQJ2c8vnVxc4VcZTpDkcBCCEoMcDh9nt8MV77cufS",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "BL8EQJ2c8vnVxc4VcZTpDkcBCCEoMcDh9nt8MV77cufS",
+      "base_token_address": "7TWEbzj8CEBPbHgRkqkb6ApNZar6ZWLMxvPjBE3Z9N7R",
+      "name": "IGU / SOL",
+      "score": 47.95,
+      "label": "WEAK",
+      "sub_scores": {
+        "demand_proof": 75.44,
+        "liquidity": 62.77,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 17 : 11 (24h)",
+        "Volume per trader $25 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 26 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $2,445 \u2014 any real position moves the price",
+        "Price already +154% in 24h \u2014 late entries chase the top",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-06T07:33:03.325071+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-06T07:30:15+00:00",
+      "reserve_in_usd": 2445.4352,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    }
+  ]
+}

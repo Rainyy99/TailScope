@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "2jvU4eWfWwKpSeqNzfPypecdRnRNytAJGaWw7v2atm9Q",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "2jvU4eWfWwKpSeqNzfPypecdRnRNytAJGaWw7v2atm9Q",
+      "base_token_address": "HDvM6bRDphoAVoRtCdo7dmPzMWP5mdwsZHMRj2Mdpump",
+      "name": "HUH / SOL",
+      "score": 68.85,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 79.07,
+        "liquidity": 60.38,
+        "momentum_sanity": 56.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 39 : 22 (24h)",
+        "Volume per trader $63 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 40 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Liquidity only $1,816 \u2014 any real position moves the price",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T09:33:06.335801+00:00",
+      "verdict_at": "2026-12-06T09:33:09.304141+00:00",
+      "pool_created_at": "2026-12-06T09:32:00+00:00",
+      "reserve_in_usd": 1815.9376,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T09:33:09.304141+00:00"
+    }
+  ]
+}

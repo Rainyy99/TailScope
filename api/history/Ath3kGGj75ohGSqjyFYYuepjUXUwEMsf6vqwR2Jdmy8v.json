@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "Ath3kGGj75ohGSqjyFYYuepjUXUwEMsf6vqwR2Jdmy8v",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "Ath3kGGj75ohGSqjyFYYuepjUXUwEMsf6vqwR2Jdmy8v",
+      "base_token_address": "6QyTQkHDWcYHWs86SH3xsmrnca13fMxtCt14eXHbpump",
+      "name": "FIGHT / SOL",
+      "score": 53.67,
+      "label": "WATCH",
+      "sub_scores": {
+        "demand_proof": 84.01,
+        "liquidity": 67.55,
+        "momentum_sanity": 32.0
+      },
+      "bull_reasons": [
+        "86 unique traders in 24h",
+        "Buyers lead sellers 86 : 44 (24h)",
+        "Volume per trader $45 \u2014 inside the organic band",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $4,427 \u2014 any real position moves the price",
+        "Price already +250% in 24h \u2014 late entries chase the top",
+        "Pool is 2 minutes old \u2014 no track record, highest rug window",
+        "RED FLAG: INFANT_PUMP"
+      ],
+      "red_flags": [
+        "INFANT_PUMP"
+      ],
+      "data_timestamp": "2026-12-06T05:33:03.809895+00:00",
+      "verdict_at": "2026-12-06T05:33:10.159744+00:00",
+      "pool_created_at": "2026-12-06T05:31:17+00:00",
+      "reserve_in_usd": 4427.2782,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T05:33:10.159744+00:00"
+    }
+  ]
+}

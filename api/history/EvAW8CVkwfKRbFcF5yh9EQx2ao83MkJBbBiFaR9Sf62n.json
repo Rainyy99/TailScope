@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "EvAW8CVkwfKRbFcF5yh9EQx2ao83MkJBbBiFaR9Sf62n",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "EvAW8CVkwfKRbFcF5yh9EQx2ao83MkJBbBiFaR9Sf62n",
+      "base_token_address": "4P5AFJ8qdygH3AX6VioGuD5BW8seiqfgqQUZLqZCpump",
+      "name": "TENPUCK / SOL",
+      "score": 90.87,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 87.88,
+        "liquidity": 89.76,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "Buyers lead sellers 46 : 10 (24h)",
+        "Volume per trader $197 \u2014 inside the organic band",
+        "Liquidity $70,013 \u2014 exits are feasible",
+        "Price +17.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Only 46 unique trader(s) in 24h \u2014 'demand' may be a handful of wallets",
+        "Pool is 1 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T11:32:57.716068+00:00",
+      "verdict_at": "2026-12-06T11:33:00.893386+00:00",
+      "pool_created_at": "2026-12-06T11:32:02+00:00",
+      "reserve_in_usd": 70012.5779,
+      "age_status": "stale",
+      "quote_token_address": "So11111111111111111111111111111111111111112",
+      "quote_symbol": "SOL",
+      "snapshot_at": "2026-12-06T11:33:00.893386+00:00"
+    }
+  ]
+}

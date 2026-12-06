@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "kind": "verdict_history",
+  "api_version": "1",
+  "generated_at": "2026-12-06T13:33:44.164034+00:00",
+  "snapshot_at": "2026-12-06T13:33:26.394312+00:00",
+  "empty": false,
+  "pool_address": "2nNnTXYcUemovCv87Cp4LG1g6EB83CJNREM2pq8gGhJH",
+  "count": 1,
+  "history": [
+    {
+      "pool_address": "2nNnTXYcUemovCv87Cp4LG1g6EB83CJNREM2pq8gGhJH",
+      "base_token_address": "2zdr3gYa2FDeWvQLWxkgy2GCPRuJRPkcwGonw1x3pump",
+      "name": "rooster / SPCX",
+      "score": 82.6,
+      "label": "STRONG",
+      "sub_scores": {
+        "demand_proof": 86.08,
+        "liquidity": 65.21,
+        "momentum_sanity": 100.0
+      },
+      "bull_reasons": [
+        "60 unique traders in 24h",
+        "Buyers lead sellers 60 : 20 (24h)",
+        "Volume per trader $119 \u2014 inside the organic band",
+        "Price +6.3% in 24h \u2014 positive but not parabolic",
+        "Activity present in 6/6 windows \u2014 not a single burst"
+      ],
+      "bear_points": [
+        "Liquidity only $3,310 \u2014 any real position moves the price",
+        "Pool is 3 minutes old \u2014 no track record, highest rug window"
+      ],
+      "red_flags": [],
+      "data_timestamp": "2026-12-06T07:33:03.325071+00:00",
+      "verdict_at": "2026-12-06T07:33:06.486966+00:00",
+      "pool_created_at": "2026-12-06T07:30:29+00:00",
+      "reserve_in_usd": 3309.5975,
+      "age_status": "stale",
+      "quote_token_address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "quote_symbol": "SPCX",
+      "snapshot_at": "2026-12-06T07:33:06.486966+00:00"
+    }
+  ]
+}
